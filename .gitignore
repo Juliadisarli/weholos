@@ -7,3 +7,7 @@ universoweholos/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Python: caches y entornos locales
+__pycache__/
+.venv/

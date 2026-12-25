@@ -17,8 +17,8 @@ Este repositorio guarda el contexto de marca de Weholos y el **Centro de Marketi
 
 | Carpeta o archivo | Qué contiene |
 |---|---|
-| `01 Podcast Tu Mejor Version Contexto/` | Portadas y piezas del podcast *Tu Mejor Versión*. Los videos .mp4 no se suben (pesan más de lo que GitHub acepta) |
-| `02 Reels Capsulas/` | Portadas de reels cápsula (Ikigai, ¿Quieres o no quieres?) |
+| `01 Podcast Tu Mejor Version Contexto Reels y Episodios Completos/` | Portadas y piezas del podcast *Tu Mejor Versión*. Los videos .mp4 no se suben (pesan más de lo que GitHub acepta) |
+| `02 Reels 1 Testimonials externos/` | Portadas de reels de testimonios externos (Ikigai, ¿Quieres o no quieres?) |
 | `03 Weholos Carrusel/` | Carrusel "Los cuatro acuerdos": referencia del estilo visual |
 | `04 Webblog In progress/` | Links del blog weholos.com |
 | `05 Reel Dosis In progress/`, `06 Descargable Camino del Bienestar/` | Proyectos en preparación (vacías) |

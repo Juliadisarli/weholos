@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1000" width="1080" height="1000">
+<defs>
+  <filter id="mano" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="1" result="r"/>
+    <feDisplacementMap in="SourceGraphic" in2="r" scale="5"/>
+  </filter>
+</defs>
+<g filter="url(#mano)" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="7">
+<path d="M90,880 Q540.0,884 990,878" stroke="#1D2C5C"/>
+<g class="anim" data-palabra="4" data-efecto="pop"><rect x="330.0" y="560" width="420" height="320" rx="6" fill="#3421FF" stroke="#1D2C5C"/><path d="M506.4,560 L506.4,649.6 L573.6,649.6 L573.6,560" stroke="#1D2C5C" stroke-width="5"/><text x="540" y="771.2" font-family="Caveat" font-weight="700" font-size="62" fill="#FFFFFF" stroke="none" text-anchor="middle">eso que postergas</text></g>
+</g>
+</svg>

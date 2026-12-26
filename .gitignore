@@ -11,3 +11,5 @@ desktop.ini
 # Python: caches y entornos locales
 __pycache__/
 .venv/
+# Local secrets written by `elevenlabs onboard`
+/.env

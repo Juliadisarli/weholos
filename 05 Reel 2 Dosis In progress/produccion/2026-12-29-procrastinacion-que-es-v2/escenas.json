@@ -1,0 +1,744 @@
+{
+  "slug": "2026-12-29-procrastinacion-que-es",
+  "titulo": "Dejarlo para mañana no es pereza",
+  "estado": "Pendiente de aprobación",
+  "tarjeta": "Dosis, una idea a la vez",
+  "escenas": [
+    {
+      "n": 1,
+      "voz": "Dejarlo para mañana no es pereza.",
+      "texto": [
+        {
+          "p": "Dejarlo",
+          "clave": false
+        },
+        {
+          "p": "para",
+          "clave": false
+        },
+        {
+          "p": "mañana",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "pereza.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote sentado en el piso al lado de una caja cerrada. Arriba, un calendario.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 2,
+      "voz": "Así lo explica Piers Steel, investigador de la Universidad de Calgary,",
+      "texto": [
+        {
+          "p": "Así",
+          "clave": false
+        },
+        {
+          "p": "lo",
+          "clave": false
+        },
+        {
+          "p": "explica",
+          "clave": false
+        },
+        {
+          "p": "Piers",
+          "clave": true
+        },
+        {
+          "p": "Steel,",
+          "clave": true
+        },
+        {
+          "p": "investigador",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "Universidad",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "Calgary,",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Comillas grandes aguamarina. Monigote con anteojos y una carpeta.",
+      "fondo": "aguamarina"
+    },
+    {
+      "n": 3,
+      "voz": "que revisó cientos de estudios sobre procrastinación.",
+      "texto": [
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "revisó",
+          "clave": false
+        },
+        {
+          "p": "cientos",
+          "clave": true
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "estudios",
+          "clave": false
+        },
+        {
+          "p": "sobre",
+          "clave": false
+        },
+        {
+          "p": "procrastinación.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Se suman pilas de papeles alrededor del investigador.",
+      "fondo": "aguamarina"
+    },
+    {
+      "n": 4,
+      "voz": "Hasta la palabra lo dice:",
+      "texto": [
+        {
+          "p": "Hasta",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "palabra",
+          "clave": true
+        },
+        {
+          "p": "lo",
+          "clave": false
+        },
+        {
+          "p": "dice:",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Aparece escrita a mano la palabra \"procrastinar\".",
+      "fondo": "blanco"
+    },
+    {
+      "n": 5,
+      "voz": "viene del latín cras, que significa mañana.",
+      "texto": [
+        {
+          "p": "viene",
+          "clave": false
+        },
+        {
+          "p": "del",
+          "clave": false
+        },
+        {
+          "p": "latín",
+          "clave": false
+        },
+        {
+          "p": "cras,",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "significa",
+          "clave": false
+        },
+        {
+          "p": "mañana.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "\"cras\" se separa de la palabra y se convierte en la hoja de calendario \"MAÑANA\".",
+      "fondo": "blanco"
+    },
+    {
+      "n": 6,
+      "voz": "Imagina tu tarea como una caja.",
+      "texto": [
+        {
+          "p": "Imagina",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "tarea",
+          "clave": false
+        },
+        {
+          "p": "como",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "caja.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "La caja del cuadro 1, sola en el centro, en violeta, con una etiqueta: \"eso que vienes postergando\".",
+      "fondo": "aguamarina"
+    },
+    {
+      "n": 7,
+      "voz": "Hoy pesa. Mañana parece más liviana.",
+      "texto": [
+        {
+          "p": "Hoy",
+          "clave": false
+        },
+        {
+          "p": "pesa.",
+          "clave": true
+        },
+        {
+          "p": "Mañana",
+          "clave": false
+        },
+        {
+          "p": "parece",
+          "clave": false
+        },
+        {
+          "p": "más",
+          "clave": false
+        },
+        {
+          "p": "liviana.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "El monigote intenta levantarla y suda; gotitas. Al lado, la hoja \"MAÑANA\" con la caja dibujada más chica.",
+      "fondo": "aguamarina"
+    },
+    {
+      "n": 8,
+      "voz": "Entonces la empujas al día siguiente.",
+      "texto": [
+        {
+          "p": "Entonces",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "empujas",
+          "clave": true
+        },
+        {
+          "p": "al",
+          "clave": false
+        },
+        {
+          "p": "día",
+          "clave": false
+        },
+        {
+          "p": "siguiente.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "El monigote empuja la caja hacia la hoja \"MAÑANA\". Flecha.",
+      "fondo": "aguamarina"
+    },
+    {
+      "n": 9,
+      "voz": "¿Y qué pasa mañana?",
+      "texto": [
+        {
+          "p": "¿Y",
+          "clave": false
+        },
+        {
+          "p": "qué",
+          "clave": false
+        },
+        {
+          "p": "pasa",
+          "clave": false
+        },
+        {
+          "p": "mañana?",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Signo de pregunta grande. Pasa la hoja del calendario.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 10,
+      "voz": "La caja sigue ahí. Y ahora, con culpa encima.",
+      "texto": [
+        {
+          "p": "La",
+          "clave": false
+        },
+        {
+          "p": "caja",
+          "clave": false
+        },
+        {
+          "p": "sigue",
+          "clave": false
+        },
+        {
+          "p": "ahí.",
+          "clave": false
+        },
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "ahora,",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "culpa",
+          "clave": true
+        },
+        {
+          "p": "encima.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "La caja, igual de grande, con una segunda caja arriba que dice \"culpa\". El monigote, cabizbajo.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 11,
+      "voz": "¿Por qué lo hacemos? Dos cosas.",
+      "texto": [
+        {
+          "p": "¿Por",
+          "clave": false
+        },
+        {
+          "p": "qué",
+          "clave": false
+        },
+        {
+          "p": "lo",
+          "clave": false
+        },
+        {
+          "p": "hacemos?",
+          "clave": false
+        },
+        {
+          "p": "Dos",
+          "clave": true
+        },
+        {
+          "p": "cosas.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Dos círculos numerados: 1 y 2.",
+      "fondo": "aguamarina"
+    },
+    {
+      "n": 12,
+      "voz": "Una: lo fácil y rápido siempre tienta más.",
+      "texto": [
+        {
+          "p": "Una:",
+          "clave": false
+        },
+        {
+          "p": "lo",
+          "clave": false
+        },
+        {
+          "p": "fácil",
+          "clave": true
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "rápido",
+          "clave": false
+        },
+        {
+          "p": "siempre",
+          "clave": false
+        },
+        {
+          "p": "tienta",
+          "clave": false
+        },
+        {
+          "p": "más.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Círculo 1: el monigote mira un celular que brilla mientras la caja queda atrás.",
+      "fondo": "aguamarina"
+    },
+    {
+      "n": 13,
+      "voz": "Dos: no confiamos en poder terminarla.",
+      "texto": [
+        {
+          "p": "Dos:",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "confiamos",
+          "clave": true
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "poder",
+          "clave": false
+        },
+        {
+          "p": "terminarla.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Círculo 2: la caja con una montaña detrás y el monigote chiquito al pie.",
+      "fondo": "aguamarina"
+    },
+    {
+      "n": 15,
+      "voz": "Pero hay una buena noticia: la caja no hay que levantarla entera.",
+      "texto": [
+        {
+          "p": "Pero",
+          "clave": false
+        },
+        {
+          "p": "hay",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "buena",
+          "clave": false
+        },
+        {
+          "p": "noticia:",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "caja",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "hay",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "levantarla",
+          "clave": false
+        },
+        {
+          "p": "entera.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Vuelve la caja grande. Chispas violeta alrededor.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 16,
+      "voz": "Solo abrirla.",
+      "texto": [
+        {
+          "p": "Solo",
+          "clave": false
+        },
+        {
+          "p": "abrirla.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Se abre la tapa de la caja y sale luz.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 17,
+      "voz": "Prueba la regla de los cinco minutos:",
+      "texto": [
+        {
+          "p": "Prueba",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "regla",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "los",
+          "clave": false
+        },
+        {
+          "p": "cinco",
+          "clave": true
+        },
+        {
+          "p": "minutos:",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Un reloj grande marca 5 minutos.",
+      "fondo": "aguamarina"
+    },
+    {
+      "n": 18,
+      "voz": "elige esa tarea y dale solo cinco minutos, hoy.",
+      "texto": [
+        {
+          "p": "elige",
+          "clave": false
+        },
+        {
+          "p": "esa",
+          "clave": false
+        },
+        {
+          "p": "tarea",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "dale",
+          "clave": false
+        },
+        {
+          "p": "solo",
+          "clave": false
+        },
+        {
+          "p": "cinco",
+          "clave": false
+        },
+        {
+          "p": "minutos,",
+          "clave": false
+        },
+        {
+          "p": "hoy.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "El monigote saca un primer objeto de la caja; el reloj avanza. La hoja del calendario dice \"HOY\".",
+      "fondo": "aguamarina"
+    },
+    {
+      "n": 19,
+      "voz": "Muchas veces, empezar es lo más difícil.",
+      "texto": [
+        {
+          "p": "Muchas",
+          "clave": false
+        },
+        {
+          "p": "veces,",
+          "clave": false
+        },
+        {
+          "p": "empezar",
+          "clave": true
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "lo",
+          "clave": false
+        },
+        {
+          "p": "más",
+          "clave": false
+        },
+        {
+          "p": "difícil.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "La caja ya está medio vacía y el monigote sonríe.",
+      "fondo": "aguamarina"
+    },
+    {
+      "n": 20,
+      "voz": "¿Qué caja vienes dejando para mañana?",
+      "texto": [
+        {
+          "p": "¿Qué",
+          "clave": false
+        },
+        {
+          "p": "caja",
+          "clave": true
+        },
+        {
+          "p": "vienes",
+          "clave": false
+        },
+        {
+          "p": "dejando",
+          "clave": false
+        },
+        {
+          "p": "para",
+          "clave": false
+        },
+        {
+          "p": "mañana?",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Una caja cerrada sola sobre la línea de piso con un signo de pregunta aguamarina.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 21,
+      "tipo": "cierre",
+      "voz": "Encuentra el artículo completo en weholos punto com.",
+      "texto": [
+        {
+          "p": "Encuentra",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "artículo",
+          "clave": false
+        },
+        {
+          "p": "completo",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "weholos",
+          "clave": true
+        },
+        {
+          "p": "punto",
+          "clave": false
+        },
+        {
+          "p": "com.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Ficha del artículo y su URL (la arma el editor)",
+      "fondo": "aguamarina",
+      "articulo": "Vencer la Procrastinación y Lograr Tus Metas",
+      "url": "weholos.com/procrastinacion-que-es",
+      "invita": "Encuentra el artículo completo"
+    }
+  ]
+}

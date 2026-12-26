@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1000" width="1080" height="1000">
+<defs>
+  <filter id="mano" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="1" result="r"/>
+    <feDisplacementMap in="SourceGraphic" in2="r" scale="5"/>
+  </filter>
+</defs>
+<g filter="url(#mano)" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="7">
+<path d="M90,880 Q540.0,884 990,878" stroke="#1D2C5C"/>
+<g transform="translate(300,880) rotate(0) scale(1.0)"><path d="M0,-150 L-38,0" stroke="#1D2C5C"/><path d="M0,-150 L38,0" stroke="#1D2C5C"/><path d="M28,-275 L0,-150" stroke="#1D2C5C"/><path d="M28,-245 Q67.0,-185.0 118,-155" stroke="#1D2C5C"/><path d="M28,-245 Q52.0,-180.0 88,-145" stroke="#1D2C5C"/><circle cx="28" cy="-330" r="52" fill="#00FFC0" stroke="#1D2C5C"/><path d="M12,-342 L28,-336 L12,-330" stroke="#1D2C5C" stroke-width="5"/><path d="M64,-342 L48,-336 L64,-330" stroke="#1D2C5C" stroke-width="5"/><path d="M22,-308 L54,-308" stroke="#1D2C5C" stroke-width="5"/></g>
+<g transform="translate(220,470) rotate(0) scale(1)"><path d="M0,-16 Q12,4 0,12 Q-12,4 0,-16 Z" stroke="#1D2C5C" stroke-width="5"/></g><g transform="translate(254,488) rotate(0) scale(1)"><path d="M0,-16 Q12,4 0,12 Q-12,4 0,-16 Z" stroke="#1D2C5C" stroke-width="5"/></g><g transform="translate(214,514) rotate(0) scale(1)"><path d="M0,-16 Q12,4 0,12 Q-12,4 0,-16 Z" stroke="#1D2C5C" stroke-width="5"/></g>
+<rect x="370.0" y="650" width="300" height="230" rx="6" fill="#3421FF" stroke="#1D2C5C"/><path d="M496.0,650 L496.0,714.4 L544.0,714.4 L544.0,650" stroke="#1D2C5C" stroke-width="5"/>
+<g class="anim" data-palabra="2" data-efecto="pop"><rect x="720" y="220" width="230" height="190" rx="10" fill="#FFFFFF" stroke="#1D2C5C"/><rect x="720" y="220" width="230" height="47.5" rx="10" fill="#3421FF" stroke="#1D2C5C"/><line x1="784.4" y1="202" x2="784.4" y2="238" stroke="#1D2C5C"/><line x1="885.6" y1="202" x2="885.6" y2="238" stroke="#1D2C5C"/><text x="835.0" y="356.79999999999995" font-family="Poppins" font-weight="700" font-size="40" fill="#111111" stroke="none" text-anchor="middle">MAÑANA</text></g>
+<g class="anim" data-palabra="3" data-efecto="pop"><rect x="775.0" y="780" width="130" height="100" rx="6" fill="#3421FF" stroke="#1D2C5C"/><path d="M829.6,780 L829.6,808.0 L850.4,808.0 L850.4,780" stroke="#1D2C5C" stroke-width="5"/></g>
+</g>
+</svg>

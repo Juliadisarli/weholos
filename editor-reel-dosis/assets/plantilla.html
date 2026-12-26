@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Dosis</title>
+<style>
+  @font-face { font-family: Poppins; font-weight: 400; src: url("{{FUENTES}}/Poppins-Regular.ttf"); }
+  @font-face { font-family: Poppins; font-weight: 700; src: url("{{FUENTES}}/Poppins-Bold.ttf"); }
+  @font-face { font-family: Poppins; font-weight: 800; src: url("{{FUENTES}}/Poppins-ExtraBold.ttf"); }
+  @font-face { font-family: Caveat; font-weight: 400 700; src: url("{{FUENTES}}/Caveat.ttf"); }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; }
+  #lienzo { position: relative; width: 1080px; height: 1920px; font-family: Poppins, sans-serif; }
+  #handle { position: absolute; top: 72px; right: 72px; font-weight: 700; font-size: 36px; letter-spacing: 0.5px; }
+  #ilus { position: absolute; top: 150px; left: 0; width: 1080px; height: 1000px; }
+  #ilus svg { width: 1080px; height: 1000px; display: block; }
+  #ilus .anim { transform-box: fill-box; transform-origin: center bottom; }
+  #texto { position: absolute; top: 1180px; left: 80px; width: 920px; text-align: center;
+           font-weight: 700; font-size: 62px; line-height: 1.2; }
+  #texto .p { display: inline-block; margin: 0 0.12em; }
+  #texto .clave { font-weight: 800; font-size: 1.55em; line-height: 1.05; position: relative; }
+  #texto .clave.sub::after { content: ""; position: absolute; left: 4%; right: 4%; bottom: -0.02em; height: 0.12em;
+           border-radius: 1em; background: var(--sub, #00FFC0); transform: rotate(-1.5deg); }
+  #tarjeta { position: absolute; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center;
+             background: #00FFC0; color: #1D2C5C; }
+  #tarjeta .serie { font-weight: 800; font-size: 210px; line-height: 1; letter-spacing: -4px; }
+  #tarjeta .lema { font-weight: 700; font-size: 64px; margin-top: 18px; color: #3421FF; }
+  #tarjeta .cuenta { position: absolute; bottom: 330px; font-weight: 700; font-size: 54px; color: #1D2C5C; }
+</style>
+</head>
+<body>
+<div id="lienzo">
+  <div id="ilus"></div>
+  <div id="texto"></div>
+  <div id="handle">@weholos</div>
+  <div id="tarjeta"><div class="serie">{{SERIE}}</div><div class="lema">{{LEMA}}</div><div class="cuenta">@weholos</div></div>
+</div>
+<script>
+const DATOS = {{DATOS}};   // escenas.json
+const TIEMPOS = {{TIEMPOS}}; // voz/tiempos.json
+const SVGS = {{SVGS}};     // {n: "<svg…>"}
+const TARJETA = {{TARJETA_SEG}};
+const ANTICIPO = 0.06; // la palabra empieza a aparecer 60 ms antes de oírse, para que se perciba simultánea
+const COLORES = {  // solo dos fondos (decisión del 26/12/2026)
+  blanco:     {fondo: "#FFFFFF", texto: "#1D2C5C", acento: "#3421FF", sub: "#00FFC0"},
+  aguamarina: {fondo: "#00FFC0", texto: "#1D2C5C", acento: "#3421FF", sub: "#FFFFFF"},
+};
+const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9ñ]/g, "");
+const lienzo = document.getElementById("lienzo"), ilus = document.getElementById("ilus"),
+      texto = document.getElementById("texto"), handle = document.getElementById("handle"),
+      tarjeta = document.getElementById("tarjeta");
+
+// palabras de la voz agrupadas por escena
+const ESC = TIEMPOS.escenas.map((t, i) => {
+  const e = DATOS.escenas[i];
+  const voz = TIEMPOS.palabras.filter(w => w.ini >= t.ini - 0.01 && w.ini < t.fin - 0.01);
+  const claves = new Set(e.texto.filter(x => x.clave).map(x => norm(x.p)));
+  const subs = (t.palabras || []).map(w => ({...w, clave: claves.has(norm(w.p))}));
+  return {...e, ini: t.ini, fin: t.fin, voz, subs};
+});
+const FIN_VOZ = TIEMPOS.duracion;
+window.DURACION = FIN_VOZ + TARJETA;
+
+let actual = -1, anims = [], spans = [];
+const sal = (x) => Math.max(0, Math.min(1, x));
+const rebote = (x) => { const c = 1.7; x = x - 1; return 1 + (c + 1) * x * x * x + c * x * x; };
+
+function montar(i) {
+  const e = ESC[i], c = COLORES[e.fondo];
+  lienzo.style.background = c.fondo;
+  handle.style.color = c.texto;
+  texto.style.color = c.texto;
+  ilus.innerHTML = SVGS[e.n] || "";
+  anims = [...ilus.querySelectorAll(".anim")].map(g => {
+    const k = +g.dataset.palabra;
+    const w = e.voz[Math.min(k, e.voz.length - 1)];
+    return {g, efecto: g.dataset.efecto, t0: k === 0 || !w ? e.ini : w.ini};
+  });
+  // Subtítulo = exactamente lo que dice la voz; cada palabra aparece cuando se pronuncia.
+  texto.innerHTML = "";
+  texto.style.setProperty("--sub", c.sub);
+  spans = e.subs.map((w) => {
+    const s = document.createElement("span");
+    s.className = "p" + (w.clave ? " clave" + (e.subrayado ? " sub" : "") : "");
+    if (w.clave) s.style.color = c.acento;
+    s.textContent = w.p;
+    texto.appendChild(s);
+    texto.appendChild(document.createTextNode(" "));
+    return {s, t: w.ini - ANTICIPO};
+  });
+}
+
+function render(t) {
+  if (t >= FIN_VOZ) {
+    tarjeta.style.display = "flex";
+    const a = sal((t - FIN_VOZ) / 0.35);
+    tarjeta.style.opacity = a;
+    tarjeta.querySelector(".serie").style.transform = `scale(${0.85 + 0.15 * rebote(a)})`;
+    return;
+  }
+  tarjeta.style.display = "none";
+  const i = ESC.findIndex(e => t >= e.ini && t < e.fin);
+  if (i !== actual && i >= 0) { montar(i); actual = i; }
+  for (const {s, t: ts} of spans) {
+    const a = sal((t - ts) / 0.10);
+    s.style.opacity = a;
+    s.style.transform = `translateY(${(1 - a) * 22}px)`;
+  }
+  for (const {g, efecto, t0} of anims) {
+    const a = sal((t - t0) / 0.32);
+    g.style.opacity = efecto === "pop" ? sal(a * 3) : a;
+    if (efecto === "pop") g.style.transform = `scale(${0.4 + 0.6 * rebote(a)})`;
+    else if (efecto === "sube") g.style.transform = `translateY(${(1 - a) * 80}px)`;
+    else g.style.transform = "";
+  }
+  const turb = ilus.querySelector("feTurbulence");
+  if (turb) turb.setAttribute("seed", 1 + Math.floor(t * 8) % 3);
+}
+window.render = render;
+render(0);
+</script>
+</body>
+</html>

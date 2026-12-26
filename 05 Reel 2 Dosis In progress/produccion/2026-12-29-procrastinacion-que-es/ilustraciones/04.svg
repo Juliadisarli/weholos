@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1000" width="1080" height="1000">
+<defs>
+  <filter id="mano" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="1" result="r"/>
+    <feDisplacementMap in="SourceGraphic" in2="r" scale="5"/>
+  </filter>
+</defs>
+<g filter="url(#mano)" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="7">
+<g class="anim" data-palabra="2" data-efecto="fade"><text x="540" y="560" font-family="Caveat" font-weight="700" font-size="170" fill="#1D2C5C" stroke="none" text-anchor="middle" transform="rotate(0 540 560)">procrastinar</text></g>
+</g>
+</svg>

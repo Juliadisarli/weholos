@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1000" width="1080" height="1000">
+<defs>
+  <filter id="mano" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="1" result="r"/>
+    <feDisplacementMap in="SourceGraphic" in2="r" scale="5"/>
+  </filter>
+</defs>
+<g filter="url(#mano)" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="7">
+<path d="M90,880 Q540.0,884 990,878" stroke="#1D2C5C"/>
+<g transform="translate(260,880) rotate(0) scale(1.0)"><path d="M11.200000000000001,-150 L-50,-60 L-75,0" stroke="#1D2C5C"/><path d="M11.200000000000001,-150 L20,-70 L30,0" stroke="#1D2C5C"/><path d="M28,-275 L0,-150" stroke="#1D2C5C"/><path d="M28,-245 Q74.5,-225.0 105,-235" stroke="#1D2C5C"/><path d="M28,-245 Q74.5,-207.5 105,-200" stroke="#1D2C5C"/><circle cx="28" cy="-330" r="52" fill="#00FFC0" stroke="#1D2C5C"/><path d="M12,-342 L28,-336 L12,-330" stroke="#1D2C5C" stroke-width="5"/><path d="M64,-342 L48,-336 L64,-330" stroke="#1D2C5C" stroke-width="5"/><path d="M22,-308 L54,-308" stroke="#1D2C5C" stroke-width="5"/></g>
+<rect x="340.0" y="660" width="280" height="220" rx="6" fill="#3421FF" stroke="#1D2C5C"/><path d="M457.6,660 L457.6,721.6 L502.4,721.6 L502.4,660" stroke="#1D2C5C" stroke-width="5"/>
+<rect x="720" y="220" width="230" height="190" rx="10" fill="#FFFFFF" stroke="#1D2C5C"/><rect x="720" y="220" width="230" height="47.5" rx="10" fill="#3421FF" stroke="#1D2C5C"/><line x1="784.4" y1="202" x2="784.4" y2="238" stroke="#1D2C5C"/><line x1="885.6" y1="202" x2="885.6" y2="238" stroke="#1D2C5C"/><text x="835.0" y="356.79999999999995" font-family="Poppins" font-weight="700" font-size="40" fill="#111111" stroke="none" text-anchor="middle">MAÑANA</text>
+<g class="anim" data-palabra="2" data-efecto="pop"><path d="M640,620 Q750.0,545.0 860,520" stroke="#3421FF"/><path d="M842,544 L860,520 L830,518" stroke="#3421FF"/></g>
+</g>
+</svg>

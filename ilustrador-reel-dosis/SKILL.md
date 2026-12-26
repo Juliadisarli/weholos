@@ -21,10 +21,11 @@ description: "Dibuja las ilustraciones de un reel de la serie Dosis de Weholos c
    `python guionista-reel-dosis/scripts/exportar_escenas.py <guion.md> <carpeta_produccion>`
    Si el guion no está aprobado, el script se detiene. `--forzar` solo para pruebas internas, nunca para un reel que se publica.
 2. **Leer** `guionista-reel-dosis/references/estetica-visual.md` y el docstring de `scripts/dibujo.py` (qué piezas existen y cómo se usan).
-3. **Escribir `ilustraciones.py`** en la carpeta de producción, con una función `eN(fondo)` por escena. Partir del ejemplo del piloto: `05 Reel 2 Dosis In progress/produccion/2026-12-29-procrastinacion-que-es/ilustraciones.py`.
+3. **Escribir `ilustraciones.py`** en la carpeta de producción, con una función `eN(fondo)` por escena. Partir del ejemplo aprobado: `05 Reel 2 Dosis In progress/produccion/2026-12-29-procrastinacion-que-es-v2/ilustraciones.py`.
+   - La escena con `"tipo": "cierre"` (pantalla del artículo) no lleva dibujo: la arma el editor. El gancho relámpago tampoco: es solo texto. El ejemplo ya saltea el cierre.
    - Lienzo de 1080 × 1000 con el piso en y=880.
    - Usar `tinta(f)` para el trazo y `acento(f)` para la metáfora: así los colores siguen la rotación de fondos.
-   - **Construcción progresiva:** envolver con `aparece(svg, palabra=N, efecto=...)` lo que tiene que aparecer cuando la voz dice la palabra N de esa escena (se cuenta desde 0). Efectos: `pop`, `fade`, `sube`.
+   - **Construcción progresiva:** envolver con `aparece(svg, palabra=N, efecto=...)` lo que tiene que aparecer cuando la voz dice la palabra N de esa escena (se cuenta desde 0). Efectos: `pop`, `fade`, `sube`. Cada uno trae su sonido sutil (pop, roce, soplido), así que usar `aparece` solo en lo que importa: dos elementos a menos de 0,35 s comparten un solo sonido.
    - La metáfora mantiene tamaño, color y lugar de una escena a otra, salvo cuando el guion pide que cambie.
 4. **Si falta una pieza** (un objeto nuevo), agregarla a `dibujo.py` como función reutilizable, con el mismo estilo: trazo de 7 px, puntas redondeadas, colores planos de la paleta. No dibujar objetos sueltos dentro de `ilustraciones.py` si pueden servir para otros reels.
 5. **Generar** los SVG: `python <carpeta>/ilustraciones.py`.

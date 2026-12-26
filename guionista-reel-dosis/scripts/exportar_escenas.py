@@ -3,7 +3,8 @@
 Uso:
   python exportar_escenas.py <guion.md> <carpeta_produccion>
 
-Lee la tabla "Guion cuadro por cuadro" y la "Tarjeta final". Solo exporta guiones
+Lee la tabla "Guion cuadro por cuadro", la "Tarjeta final" y el campo "Artículo fuente"
+(<título> · <link>), con el que agrega al final la escena de cierre con la URL del artículo. Solo exporta guiones
 con estado "Aprobado" (pasar --forzar para un borrador de prueba).
 
 escenas.json:
@@ -11,7 +12,9 @@ escenas.json:
   "slug": "...", "titulo": "...", "tarjeta": "...",
   "escenas": [
     {"n": 1, "voz": "...", "texto": [{"p": "Dejarlo", "clave": false}, ...],
-     "subrayado": true, "ilustracion": "...", "fondo": "blanco"}
+     "subrayado": true, "ilustracion": "...", "fondo": "blanco"},
+    {"n": 21, "tipo": "cierre", "voz": "Encuentra el artículo completo en weholos punto com.",
+     "invita": "...", "articulo": "<título>", "url": "weholos.com/<slug>", ...}
   ]
 }
 """
@@ -21,6 +24,20 @@ import re
 import sys
 
 FONDOS = {"blanco", "aguamarina"}  # solo dos fondos (decisión del 26/12/2026)
+
+
+INVITA = "Encuentra el artículo completo"  # no usar "Lee": la voz lo dice como "Leé" (voseo)
+
+
+def _cierre(md, n):
+    """Pantalla del artículo: siempre igual, con el título y la URL del campo 'Artículo fuente'."""
+    m = re.search(r"\|\s*Artículo fuente\s*\|\s*(.+?)\s*·\s*https?://(\S+?)/?\s*\|", md)
+    if not m:
+        sys.exit("Falta el campo 'Artículo fuente' con el formato '<título> · <link>': el reel cierra con esa URL.")
+    voz = f"{INVITA} en weholos punto com."
+    return {"n": n, "tipo": "cierre", "voz": voz, "texto": [{"p": p, "clave": p == "weholos"} for p in voz.split()],
+            "subrayado": False, "ilustracion": "Ficha del artículo y su URL (la arma el editor)", "fondo": "aguamarina",
+            "articulo": m.group(1), "url": m.group(2), "invita": INVITA}
 
 
 def _celdas(linea):
@@ -61,6 +78,7 @@ def exportar(md_path, carpeta, forzar=False):
         escenas.append({"n": int(n), "voz": voz.replace("*", ""), "texto": _tokens(texto),
                         "subrayado": subrayado, "ilustracion": ilus, "fondo": fondo})
 
+    escenas.append(_cierre(md, max(e["n"] for e in escenas) + 1))
     tarjeta = re.search(r"## Tarjeta final\s+\"([^\"]+)\"", md)
     slug = os.path.splitext(os.path.basename(md_path))[0]
     datos = {"slug": slug, "titulo": titulo, "estado": estado,

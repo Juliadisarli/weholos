@@ -21,5 +21,9 @@ Un estreno por semana, los martes. Un artículo del blog se usa una sola vez, sa
 | 2026-12-25 | Nombre: **Dosis, una idea a la vez**. Firma: @weholos (sin logo ni QR en el reel) |
 | 2026-12-25 | Ilustraciones vectoriales escritas como código (skill ilustrador-reel-dosis) |
 | 2026-12-25 | Voz con ElevenLabs, plan gratuito para empezar (revisar licencia comercial antes de publicar) |
-| Pendiente | API key de ElevenLabs y voz oficial de la serie |
+| 2026-12-25 | Voz oficial: "Dosis - Latina neutra" (ElevenLabs, diseñada para la serie), velocidad 1.03. Reemplaza a la voz de prueba |
+| 2026-12-25 | El reel abre con el gancho relámpago de 2 s, a pantalla completa y sin voz; después sigue la escena del gancho |
+| 2026-12-25 | Antes de la tarjeta final, pantalla con el título y la URL del artículo del blog |
+| 2026-12-25 | Sonidos muy sutiles cuando algo aparece, sintetizados (sin licencias) |
+| Pendiente | Licencia comercial de ElevenLabs (la cuenta está en el plan gratuito) |
 | Pendiente | Música de fondo con licencia |

@@ -1,7 +1,7 @@
 """Genera la voz en off de un Dosis y los tiempos de cada palabra y escena.
 
 Uso:
-  python generar_voz.py <carpeta_produccion> [--motor elevenlabs|edge] [--voz ID] [--velocidad 1.0]
+  python generar_voz.py <carpeta_produccion> [--motor elevenlabs|edge] [--voz ID] [--velocidad 1.03]
 
 Lee <carpeta>/escenas.json y escribe:
   <carpeta>/voz/voz.mp3
@@ -9,7 +9,7 @@ Lee <carpeta>/escenas.json y escribe:
   (escenas[].palabras = cada palabra del guion, con su puntuación, y el momento exacto en que se dice)
 
 Motores:
-  elevenlabs (por defecto): necesita la variable de entorno ELEVENLABS_API_KEY.
+  elevenlabs (por defecto): necesita ELEVENLABS_API_KEY, en el entorno o en el .env de la raíz del repo.
      Usa el endpoint /with-timestamps (tiempos por letra) y el modelo eleven_multilingual_v2.
   edge: voces neuronales gratuitas de Microsoft (paquete edge-tts). Solo para pruebas:
      usa un servicio no oficial y puede dejar de funcionar.
@@ -24,8 +24,27 @@ import sys
 import unicodedata
 import urllib.request
 
-VOZ_ELEVEN = "EXAVITQu4vr4xnSDxMaL"  # voz prediseñada; reemplazar por la elegida (ver SKILL.md)
+VOZ_ELEVEN = "75vOBj0SMxCPWZ2KIcsj"  # voz oficial: "Dosis - Latina neutra" (ver SKILL.md)
+FUERA_DE_VOZ = 4.0  # gancho relámpago (2 s) + tarjeta final (2 s), los suma el editor
 VOZ_EDGE = "en-US-AvaMultilingualNeural"  # habla español nativo; la más natural de las gratuitas
+
+
+def _key():
+    """ELEVENLABS_API_KEY del entorno o, si no está, del .env de la raíz del repo (ignorado por git)."""
+    if os.environ.get("ELEVENLABS_API_KEY"):
+        return os.environ["ELEVENLABS_API_KEY"]
+    carpeta = os.path.dirname(os.path.abspath(__file__))
+    while True:
+        env = os.path.join(carpeta, ".env")
+        if os.path.isfile(env):
+            for linea in open(env, encoding="utf-8-sig"):
+                k, _, v = linea.partition("=")
+                if k.strip() == "ELEVENLABS_API_KEY" and v.strip():
+                    return v.strip().strip("\"'")
+        arriba = os.path.dirname(carpeta)
+        if arriba == carpeta:
+            return None
+        carpeta = arriba
 
 
 def _letras(s):
@@ -36,7 +55,7 @@ def _letras(s):
 # ---------- motores ----------
 
 def eleven(texto, voz, velocidad, mp3):
-    key = os.environ.get("ELEVENLABS_API_KEY")
+    key = _key()
     if not key:
         sys.exit("Falta ELEVENLABS_API_KEY. Ver SKILL.md, sección 'Conectar ElevenLabs'.")
     body = json.dumps({
@@ -144,7 +163,7 @@ def main():
     ap.add_argument("carpeta")
     ap.add_argument("--motor", default="elevenlabs", choices=["elevenlabs", "edge"])
     ap.add_argument("--voz")
-    ap.add_argument("--velocidad", type=float, default=1.0)
+    ap.add_argument("--velocidad", type=float, default=1.03)
     a = ap.parse_args()
 
     datos = json.load(open(os.path.join(a.carpeta, "escenas.json"), encoding="utf-8"))
@@ -165,6 +184,12 @@ def main():
     json.dump(salida, open(os.path.join(a.carpeta, "voz", "tiempos.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
     print(f"Voz: {mp3} · {dur:.1f} s · {len(palabras)} palabras · {len(escenas)} escenas")
+    total, ritmo = dur + FUERA_DE_VOZ, len(palabras) / dur
+    print(f"Reel completo: {total:.1f} s · {ritmo:.1f} palabras por segundo")
+    if not 45 <= total <= 60:
+        print("AVISO: el reel tiene que durar entre 45 y 60 s. Ajustar --velocidad o recortar el guion.")
+    if ritmo > 2.8:
+        print("AVISO: suena apurada. Generar otra toma: el ritmo cambia de una a otra aun con la misma velocidad.")
     for e in escenas:
         print(f"  escena {e['n']:>2}: {e['ini']:6.2f} – {e['fin']:6.2f}")
 

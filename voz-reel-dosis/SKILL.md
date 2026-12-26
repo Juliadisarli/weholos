@@ -11,12 +11,14 @@ description: "Genera la voz en off de un reel de la serie Dosis con ElevenLabs (
 
 1. Confirmar que existe `<carpeta_produccion>/escenas.json` (lo crea el paso 2 con `exportar_escenas.py`).
 2. Generar:
-   `python voz-reel-dosis/scripts/generar_voz.py <carpeta_produccion> --motor elevenlabs --voz <VOICE_ID>`
+   `python voz-reel-dosis/scripts/generar_voz.py <carpeta_produccion>`
+   Usa por defecto la voz oficial y su velocidad. `--voz` y `--velocidad` solo para probar otra cosa.
 3. **Validar la sincronía** con `python editor-reel-dosis/scripts/validar_sincronia.py <carpeta>`: el subtítulo tiene que coincidir con la voz en texto y en tiempo.
 4. **Revisar la duración** que imprime el script: tiene que quedar entre 45 y 60 s.
-   - Si se pasa, subir `--velocidad` (de 1.05 a 1.15) o pedir recortes en el guion.
-   - Si queda corta, bajarla (0.95).
-   - No pasar de 1.2: se pierde la calidez.
+   - Se cuenta el reel completo: voz + 4 s de gancho y tarjeta, a unas 2,5 palabras por segundo.
+   - **Cada toma sale distinta**, aun con velocidades parecidas: casi el mismo guion dio 57 s a 1.10, 44,8 s a 1.15 y 54,9 s a 1.03. Si sale apurada o larga, primero generar otra toma, guardando antes una copia de la anterior.
+   - Si sigue larga, pedir recortes en el guion antes que acelerar. No pasar de 1.1: suena apurada.
+   - Cada toma gasta créditos (unos 850 caracteres).
 5. **Escuchar** `voz/voz.mp3` entero. Revisar:
    - nombres propios y palabras extranjeras ("Piers Steel", "cras");
    - pausas en las comas;
@@ -27,11 +29,8 @@ description: "Genera la voz en off de un reel de la serie Dosis con ElevenLabs (
 
 ## Conectar ElevenLabs (una sola vez)
 
-1. Crear la cuenta en elevenlabs.io y generar una API key (Settings → API Keys).
-2. Guardarla como variable de entorno de Windows. La key no se pega en el chat ni en el repo:
-   `setx ELEVENLABS_API_KEY "la-key"`
-   Después cerrar y volver a abrir VS Code.
-3. Elegir la voz: mujer, relajada, dicción humana (no locutora de noticias). En la Voice Library, filtrar por español y acento latinoamericano neutro, escuchar 3 o 4 voces con el mismo fragmento del guion, y copiar el **Voice ID** de la elegida. Anotarlo abajo como voz oficial de la serie.
+1. Desde la raíz del repo, correr `npx -y @elevenlabs/cli@latest onboard init` y aprobar el acceso en el navegador, con la misma cuenta donde está guardada la voz oficial.
+2. La key queda en el archivo `.env` de la raíz, que git ignora, y el script la lee de ahí. También sirve la variable de entorno `ELEVENLABS_API_KEY`. La key no se pega en el chat ni se sube al repo.
 
 **Plan gratuito:** alcanza para unos 10 minutos de voz por mes, es decir, unos 8 a 10 Dosis con sus pruebas. Ojo: el plan gratuito **no incluye licencia comercial y pide atribución a ElevenLabs**. Para publicar en la cuenta de una marca conviene el plan Starter, que sí la incluye. Revisar las condiciones vigentes antes del primer estreno.
 
@@ -44,11 +43,16 @@ description: "Genera la voz en off de un reel de la serie Dosis con ElevenLabs (
 | Dato | Valor |
 |---|---|
 | Motor | ElevenLabs · eleven_multilingual_v2 |
-| Voice ID | _pendiente: elegirla al conectar ElevenLabs_ |
-| Velocidad habitual | _pendiente_ |
+| Nombre | Dosis - Latina neutra (elegida el 25/12/2026) |
+| Voice ID | `75vOBj0SMxCPWZ2KIcsj` |
+| Cómo suena | Mujer hispanoamericana, acento latino neutro, cálida, relajada y cercana |
+| Velocidad habitual | 1.03 |
+
+Es una voz diseñada en la cuenta de ElevenLabs conectada, no de la Voice Library: por eso funciona por API también en el plan gratuito. Las voces de la Voice Library dan error 402 sin plan pago.
 
 ## Pronunciación
 
 | Palabra | Cómo escribirla en la voz |
 |---|---|
-| _(se completa a medida que aparezcan)_ | |
+| Lee (imperativo) | No usarla: suena "Leé". Cambiar por "Encuentra" |
+| weholos.com | weholos punto com |

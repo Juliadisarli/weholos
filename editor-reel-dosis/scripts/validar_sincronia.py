@@ -99,7 +99,10 @@ def main():
     difs, coinciden = [], 0
     for bloque in sm.get_matching_blocks():
         for k in range(bloque.size):
-            s, o = subs[bloque.a + k], oido[bloque.b + k]
+            i = bloque.a + k
+            s, o = subs[i], oido[bloque.b + k]
+            if o["p"].startswith(".") and i and norm(subs[i - 1]["p"]) == "punto":
+                s = subs[i - 1]  # Whisper escribe "punto com" como ".com": su inicio es el de "punto"
             difs.append((abs(s["ini"] - o["ini"]), s, o))
             coinciden += 1
     cobertura = coinciden / max(1, len(subs))

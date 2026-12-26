@@ -36,6 +36,7 @@ El público principal está en Hispanoamérica (Argentina, México, Colombia, Ch
 - **Plural:** ustedes, nunca vosotros.
 - **Palabras neutras:** celular (no móvil), computadora (no ordenador), auto (no coche), plata o dinero (mejor "dinero"), lindo/bonito (mejor "bonito").
 - **Sin regionalismos:** nada de "vale", "guay", "che", "boludo", "chido", "bacán", "guita". Tampoco palabras con doble sentido en algún país (por ejemplo, "coger").
+- **Sin imperativos que se confundan con voseo:** la voz dice "Lee" como "Leé". Usar otro verbo ("Encuentra", "Descubre").
 - **Ritmo:** se lee en voz alta antes de dar el guion por terminado. Si una frase no se puede decir de un solo aliento, se parte.
 
 ## Datos de entrada
@@ -44,7 +45,7 @@ El público principal está en Hispanoamérica (Argentina, México, Colombia, Ch
 |---|---|---|
 | Artículo | No | Si no lo dicen, proponer 3 candidatos (ver paso 1) |
 | Fecha de estreno | No | El próximo martes libre del registro (sale un Dosis por semana) |
-| Duración | No | 45 a 60 s (130 a 170 palabras) |
+| Duración | No | 45 a 60 s en total (110 a 140 palabras, con el cierre del artículo incluido) |
 | Serie editorial | No | La que mejor encaje con el artículo |
 | Cierre | No | Pregunta al espectador o mini ejercicio de 1 a 5 min |
 
@@ -71,13 +72,15 @@ El público principal está en Hispanoamérica (Argentina, México, Colombia, Ch
 7. **Describir cada cuadro:** subtítulo, ilustración (qué hay y qué cambia respecto del cuadro anterior) y fondo (solo blanco o aguamarina, ver `estetica-visual.md`).
    - El **subtítulo es exactamente la voz** de ese cuadro, con la palabra clave entre `**`. La palabra clave tiene que estar dicha en la voz (si la voz dice "cinco", la clave es "cinco", no "5"). Esta descripción es la que usa la skill de ilustraciones: tiene que ser concreta.
 8. **Validar:**
-   - duración de 45 a 60 s y de 130 a 170 palabras;
+   - duración total de 45 a 60 s y de 110 a 140 palabras, contando las 8 de la pantalla del artículo;
+   - el gancho (cuadro 1) tiene de 4 a 8 palabras y una palabra clave: el editor lo repite gigante en los primeros 2 s;
+   - "Artículo fuente" tiene el formato `<título> · <link>` y el link abre: de ahí sale la URL que se ve al final;
    - el gancho se entiende sin audio;
    - la metáfora aparece al menos 3 veces;
    - nada de lo prohibido en las reglas de marca (promesas de salud, diagnósticos, cifras sin fuente, "cura", "milagro");
    - temas de salud física o alimentación: consejo general, sin indicaciones médicas, con la sugerencia de consultar a un profesional si aplica;
    - ninguna palabra regional de la lista de voz;
-   - un solo CTA.
+   - un solo CTA. La pantalla del artículo es fija de la serie y no cuenta como CTA: no escribirla en la tabla, la agrega `exportar_escenas.py`.
 9. **Guardar** el guion con `references/plantilla-guion.md` en `05 Reel 2 Dosis In progress/guiones/AAAA-MM-DD-<slug>.md` (la fecha es la de estreno), con estado **Pendiente de aprobación** y el checklist de revisión completo al final.
 10. **Anotar** el artículo en `guiones/registro.md`: fecha de estreno, slug, título del guion, pilar y estado.
 11. **Entregar** un resumen corto: gancho, metáfora, duración, qué hay que verificar y qué tiene que decidir quien apruebe.

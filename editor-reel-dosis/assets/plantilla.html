@@ -20,11 +20,29 @@
   #texto .clave { font-weight: 800; font-size: 1.55em; line-height: 1.05; position: relative; }
   #texto .clave.sub::after { content: ""; position: absolute; left: 4%; right: 4%; bottom: -0.02em; height: 0.12em;
            border-radius: 1em; background: var(--sub, #00FFC0); transform: rotate(-1.5deg); }
+  /* Gancho relámpago: solo texto, a pantalla completa */
+  #lienzo.gancho #ilus { display: none; }
+  #lienzo.gancho #texto { top: 0; left: 50px; width: 980px; height: 1920px; padding-bottom: 130px; box-sizing: border-box;
+           display: flex; flex-wrap: wrap; align-content: center; justify-content: center; font-size: 150px; line-height: 1.12; font-weight: 800; }
+  #lienzo.gancho #texto .p { margin: 0 0.13em; }
+  #lienzo.gancho #texto .clave { font-size: 1.5em; line-height: 1.15; margin-top: 0.1em; }
+  #lienzo.gancho #texto .clave.sub::after { bottom: 0.02em; transform: rotate(-1.5deg) scaleX(var(--trazo, 0)); transform-origin: left; }
   #tarjeta { position: absolute; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center;
              background: #00FFC0; color: #1D2C5C; }
   #tarjeta .serie { font-weight: 800; font-size: 210px; line-height: 1; letter-spacing: -4px; }
   #tarjeta .lema { font-weight: 700; font-size: 64px; margin-top: 18px; color: #3421FF; }
   #tarjeta .cuenta { position: absolute; bottom: 330px; font-weight: 700; font-size: 54px; color: #1D2C5C; }
+  /* Cierre: ficha del artículo del blog con su URL */
+  #cierre { position: absolute; inset: 0; display: none; background: #00FFC0; color: #1D2C5C; text-align: center; }
+  #cierre .invita { position: absolute; top: 270px; left: 90px; width: 900px; font-weight: 800; font-size: 88px; line-height: 1.1; }
+  #cierre .ficha { position: absolute; top: 540px; left: 110px; width: 860px; box-sizing: border-box; padding: 56px 56px 64px;
+             background: #FFFFFF; border: 7px solid #1D2C5C; border-radius: 36px; text-align: left; }
+  #cierre .ficha .rot { font-weight: 700; font-size: 38px; color: #3421FF; }
+  #cierre .ficha .tit { font-weight: 800; font-size: 66px; line-height: 1.15; margin-top: 14px; }
+  #cierre .url { position: absolute; top: 1010px; left: 60px; width: 960px; box-sizing: border-box; padding: 38px 30px 42px;
+             background: #3421FF; color: #FFFFFF; border-radius: 40px; font-weight: 800; line-height: 1.15; }
+  #cierre .url .dom { font-size: 96px; }
+  #cierre .url .ruta { font-size: 68px; color: #00FFC0; white-space: nowrap; display: inline-block; }
 </style>
 </head>
 <body>
@@ -32,6 +50,8 @@
   <div id="ilus"></div>
   <div id="texto"></div>
   <div id="handle">@weholos</div>
+  <div id="cierre"><div class="invita"></div><div class="ficha"><div class="rot">Blog de Weholos</div><div class="tit"></div></div>
+    <div class="url"><div class="dom"></div><div class="ruta"></div></div></div>
   <div id="tarjeta"><div class="serie">{{SERIE}}</div><div class="lema">{{LEMA}}</div><div class="cuenta">@weholos</div></div>
 </div>
 <script>
@@ -39,6 +59,7 @@ const DATOS = {{DATOS}};   // escenas.json
 const TIEMPOS = {{TIEMPOS}}; // voz/tiempos.json
 const SVGS = {{SVGS}};     // {n: "<svg…>"}
 const TARJETA = {{TARJETA_SEG}};
+const PORTADA = {{PORTADA_SEG}}; // gancho relámpago antes de que empiece la voz
 const ANTICIPO = 0.06; // la palabra empieza a aparecer 60 ms antes de oírse, para que se perciba simultánea
 const COLORES = {  // solo dos fondos (decisión del 26/12/2026)
   blanco:     {fondo: "#FFFFFF", texto: "#1D2C5C", acento: "#3421FF", sub: "#00FFC0"},
@@ -47,7 +68,7 @@ const COLORES = {  // solo dos fondos (decisión del 26/12/2026)
 const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9ñ]/g, "");
 const lienzo = document.getElementById("lienzo"), ilus = document.getElementById("ilus"),
       texto = document.getElementById("texto"), handle = document.getElementById("handle"),
-      tarjeta = document.getElementById("tarjeta");
+      cierre = document.getElementById("cierre"), tarjeta = document.getElementById("tarjeta");
 
 // palabras de la voz agrupadas por escena
 const ESC = TIEMPOS.escenas.map((t, i) => {
@@ -58,15 +79,31 @@ const ESC = TIEMPOS.escenas.map((t, i) => {
   return {...e, ini: t.ini, fin: t.fin, voz, subs};
 });
 const FIN_VOZ = TIEMPOS.duracion;
-window.DURACION = FIN_VOZ + TARJETA;
+window.DURACION = PORTADA + FIN_VOZ + TARJETA;
+const FINAL = ESC.find(e => e.tipo === "cierre");
+if (!FINAL) throw new Error("Falta la escena de cierre con la URL del artículo");
+{
+  const [dom, ...ruta] = FINAL.url.split("/");
+  cierre.querySelector(".invita").textContent = FINAL.invita;
+  cierre.querySelector(".tit").textContent = FINAL.articulo;
+  cierre.querySelector(".dom").textContent = dom + "/";
+  cierre.querySelector(".ruta").textContent = ruta.join("/");
+  document.fonts.ready.then(() => {  // slugs largos: achicar hasta que entren en una línea
+    cierre.style.display = "block";
+    const r = cierre.querySelector(".ruta");
+    for (let px = 68; r.offsetWidth > 890 && px > 30; px -= 2) r.style.fontSize = px + "px";
+    render(ultimo);
+  });
+}
 
-let actual = -1, anims = [], spans = [];
+let ultimo = 0, actual = -1, anims = [], spans = [];
 const sal = (x) => Math.max(0, Math.min(1, x));
 const rebote = (x) => { const c = 1.7; x = x - 1; return 1 + (c + 1) * x * x * x + c * x * x; };
 
 function montar(i) {
   const e = ESC[i], c = COLORES[e.fondo];
   lienzo.style.background = c.fondo;
+  lienzo.className = "";
   handle.style.color = c.texto;
   texto.style.color = c.texto;
   ilus.innerHTML = SVGS[e.n] || "";
@@ -89,7 +126,29 @@ function montar(i) {
   });
 }
 
+// Gancho relámpago en dos golpes: cuadro 0 = frase entera sobre blanco (sirve de miniatura);
+// a los GOLPE segundos corta a aguamarina, la palabra clave salta y se subraya. El editor suma el sonido.
+const GOLPE = 0.7;
+function portada(t) {
+  if (actual !== "portada") { montar(0); actual = "portada"; lienzo.className = "gancho"; }
+  tarjeta.style.display = cierre.style.display = "none";
+  const dos = t >= GOLPE, c = COLORES[dos ? "aguamarina" : "blanco"];
+  const z = 1 - sal((t - (dos ? GOLPE : 0)) / 0.18);
+  lienzo.style.background = c.fondo;
+  texto.style.setProperty("--sub", c.sub);
+  texto.style.setProperty("--trazo", sal((t - GOLPE - 0.1) / 0.25));
+  texto.style.transform = `scale(${(dos ? 1 : 0.94) + 0.03 * z * z}) rotate(${dos ? Math.sin(t * 90) * 1.2 * z : 0}deg)`;
+  spans.forEach(({s}) => {
+    s.style.opacity = 1;
+    s.style.transform = dos && s.classList.contains("clave") ? `scale(${1 + 0.12 * z})` : "none";
+  });
+}
+
 function render(t) {
+  if (t < PORTADA) { ultimo = t; portada(t); return; }
+  ultimo = t;
+  t -= PORTADA;
+  texto.style.transform = "none";
   if (t >= FIN_VOZ) {
     tarjeta.style.display = "flex";
     const a = sal((t - FIN_VOZ) / 0.35);
@@ -98,6 +157,17 @@ function render(t) {
     return;
   }
   tarjeta.style.display = "none";
+  if (t >= FINAL.ini) {
+    // La URL entra enseguida (no espera a la voz) para que haya tiempo de leerla.
+    cierre.style.display = "block";
+    [[".invita", 0], [".ficha", 0.12], [".url", 0.35]].forEach(([q, d]) => {
+      const x = sal((t - FINAL.ini - d) / 0.3), el = cierre.querySelector(q);
+      el.style.opacity = sal(x * 2);
+      el.style.transform = `scale(${0.8 + 0.2 * rebote(x)})`;
+    });
+    return;
+  }
+  cierre.style.display = "none";
   const i = ESC.findIndex(e => t >= e.ini && t < e.fin);
   if (i !== actual && i >= 0) { montar(i); actual = i; }
   for (const {s, t: ts} of spans) {
@@ -116,6 +186,21 @@ function render(t) {
   if (turb) turb.setAttribute("seed", 1 + Math.floor(t * 8) % 3);
 }
 window.render = render;
+
+// Momentos con sonido (los lee renderizar.py): cada elemento que aparece, las claves subrayadas, la URL y la tarjeta.
+window.EVENTOS = () => {
+  const SON = {pop: "pop", sube: "soplo", fade: "roce"}, ev = [{t: 0, s: "golpe"}, {t: GOLPE, s: "golpe"}];
+  ESC.forEach((e, i) => {
+    if (e.tipo === "cierre") { ev.push({t: PORTADA + e.ini + 0.12, s: "pop"}, {t: PORTADA + e.ini + 0.4, s: "campanita"}); return; }
+    montar(i);
+    anims.forEach(a => ev.push({t: PORTADA + a.t0, s: SON[a.efecto]}));
+    const k = e.subrayado && e.subs.find(w => w.clave);
+    if (k) ev.push({t: PORTADA + k.ini, s: "campanita"});
+  });
+  ev.push({t: PORTADA + FIN_VOZ, s: "pop"});
+  actual = -1;
+  return ev;
+};
 render(0);
 </script>
 </body>

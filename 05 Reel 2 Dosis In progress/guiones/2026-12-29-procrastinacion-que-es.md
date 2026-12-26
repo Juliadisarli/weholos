@@ -8,7 +8,7 @@
 | Pilar | Salud (mente y emociones) |
 | Serie editorial | Algo que aprendimos en Weholos, con cierre de Tu momento Weholos |
 | Metáfora central | Una caja (la tarea) que el personaje empuja de un día del calendario al siguiente |
-| Duración estimada | 53 s · 140 palabras |
+| Duración | 58,9 s en total (gancho 2 s + voz 54,9 s + tarjeta 2 s) · 138 palabras |
 | Autoridad citada | Piers Steel, profesor de la Universidad de Calgary (Canadá) e investigador de la procrastinación · fuentes abajo · verificado |
 | CTA | Comentar qué caja vas a abrir hoy |
 
@@ -22,11 +22,13 @@ Dejarlo para mañana no es pereza. Así lo explica Piers Steel, investigador de 
 
 Imagina tu tarea como una caja. Hoy pesa. Mañana parece más liviana. Entonces la empujas al día siguiente. ¿Y qué pasa mañana? La caja sigue ahí. Y ahora, con culpa encima.
 
-¿Por qué lo hacemos? Dos cosas. Una: lo fácil y rápido siempre tienta más. Dos: no confiamos en poder terminarla. Y según Steel, el perfeccionismo no es la causa principal.
+¿Por qué lo hacemos? Dos cosas. Una: lo fácil y rápido siempre tienta más. Dos: no confiamos en poder terminarla.
 
 Pero hay una buena noticia: la caja no hay que levantarla entera. Solo abrirla. Prueba la regla de los cinco minutos: elige esa tarea y dale solo cinco minutos, hoy. Muchas veces, empezar es lo más difícil.
 
 ¿Qué caja vienes dejando para mañana?
+
+Encuentra el artículo completo en weholos punto com.
 
 ## Guion cuadro por cuadro
 
@@ -45,13 +47,18 @@ Pero hay una buena noticia: la caja no hay que levantarla entera. Solo abrirla. 
 | 11 | 0:26–0:28 | ¿Por qué lo hacemos? Dos cosas. | ¿Por qué lo hacemos? **Dos** cosas. | Dos círculos numerados: 1 y 2. | Aguamarina |
 | 12 | 0:28–0:31 | Una: lo fácil y rápido siempre tienta más. | Una: lo **fácil** y rápido siempre tienta más. | Círculo 1: el monigote mira un celular que brilla mientras la caja queda atrás. | Aguamarina |
 | 13 | 0:31–0:33 | Dos: no confiamos en poder terminarla. | Dos: no **confiamos** en poder terminarla. | Círculo 2: la caja con una montaña detrás y el monigote chiquito al pie. | Aguamarina |
-| 14 | 0:33–0:37 | Y según Steel, el perfeccionismo no es la causa principal. | Y según Steel, el perfeccionismo **no** es la causa principal. | Un monigote con lupa revisando un cuadro torcido, tachado con una cruz aguamarina. | Blanco |
-| 15 | 0:37–0:41 | Pero hay una buena noticia: la caja no hay que levantarla entera. | Pero hay una buena noticia: la caja no hay que levantarla **entera.** | Vuelve la caja grande. Chispas violeta alrededor. | Aguamarina |
-| 16 | 0:41–0:42 | Solo abrirla. | Solo **abrirla.** (subrayado a mano) | Se abre la tapa de la caja y sale luz. | Aguamarina |
-| 17 | 0:42–0:44 | Prueba la regla de los cinco minutos: | Prueba la regla de los **cinco minutos:** | Un reloj grande marca 5 minutos. | Blanco |
-| 18 | 0:44–0:48 | elige esa tarea y dale solo cinco minutos, hoy. | elige esa tarea y dale solo cinco minutos, **hoy.** | El monigote saca un primer objeto de la caja; el reloj avanza. La hoja del calendario dice "HOY". | Blanco |
-| 19 | 0:48–0:50 | Muchas veces, empezar es lo más difícil. | Muchas veces, **empezar** es lo más difícil. | La caja ya está medio vacía y el monigote sonríe. | Blanco |
-| 20 | 0:50–0:53 | ¿Qué caja vienes dejando para mañana? | ¿Qué **caja** vienes dejando para mañana? | Una caja cerrada sola sobre la línea de piso con un signo de pregunta aguamarina. | Aguamarina |
+| 15 | 0:37–0:41 | Pero hay una buena noticia: la caja no hay que levantarla entera. | Pero hay una buena noticia: la caja no hay que levantarla **entera.** | Vuelve la caja grande. Chispas violeta alrededor. | Blanco |
+| 16 | 0:41–0:42 | Solo abrirla. | Solo **abrirla.** (subrayado a mano) | Se abre la tapa de la caja y sale luz. | Blanco |
+| 17 | 0:42–0:44 | Prueba la regla de los cinco minutos: | Prueba la regla de los **cinco minutos:** | Un reloj grande marca 5 minutos. | Aguamarina |
+| 18 | 0:44–0:48 | elige esa tarea y dale solo cinco minutos, hoy. | elige esa tarea y dale solo cinco minutos, **hoy.** | El monigote saca un primer objeto de la caja; el reloj avanza. La hoja del calendario dice "HOY". | Aguamarina |
+| 19 | 0:48–0:50 | Muchas veces, empezar es lo más difícil. | Muchas veces, **empezar** es lo más difícil. | La caja ya está medio vacía y el monigote sonríe. | Aguamarina |
+| 20 | 0:50–0:53 | ¿Qué caja vienes dejando para mañana? | ¿Qué **caja** vienes dejando para mañana? | Una caja cerrada sola sobre la línea de piso con un signo de pregunta violeta. | Blanco |
+
+El cuadro 14 (perfeccionismo) se quitó el 25/12/2026 para no pasar de 60 s; la numeración se mantiene porque los dibujos la usan. Los tiempos de la tabla son la estimación original: los reales están en `voz/tiempos.json`.
+
+## Pantalla del artículo
+
+La agrega sola la exportación, con el título y el link de "Artículo fuente". Voz: "Encuentra el artículo completo en weholos punto com." En pantalla: título del artículo y `weholos.com/procrastinacion-que-es`.
 
 ## Tarjeta final
 
@@ -64,7 +71,6 @@ Pero hay una buena noticia: la caja no hay que levantarla entera. Solo abrirla. 
 | Piers Steel es profesor en la Universidad de Calgary e investiga la procrastinación | [Haskayne School of Business, U. de Calgary](https://haskayne.ucalgary.ca/news/procrastination-isnt-your-fault-its-your-responsibility) · [The Procrastination Equation (libro)](https://oreilly.com/library/view/the-procrastination-equation/9780273767725) | ok |
 | "Revisó cientos de estudios" | Metaanálisis de Steel en *Psychological Bulletin* (2007, vol. 133, pp. 65-94), que reúne cientos de fuentes · [EurekAlert](https://www.eurekalert.org/news-releases/578816) | ok |
 | Lo fácil tienta más (impulsividad) y la poca confianza en terminar como causas | [Scientific American](https://www.scientificamerican.com/article/why-do-today-what-you-can/) · [Maclean's](https://macleans.ca/education/university/procrastination-down-to-a-science) | ok |
-| El perfeccionismo no es la causa principal | Mismas fuentes de Steel | ok |
 | "Procrastinar" viene del latín, de *cras*, "mañana" | [Diccionario de la RAE](https://dle.rae.es/procrastinar) · [Etymonline](https://www.etymonline.com/index.php?term=procrastination) | ok |
 | Regla de los 5 minutos | Artículo del blog (consejo práctico, no un dato) | ok |
 | "No es pereza" | Interpretación de Weholos de lo que dice Steel: impulsividad y confianza, no falta de ganas | **revisar el tono** |
@@ -86,7 +92,6 @@ Comenta qué caja vas a abrir hoy.
 ## Para decidir en la aprobación
 
 - **Gancho:** "Dejarlo para mañana no es pereza." Alternativa más directa: "Procrastinar significa, literalmente, dejarlo para mañana."
-- **Cuadro 14 (perfeccionismo):** suma un dato que sorprende, pero alarga el reel 4 s. Si queda largo, se puede cortar.
 - **"Liviana" (cuadro 7):** se entiende en toda Latinoamérica; en México es más común "ligera". Elegir una.
 
 ## Producción
@@ -95,7 +100,8 @@ Comenta qué caja vas a abrir hoy.
 |---|---|
 | Piloto técnico (25/12/2026) | `produccion/2026-12-29-procrastinacion-que-es/reel.mp4` · 58,7 s. Se produjo **antes de aprobar el guion** (`--forzar`) y con la voz de prueba `es-MX-DaliaNeural` (edge) a velocidad 1.18, para probar la línea completa. No publicar esta versión. |
 | Piloto 2 (26/12/2026) | Fondos solo blanco y aguamarina; subtítulos iguales a la voz y sincronizados palabra por palabra; voz de prueba Ava Multilingual (edge) a 0.95 · 58,5 s. Sincronía validada: desfase promedio 44 ms, máximo 193 ms (`validacion_sincronia.md`) |
-| Versión para publicar | Pendiente: aprobar el guion, generar la voz con ElevenLabs y volver a renderizar |
+| Versión 2 (25/12/2026) | `produccion/2026-12-29-procrastinacion-que-es-v2/reel.mp4` · 58,9 s. Gancho relámpago de 2 s, voz ElevenLabs "Dosis - Latina neutra" a 1.03, sonidos sutiles, pantalla del artículo y tarjeta final. Sincronía OK: promedio 77 ms, máximo 236 ms. Es la versión de referencia de las skills. |
+| Para publicar | Pendiente: completar el checklist, marcar el guion como aprobado y resolver la licencia comercial de ElevenLabs (cuenta en plan gratuito) |
 
 ## Checklist de revisión manual
 

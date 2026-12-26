@@ -29,6 +29,9 @@ El texto de la voz en off seguido, sin tabla, para leerlo de corrido y sentir el
 |---|---|---|---|---|---|
 | 1 | 0:00–0:03 | … | la misma frase con la **palabra clave** | … | Blanco / Aguamarina |
 
+## Pantalla del artículo
+La agrega la exportación con el título y el link de "Artículo fuente". Voz fija: "Encuentra el artículo completo en weholos punto com." (sumarla también al final del guion para leer en voz alta).
+
 ## Tarjeta final
 "Dosis, una idea a la vez" · fondo aguamarina · @weholos · 2 s
 

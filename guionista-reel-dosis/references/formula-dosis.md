@@ -12,7 +12,7 @@ Sacada de los 5 referentes de `05 Reel 2 Dosis In progress/Referente/` (transcri
 | Ejemplo 4 | Pirotecnia y mascotas (oído) | 63 s | 170 | 2,7 pal/s |
 | Ejemplo 5 | La herencia es un error de cálculo (tanque) | 48 s | 137 | 2,9 pal/s |
 
-**Objetivo para Weholos:** 45 a 60 s, de 130 a 170 palabras habladas, unos 2,8 palabras por segundo. Esto respeta la regla de marca de 45 a 60 s para reels.
+**Objetivo para Weholos:** 45 a 60 s en total, de 110 a 140 palabras habladas, unas 2,5 palabras por segundo (más pausado que los referentes, para que la voz suene relajada). Esto respeta la regla de marca de 45 a 60 s para reels.
 
 ## Los 7 tiempos
 
@@ -26,7 +26,18 @@ Sacada de los 5 referentes de `05 Reel 2 Dosis In progress/Referente/` (transcri
 | 6 | **Giro** | 35–45 | El cambio de mirada: lo que parecía malo tiene salida, o lo abstracto se vuelve personal. | "Pero ojo, una lupa no solo muestra lo que duele…" · "Pero después viene lo más hermoso." |
 | 7 | **Cierre al espectador** | últimos 5–8 | Una pregunta directa o una acción concreta. Retoma la metáfora del principio. | "¿Y a ti, qué te está mostrando esta lupa?" · "Hay que empezar a atar tu propia amaca hoy." |
 
-Después del cierre va la **tarjeta final** de la serie, de 1 a 2 s (ver `estetica-visual.md`).
+## Estructura completa del reel
+
+Decisión del 25/12/2026. Los 7 tiempos son la parte con voz; alrededor va lo que agrega el editor:
+
+| Orden | Parte | Duración | Quién la hace |
+|---|---|---|---|
+| 1 | **Gancho relámpago:** la frase del cuadro 1, gigante y completa desde el segundo 0, sin voz y con dos golpes de sonido | 2 s | Editor, a partir del cuadro 1 |
+| 2 | **Los 7 tiempos**, con el gancho otra vez, ahora con voz y dibujo | 45 a 50 s | Guion |
+| 3 | **Pantalla del artículo:** "Encuentra el artículo completo en weholos punto com.", con el título y la URL exacta | unos 4 s | Exportación, a partir de "Artículo fuente" |
+| 4 | **Tarjeta final** de la serie (ver `estetica-visual.md`) | 2 s | Editor |
+
+El total no pasa de 60 s: la voz completa, con la pantalla del artículo, dura **56 s como máximo**. Con la voz oficial (unas 2,5 palabras por segundo) son **hasta 140 palabras**, contando las 8 del cierre.
 
 ## Reglas de escritura
 
@@ -35,7 +46,7 @@ Después del cierre va la **tarjeta final** de la serie, de 1 a 2 s (ver `esteti
 - **Sin muletillas.** Nada de "básicamente", "literalmente" ni "en este video".
 - **Números escritos como cifra** en pantalla ("145 países") y como palabra en la voz si suena mejor.
 - **La metáfora aparece al menos 3 veces:** cuando se presenta, en el giro y en el cierre.
-- **El gancho funciona sin audio:** se lee solo en el primer cuadro.
+- **El gancho funciona sin audio:** se lee solo en el primer cuadro. Tiene de 4 a 8 palabras, porque va gigante en el gancho relámpago, y su palabra clave es la última o la más fuerte.
 
 ## Adaptación a Weholos (diferencias con los referentes)
 

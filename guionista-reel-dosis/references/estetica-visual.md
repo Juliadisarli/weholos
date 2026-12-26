@@ -56,7 +56,16 @@ Decisión del 26/12/2026: los referentes rotan cuatro fondos; Dosis usa **dos**,
 
 - Transición entre escenas: fundido corto o corte. El objeto metáfora puede pasar de una escena a otra sin corte.
 - Animaciones pequeñas: algo que tiembla, una flecha que sube, chispas aguamarina en el giro positivo.
-- Voz en off de mujer, cálida y relajada, con acento neutro latinoamericano. Nada de lectura apurada. Música de fondo suave y algún efecto puntual (pop, golpe, campanita) en los momentos clave.
+- Voz en off de mujer, cálida y relajada, con acento neutro latinoamericano. Nada de lectura apurada. Voz oficial: "Dosis - Latina neutra" (ver la skill `voz-reel-dosis`).
+- Sonidos muy sutiles, muy por debajo de la voz: "pop" cuando aparece un objeto, soplido cuando algo sube, roce cuando algo se funde y campanita en las palabras subrayadas y en la URL. Los pone el editor. Música de fondo suave, opcional.
+
+## Gancho relámpago (primeros 2 s)
+
+La frase del cuadro 1 sola, sin dibujo, a pantalla completa y sin voz. En el cuadro 0 ya se lee entera sobre blanco (sirve de miniatura); a los 0,7 s el fondo corta a aguamarina, la palabra clave salta y se subraya. Cada golpe visual lleva un golpe grave de sonido.
+
+## Pantalla del artículo (unos 4 s)
+
+Fondo aguamarina: "Encuentra el artículo completo" en azul marino, una ficha blanca con "Blog de Weholos" y el título del artículo, y un bloque violeta con `weholos.com/` en blanco y la ruta en aguamarina. La URL aparece enseguida, sin esperar a la voz, para que haya tiempo de leerla.
 
 ## Tarjeta final
 

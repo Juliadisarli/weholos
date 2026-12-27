@@ -3,7 +3,7 @@
 Copiar esta estructura en `05 Reel 2 Dosis In progress/guiones/AAAA-MM-DD-<slug-del-articulo>.md` (fecha de estreno).
 
 ```markdown
-# Dosis · <título corto>
+# Dosis · <título de portada: 4 a 8 palabras, la fuerte al final>
 
 | Campo | Valor |
 |---|---|
@@ -14,8 +14,6 @@ Copiar esta estructura en `05 Reel 2 Dosis In progress/guiones/AAAA-MM-DD-<slug-
 | Serie editorial | Algo que aprendimos en Weholos / Tu momento Weholos / ¿A ti también te pasa? |
 | Metáfora central | <objeto> |
 | Duración estimada | <N> s · <N> palabras |
-| Autoridad citada | <nombre, profesión> · fuente: <link> · **verificar** / verificado |
-| CTA | <uno solo> |
 
 ## Por qué este artículo
 Una o dos líneas: qué idea del artículo tiene gancho y por qué funciona en este formato.
@@ -27,13 +25,12 @@ El texto de la voz en off seguido, sin tabla, para leerlo de corrido y sentir el
 
 | # | Tiempo | Voz en off | Subtítulo (= voz, palabra clave en negrita) | Ilustración | Fondo |
 |---|---|---|---|---|---|
-| 1 | 0:00–0:03 | … | la misma frase con la **palabra clave** | … | Blanco / Aguamarina |
+| 1 | 0:00–0:03 | … | la misma frase con la **palabra clave** | … | Blanco |
+| N-1 | … | Cuéntanos en los comentarios. | Cuéntanos en los **comentarios.** (subrayado a mano) | Globo de diálogo (`globo`) | Blanco |
+| N | … | pregunta que retoma la metáfora | … | … | Blanco |
 
-## Pantalla del artículo
-La agrega la exportación con el título y el link de "Artículo fuente". Voz fija: "Encuentra el artículo completo en weholos punto com." (sumarla también al final del guion para leer en voz alta).
-
-## Tarjeta final
-"Dosis, una idea a la vez" · fondo aguamarina · @weholos · 2 s
+## Pantalla final
+La agrega la exportación, con su voz fija, el título de "Artículo fuente". No se escribe en la tabla.
 
 ## Fuentes y verificación
 
@@ -42,7 +39,7 @@ La agrega la exportación con el título y el link de "Artículo fuente". Voz fi
 | … | artículo / link externo | ok / **verificar** |
 
 ## Caption propuesto
-Primera línea con el gancho en otras palabras, de 3 a 5 líneas de contexto, el CTA y de 3 a 5 hashtags.
+Primera línea con el gancho en otras palabras, de 3 a 5 líneas de contexto, la invitación a comentar y seguir, "el artículo completo está en el link de la bio" y de 3 a 5 hashtags.
 
 ## Para decidir en la aprobación
 - Preguntas puntuales para quien aprueba (frase dudosa, alternativa de gancho, etc.).
@@ -52,10 +49,11 @@ Primera línea con el gancho en otras palabras, de 3 a 5 líneas de contexto, el
 Leer el guion completo en voz alta antes de marcar.
 
 **Contenido**
-- [ ] El gancho se entiende en los primeros 3 segundos, incluso sin audio
+- [ ] El cuadro 1 engancha en los primeros 3 segundos, incluso sin audio
+- [ ] La portada final (título) se entiende sin audio
 - [ ] La idea central del artículo está y es fiel a lo que dice
 - [ ] Hay una sola idea por cuadro y nada sobra
-- [ ] El cierre deja una pregunta o una acción concreta, y hay un solo CTA
+- [ ] La voz cierra con una pregunta que retoma la metáfora
 
 **Fuentes**
 - [ ] Cada dato, cita o experto tiene una fuente que abrí y revisé
@@ -69,7 +67,7 @@ Leer el guion completo en voz alta antes de marcar.
 **Visual**
 - [ ] Las descripciones de ilustración son concretas y se pueden dibujar
 - [ ] La metáfora aparece al menos 3 veces
-- [ ] Solo fondos blanco y aguamarina, alternando por bloque
+- [ ] Todos los cuadros van sobre blanco
 - [ ] El subtítulo de cada cuadro es igual a la voz y tiene su palabra clave
 
 **Decisión**

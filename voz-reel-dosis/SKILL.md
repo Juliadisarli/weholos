@@ -9,22 +9,24 @@ description: "Genera la voz en off de un reel de la serie Dosis con ElevenLabs (
 
 ## Flujo
 
+La voz sigue hasta la pantalla final, que invita a seguir en Weholos (se dice "Wiolos") y a leer el artículo. Si ya hay un `voz.mp3` aprobado, no regenerarlo (cada toma sale distinta).
+
 1. Confirmar que existe `<carpeta_produccion>/escenas.json` (lo crea el paso 2 con `exportar_escenas.py`).
 2. Generar:
    `python voz-reel-dosis/scripts/generar_voz.py <carpeta_produccion>`
    Usa por defecto la voz oficial y su velocidad. `--voz` y `--velocidad` solo para probar otra cosa.
 3. **Validar la sincronía** con `python editor-reel-dosis/scripts/validar_sincronia.py <carpeta>`: el subtítulo tiene que coincidir con la voz en texto y en tiempo.
 4. **Revisar la duración** que imprime el script: tiene que quedar entre 45 y 60 s.
-   - Se cuenta el reel completo: voz + 4 s de gancho y tarjeta, a unas 2,5 palabras por segundo.
+   - Se cuenta el reel completo: voz (con la pantalla del artículo) + 3 s de portada al final (el script ya los suma a `tiempos.json`).
    - **Cada toma sale distinta**, aun con velocidades parecidas: casi el mismo guion dio 57 s a 1.10, 44,8 s a 1.15 y 54,9 s a 1.03. Si sale apurada o larga, primero generar otra toma, guardando antes una copia de la anterior.
    - Si sigue larga, pedir recortes en el guion antes que acelerar. No pasar de 1.1: suena apurada.
-   - Cada toma gasta créditos (unos 850 caracteres).
+   - Cada toma gasta créditos (unos 750 caracteres).
 5. **Escuchar** `voz/voz.mp3` entero. Revisar:
-   - nombres propios y palabras extranjeras ("Piers Steel", "cras");
+   - nombres propios y palabras extranjeras;
    - pausas en las comas;
    - que no suene a lectura apurada.
 
-   Si un nombre suena mal, escribirlo como se pronuncia solo en la voz del guion (por ejemplo, "Pirs Stil") y anotarlo en la tabla de pronunciación de abajo.
+   Si una palabra suena mal, agregarla al diccionario `PRONUNCIACION` de `generar_voz.py` (cambia lo que se le manda a la voz, no lo que se ve) y anotarla en la tabla de abajo.
 6. Actualizar el estado del guion a **Con voz** y anotar en el guion el motor, la voz y la velocidad usados.
 
 ## Conectar ElevenLabs (una sola vez)
@@ -43,16 +45,18 @@ description: "Genera la voz en off de un reel de la serie Dosis con ElevenLabs (
 | Dato | Valor |
 |---|---|
 | Motor | ElevenLabs · eleven_multilingual_v2 |
-| Nombre | Dosis - Latina neutra (elegida el 25/12/2026) |
-| Voice ID | `75vOBj0SMxCPWZ2KIcsj` |
+| Nombre | Dosis Voice (diseñada y elegida el 26/12/2026) |
+| Voice ID | `LH9vZGFwmJzGyYZz5DOc` |
 | Cómo suena | Mujer hispanoamericana, acento latino neutro, cálida, relajada y cercana |
-| Velocidad habitual | 1.03 |
+| Velocidad habitual | 0.93 (unas 120 palabras, con el cierre, dan 51 s de reel) |
 
-Es una voz diseñada en la cuenta de ElevenLabs conectada, no de la Voice Library: por eso funciona por API también en el plan gratuito. Las voces de la Voice Library dan error 402 sin plan pago.
+Es una voz creada con **Voice Design** (gratis) en la cuenta de ElevenLabs cuya key está en `.env`. La key necesita los permisos **Text to Speech** y, para listar voces, **Voices: Read**. Con la key de otra cuenta da `voice_not_found`. No reemplazar la voz sin preguntar.
+
+La voz anterior, "Dosis - Latina neutra" (`75vOBj0SMxCPWZ2KIcsj`), quedó en otra cuenta. Solo la usa el audio ya guardado del reel del 29/12/2026, que no hay que regenerar.
 
 ## Pronunciación
 
 | Palabra | Cómo escribirla en la voz |
 |---|---|
 | Lee (imperativo) | No usarla: suena "Leé". Cambiar por "Encuentra" |
-| weholos.com | weholos punto com |
+| Weholos | **Wiolos** (la h es muda). El script lo cambia solo |

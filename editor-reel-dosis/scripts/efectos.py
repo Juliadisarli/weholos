@@ -1,7 +1,8 @@
 """Sonidos sutiles de Dosis, sintetizados (sin licencias de terceros).
 
 pista(eventos, duracion, destino) escribe un WAV mono con un sonido por evento {"t": seg, "s": nombre}:
-  golpe     -> los dos golpes del gancho
+  golpe     -> primer golpe del latido de la portada
+  tuc       -> segundo golpe del latido, más suave
   pop       -> un objeto aparece
   soplo     -> algo entra desde abajo
   roce      -> algo se funde o se escribe
@@ -13,7 +14,8 @@ import numpy as np
 
 SR = 44100
 SEPARACION = 0.35  # segundos mínimos entre dos sonidos: si caen juntos, queda el primero (la campanita tiene prioridad)
-VOLUMEN = {"golpe": 0.5, "pop": 0.10, "soplo": 0.07, "roce": 0.045, "campanita": 0.07}
+LATIDO = ("golpe", "tuc")  # van pegados: nunca se descartan entre sí
+VOLUMEN = {"golpe": 0.7, "tuc": 0.45, "pop": 0.10, "soplo": 0.07, "roce": 0.045, "campanita": 0.07}
 
 
 def _t(seg):
@@ -31,9 +33,11 @@ def _ruido(seg, desde, hasta):
 
 
 def _sonido(nombre):
-    if nombre == "golpe":
-        t = _t(0.4)
-        x = np.sin(2 * np.pi * (50 * t + 100 * (1 - np.exp(-18 * t)) / 18)) * np.exp(-14 * t)
+    if nombre in LATIDO:
+        t = _t(0.22)
+        fase = 2 * np.pi * (65 * t + 130 * (1 - np.exp(-25 * t)) / 25)
+        x = (np.sin(fase) + 0.35 * np.sin(2 * fase)) * np.exp(-19 * t) * np.minimum(1, t * 400)  # armónico: parlantes chicos
+        return x / np.abs(x).max()
     elif nombre == "pop":
         t = _t(0.12)
         x = np.sin(2 * np.pi * (420 * t + 1800 * t ** 2)) * np.exp(-38 * t)
@@ -54,19 +58,19 @@ def _sonido(nombre):
 
 
 def elegir(eventos):
-    """Prioriza golpes y campanitas y descarta lo que quede pegado a otro sonido."""
+    """Deja todo el latido; del resto prioriza las campanitas y descarta lo que quede pegado a otro sonido."""
     quedan = []
-    for e in sorted(eventos, key=lambda e: (e["s"] not in ("golpe", "campanita"), e["t"])):
+    for e in sorted((e for e in eventos if e["s"] not in LATIDO), key=lambda e: (e["s"] != "campanita", e["t"])):
         if all(abs(e["t"] - q["t"]) >= SEPARACION for q in quedan):
             quedan.append(e)
-    return sorted(quedan, key=lambda e: e["t"])
+    return sorted(quedan + [e for e in eventos if e["s"] in LATIDO], key=lambda e: e["t"])
 
 
 def pista(eventos, duracion, destino, nivel=1.0):
     mezcla = np.zeros(int(duracion * SR) + SR)
     usados = elegir(eventos)
     for e in usados:
-        x = _sonido(e["s"]) * VOLUMEN[e["s"]] * (1 if e["s"] == "golpe" else nivel)
+        x = _sonido(e["s"]) * VOLUMEN[e["s"]] * (1 if e["s"] in LATIDO else nivel)
         i = int(e["t"] * SR)
         mezcla[i:i + len(x)] += x[:len(mezcla) - i]
     with wave.open(str(destino), "wb") as w:

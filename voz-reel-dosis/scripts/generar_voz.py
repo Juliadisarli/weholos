@@ -1,7 +1,7 @@
 """Genera la voz en off de un Dosis y los tiempos de cada palabra y escena.
 
 Uso:
-  python generar_voz.py <carpeta_produccion> [--motor elevenlabs|edge] [--voz ID] [--velocidad 1.03]
+  python generar_voz.py <carpeta_produccion> [--motor elevenlabs|edge] [--voz ID] [--velocidad 0.93]
 
 Lee <carpeta>/escenas.json y escribe:
   <carpeta>/voz/voz.mp3
@@ -20,12 +20,17 @@ import base64
 import json
 import os
 import re
+import ssl
 import sys
 import unicodedata
 import urllib.request
 
-VOZ_ELEVEN = "75vOBj0SMxCPWZ2KIcsj"  # voz oficial: "Dosis - Latina neutra" (ver SKILL.md)
-FUERA_DE_VOZ = 4.0  # gancho relámpago (2 s) + tarjeta final (2 s), los suma el editor
+VOZ_ELEVEN = "LH9vZGFwmJzGyYZz5DOc"  # "Dosis Voice", diseñada el 26/12/2026
+FUERA_DE_VOZ = 3.0  # portada final con latido, la suma el editor
+CIERRE_SEG = 4.5  # mínimo que se ve la pantalla final
+AIRE_FINAL = 1.2  # tiempo que queda la pantalla después de la última palabra
+PAUSA_CIERRE = 0.15  # respiro entre la última palabra y la pantalla final
+PRONUNCIACION = {"weholos": "Wiolos"}  # cómo se escribe para la voz; en pantalla va como en el guion
 VOZ_EDGE = "en-US-AvaMultilingualNeural"  # habla español nativo; la más natural de las gratuitas
 
 
@@ -47,12 +52,28 @@ def _key():
         carpeta = arriba
 
 
+def _hablado(texto):
+    """Cambia cada palabra del diccionario por cómo debe sonar, sin alterar la cantidad de palabras."""
+    for escrita, dicha in PRONUNCIACION.items():
+        texto = re.sub(rf"\b{escrita}\b", dicha, texto, flags=re.I)
+    return texto
+
+
 def _letras(s):
     s = unicodedata.normalize("NFD", s.lower())
     return re.sub(r"[^a-z0-9ñ]", "", "".join(c for c in s if unicodedata.category(c) != "Mn"))
 
 
 # ---------- motores ----------
+
+def _contexto_ssl():
+    """El Python de python.org en macOS no trae certificados: usar los de certifi si están."""
+    try:
+        import certifi
+    except ImportError:
+        return None
+    return ssl.create_default_context(cafile=certifi.where())
+
 
 def eleven(texto, voz, velocidad, mp3):
     key = _key()
@@ -66,7 +87,7 @@ def eleven(texto, voz, velocidad, mp3):
         f"https://api.elevenlabs.io/v1/text-to-speech/{voz}/with-timestamps?output_format=mp3_44100_128",
         data=body, headers={"xi-api-key": key, "Content-Type": "application/json"})
     try:
-        with urllib.request.urlopen(req, timeout=120) as r:
+        with urllib.request.urlopen(req, timeout=120, context=_contexto_ssl()) as r:
             data = json.loads(r.read().decode("utf-8"))
     except urllib.error.HTTPError as e:
         sys.exit(f"ElevenLabs respondió {e.code}: {e.read().decode('utf-8', 'ignore')[:400]}")
@@ -120,9 +141,15 @@ def tiempos_escenas(escenas, palabras):
             inicios.append(w["ini"])
             i += 1
         cuenta += len(_letras(w["p"]))
-    fin_total = palabras[-1]["fin"] + 0.6
+    mudo = not escenas[-1]["voz"].strip()  # pantalla final sin voz
+    fin_total = palabras[-1]["fin"] + (PAUSA_CIERRE + CIERRE_SEG if mudo else 0.6)
+    if mudo:
+        del inicios[len(escenas) - 1:]
+        inicios += [fin_total] * (len(escenas) - 1 - len(inicios)) + [palabras[-1]["fin"] + PAUSA_CIERRE]
     while len(inicios) < len(escenas):
         inicios.append(fin_total)
+    if not mudo:  # pantalla final con voz: que alcance para leerla
+        fin_total = max(palabras[-1]["fin"] + AIRE_FINAL, inicios[len(escenas) - 1] + CIERRE_SEG)
     inicios[0] = 0.0
     return [{"n": e["n"], "ini": round(inicios[k], 3),
              "fin": round(inicios[k + 1] if k + 1 < len(escenas) else fin_total, 3)}
@@ -163,11 +190,12 @@ def main():
     ap.add_argument("carpeta")
     ap.add_argument("--motor", default="elevenlabs", choices=["elevenlabs", "edge"])
     ap.add_argument("--voz")
-    ap.add_argument("--velocidad", type=float, default=1.03)
+    ap.add_argument("--velocidad", type=float, default=0.93)
     a = ap.parse_args()
 
     datos = json.load(open(os.path.join(a.carpeta, "escenas.json"), encoding="utf-8"))
-    texto = " ".join(e["voz"].strip() for e in datos["escenas"])
+    habladas = [{**e, "voz": _hablado(e["voz"])} for e in datos["escenas"]]
+    texto = " ".join(e["voz"].strip() for e in habladas).strip()
     os.makedirs(os.path.join(a.carpeta, "voz"), exist_ok=True)
     mp3 = os.path.join(a.carpeta, "voz", "voz.mp3")
     if a.motor == "elevenlabs":
@@ -176,9 +204,9 @@ def main():
         palabras = edge(texto, a.voz or VOZ_EDGE, a.velocidad, mp3)
     if not palabras:
         sys.exit("El motor no devolvió tiempos de palabras.")
-    escenas, dur = tiempos_escenas(datos["escenas"], palabras)
-    for e, subs in zip(escenas, subtitulos(datos["escenas"], palabras)):
-        e["palabras"] = subs
+    escenas, dur = tiempos_escenas(habladas, palabras)
+    for e, subs, original in zip(escenas, subtitulos(habladas, palabras), datos["escenas"]):
+        e["palabras"] = [{**w, "p": p} for w, p in zip(subs, original["voz"].split())]
     salida = {"motor": a.motor, "voz": a.voz or (VOZ_ELEVEN if a.motor == "elevenlabs" else VOZ_EDGE),
               "duracion": dur, "palabras": palabras, "escenas": escenas}
     json.dump(salida, open(os.path.join(a.carpeta, "voz", "tiempos.json"), "w", encoding="utf-8"),

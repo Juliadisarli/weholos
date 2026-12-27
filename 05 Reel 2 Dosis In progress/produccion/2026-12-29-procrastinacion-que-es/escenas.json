@@ -1,8 +1,7 @@
 {
   "slug": "2026-12-29-procrastinacion-que-es",
   "titulo": "Dejarlo para mañana no es pereza",
-  "estado": "Pendiente de aprobación",
-  "tarjeta": "Dosis, una idea a la vez",
+  "estado": "Aprobado",
   "escenas": [
     {
       "n": 1,
@@ -38,162 +37,6 @@
       "fondo": "blanco"
     },
     {
-      "n": 2,
-      "voz": "Así lo explica Piers Steel, investigador de la Universidad de Calgary,",
-      "texto": [
-        {
-          "p": "Así",
-          "clave": false
-        },
-        {
-          "p": "lo",
-          "clave": false
-        },
-        {
-          "p": "explica",
-          "clave": false
-        },
-        {
-          "p": "Piers",
-          "clave": true
-        },
-        {
-          "p": "Steel,",
-          "clave": true
-        },
-        {
-          "p": "investigador",
-          "clave": false
-        },
-        {
-          "p": "de",
-          "clave": false
-        },
-        {
-          "p": "la",
-          "clave": false
-        },
-        {
-          "p": "Universidad",
-          "clave": false
-        },
-        {
-          "p": "de",
-          "clave": false
-        },
-        {
-          "p": "Calgary,",
-          "clave": false
-        }
-      ],
-      "subrayado": false,
-      "ilustracion": "Comillas grandes aguamarina. Monigote con anteojos y una carpeta.",
-      "fondo": "aguamarina"
-    },
-    {
-      "n": 3,
-      "voz": "que revisó cientos de estudios sobre procrastinación.",
-      "texto": [
-        {
-          "p": "que",
-          "clave": false
-        },
-        {
-          "p": "revisó",
-          "clave": false
-        },
-        {
-          "p": "cientos",
-          "clave": true
-        },
-        {
-          "p": "de",
-          "clave": false
-        },
-        {
-          "p": "estudios",
-          "clave": false
-        },
-        {
-          "p": "sobre",
-          "clave": false
-        },
-        {
-          "p": "procrastinación.",
-          "clave": false
-        }
-      ],
-      "subrayado": false,
-      "ilustracion": "Se suman pilas de papeles alrededor del investigador.",
-      "fondo": "aguamarina"
-    },
-    {
-      "n": 4,
-      "voz": "Hasta la palabra lo dice:",
-      "texto": [
-        {
-          "p": "Hasta",
-          "clave": false
-        },
-        {
-          "p": "la",
-          "clave": false
-        },
-        {
-          "p": "palabra",
-          "clave": true
-        },
-        {
-          "p": "lo",
-          "clave": false
-        },
-        {
-          "p": "dice:",
-          "clave": false
-        }
-      ],
-      "subrayado": false,
-      "ilustracion": "Aparece escrita a mano la palabra \"procrastinar\".",
-      "fondo": "blanco"
-    },
-    {
-      "n": 5,
-      "voz": "viene del latín cras, que significa mañana.",
-      "texto": [
-        {
-          "p": "viene",
-          "clave": false
-        },
-        {
-          "p": "del",
-          "clave": false
-        },
-        {
-          "p": "latín",
-          "clave": false
-        },
-        {
-          "p": "cras,",
-          "clave": false
-        },
-        {
-          "p": "que",
-          "clave": false
-        },
-        {
-          "p": "significa",
-          "clave": false
-        },
-        {
-          "p": "mañana.",
-          "clave": true
-        }
-      ],
-      "subrayado": false,
-      "ilustracion": "\"cras\" se separa de la palabra y se convierte en la hoja de calendario \"MAÑANA\".",
-      "fondo": "blanco"
-    },
-    {
       "n": 6,
       "voz": "Imagina tu tarea como una caja.",
       "texto": [
@@ -224,7 +67,7 @@
       ],
       "subrayado": false,
       "ilustracion": "La caja del cuadro 1, sola en el centro, en violeta, con una etiqueta: \"eso que vienes postergando\".",
-      "fondo": "aguamarina"
+      "fondo": "blanco"
     },
     {
       "n": 7,
@@ -257,7 +100,7 @@
       ],
       "subrayado": false,
       "ilustracion": "El monigote intenta levantarla y suda; gotitas. Al lado, la hoja \"MAÑANA\" con la caja dibujada más chica.",
-      "fondo": "aguamarina"
+      "fondo": "blanco"
     },
     {
       "n": 8,
@@ -290,7 +133,7 @@
       ],
       "subrayado": false,
       "ilustracion": "El monigote empuja la caja hacia la hoja \"MAÑANA\". Flecha.",
-      "fondo": "aguamarina"
+      "fondo": "blanco"
     },
     {
       "n": 9,
@@ -393,7 +236,7 @@
       ],
       "subrayado": false,
       "ilustracion": "Dos círculos numerados: 1 y 2.",
-      "fondo": "aguamarina"
+      "fondo": "blanco"
     },
     {
       "n": 12,
@@ -434,7 +277,7 @@
       ],
       "subrayado": false,
       "ilustracion": "Círculo 1: el monigote mira un celular que brilla mientras la caja queda atrás.",
-      "fondo": "aguamarina"
+      "fondo": "blanco"
     },
     {
       "n": 13,
@@ -467,55 +310,6 @@
       ],
       "subrayado": false,
       "ilustracion": "Círculo 2: la caja con una montaña detrás y el monigote chiquito al pie.",
-      "fondo": "aguamarina"
-    },
-    {
-      "n": 14,
-      "voz": "Y según Steel, el perfeccionismo no es la causa principal.",
-      "texto": [
-        {
-          "p": "Y",
-          "clave": false
-        },
-        {
-          "p": "según",
-          "clave": false
-        },
-        {
-          "p": "Steel,",
-          "clave": false
-        },
-        {
-          "p": "el",
-          "clave": false
-        },
-        {
-          "p": "perfeccionismo",
-          "clave": false
-        },
-        {
-          "p": "no",
-          "clave": true
-        },
-        {
-          "p": "es",
-          "clave": false
-        },
-        {
-          "p": "la",
-          "clave": false
-        },
-        {
-          "p": "causa",
-          "clave": false
-        },
-        {
-          "p": "principal.",
-          "clave": false
-        }
-      ],
-      "subrayado": false,
-      "ilustracion": "Un monigote con lupa revisando un cuadro torcido, tachado con una cruz aguamarina.",
       "fondo": "blanco"
     },
     {
@@ -573,7 +367,7 @@
       ],
       "subrayado": false,
       "ilustracion": "Vuelve la caja grande. Chispas violeta alrededor.",
-      "fondo": "aguamarina"
+      "fondo": "blanco"
     },
     {
       "n": 16,
@@ -590,7 +384,7 @@
       ],
       "subrayado": true,
       "ilustracion": "Se abre la tapa de la caja y sale luz.",
-      "fondo": "aguamarina"
+      "fondo": "blanco"
     },
     {
       "n": 17,
@@ -712,6 +506,31 @@
       "fondo": "blanco"
     },
     {
+      "n": 22,
+      "voz": "Cuéntanos en los comentarios.",
+      "texto": [
+        {
+          "p": "Cuéntanos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "los",
+          "clave": false
+        },
+        {
+          "p": "comentarios.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote y un globo de diálogo, la caja al lado.",
+      "fondo": "blanco"
+    },
+    {
       "n": 20,
       "voz": "¿Qué caja vienes dejando para mañana?",
       "texto": [
@@ -741,8 +560,105 @@
         }
       ],
       "subrayado": false,
-      "ilustracion": "Una caja cerrada sola sobre la línea de piso con un signo de pregunta aguamarina.",
-      "fondo": "aguamarina"
+      "ilustracion": "Una caja cerrada sola sobre la línea de piso con un signo de pregunta violeta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 23,
+      "tipo": "cierre",
+      "voz": "Si esto te sirvió, síguenos en Weholos. En nuestro blog te espera el artículo completo, con el link en la bio.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "esto",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "sirvió,",
+          "clave": false
+        },
+        {
+          "p": "síguenos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "Weholos.",
+          "clave": false
+        },
+        {
+          "p": "En",
+          "clave": false
+        },
+        {
+          "p": "nuestro",
+          "clave": false
+        },
+        {
+          "p": "blog",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "espera",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "artículo",
+          "clave": false
+        },
+        {
+          "p": "completo,",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "link",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "bio.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Pantalla final (la arma el editor)",
+      "fondo": "blanco",
+      "articulo": "Vencer la Procrastinación y Lograr Tus Metas",
+      "url": "weholos.com/procrastinacion-que-es",
+      "invita": "Encuentra el artículo completo"
     }
   ]
 }

@@ -6,20 +6,22 @@ Cada función devuelve un string SVG. `escena(...)` arma el archivo completo.
 Animación: envolver cualquier elemento con `aparece(svg, palabra=N)` para que el editor
 lo muestre cuando se dice la palabra N de la escena (0 = desde el principio).
 
-Colores: usar siempre `tinta(fondo)` para el trazo y `acento(fondo)` para la metáfora,
-así se respeta la rotación de marca.
+Colores: fondo blanco, línea negra y metáfora en violeta. Usar siempre `tinta(fondo)` para el
+trazo y `acento(fondo)` para la metáfora. Los gestos del monigote salen solos de la pose y la cara;
+`enfasis(...)` marca un objeto.
 """
 import math
 
 W, H, PISO = 1080, 1000, 880
 
+TINTA, ACENTO = "#000000", "#3421FF"
 PALETA = {
-    "blanco": "#FFFFFF", "negro": "#000000", "aguamarina": "#00FFC0", "violeta": "#3421FF",
+    "blanco": "#FFFFFF", "negro": TINTA, "aguamarina": "#00FFC0", "violeta": ACENTO,
     "marino": "#1D2C5C", "piel": "#FFFFFF", "gris": "#B8BCC8",
 }
-_TINTA = {"blanco": "#1D2C5C", "negro": "#FFFFFF", "aguamarina": "#1D2C5C", "violeta": "#FFFFFF"}
-_ACENTO = {"blanco": "#3421FF", "negro": "#00FFC0", "aguamarina": "#3421FF", "violeta": "#00FFC0"}
-_RELLENO = {"blanco": "#FFFFFF", "negro": "#000000", "aguamarina": "#00FFC0", "violeta": "#3421FF"}
+_TINTA = {"blanco": TINTA}
+_ACENTO = {"blanco": ACENTO}
+_RELLENO = {"blanco": "#FFFFFF"}
 
 
 def tinta(fondo):
@@ -124,6 +126,59 @@ def cruz(fondo, x, y, tam=120, color=None):
             f'<path d="M{x+tam},{y-tam*0.8} L{x-tam},{y+tam*0.8}" stroke="{c}" stroke-width="14"/>')
 
 
+def enfasis(x, y, radio, angulos, largo=34, color=ACENTO, ancho=7):
+    """Rayitas que salen de (x, y): llaman la atención sobre algo. Ángulos en grados, -90 = arriba."""
+    out = []
+    for a in angulos:
+        c, s = math.cos(math.radians(a)), math.sin(math.radians(a))
+        out.append(_raya(x + radio * c, y + radio * s, x + (radio + largo) * c, y + (radio + largo) * s, color, ancho))
+    return "".join(out)
+
+
+def _raya(x1, y1, x2, y2, color=TINTA, ancho=6):
+    return f'<line x1="{x1:.0f}" y1="{y1:.0f}" x2="{x2:.0f}" y2="{y2:.0f}" stroke="{color}" stroke-width="{ancho}"/>'
+
+
+def _arco(x, y, dx, dy, curva, color=TINTA, ancho=5):
+    return f'<path d="M{x:.0f},{y:.0f} q{dx / 2:.0f},{curva:.0f} {dx:.0f},{dy:.0f}" stroke="{color}" stroke-width="{ancho}"/>'
+
+
+def gestos(pose="parado", cara="feliz", mira=1):
+    """Cejas, mejillas y líneas de emoción del monigote (coordenadas desde sus pies)."""
+    cab_y = {"sentado": -230, "cabizbajo": -305}.get(pose, -330)
+    cx = {"empujando": 28 * mira, "levantando": 28 * mira, "cabizbajo": 12 * mira}.get(pose, 0)
+    ox, oy = cx + 10 * mira, cab_y - 6 + (12 if pose == "cabizbajo" else 0)
+    g = []
+    if cara == "esfuerzo":
+        g += [_raya(ox - 30, oy - 24, ox - 8, oy - 15, ancho=5), _raya(ox + 30, oy - 24, ox + 8, oy - 15, ancho=5)]
+    elif cara == "triste":
+        g += [_raya(ox - 28, oy - 14, ox - 8, oy - 24, ancho=5), _raya(ox + 28, oy - 14, ox + 8, oy - 24, ancho=5)]
+    else:
+        alza = 8 if cara == "feliz" else 0
+        g += [_arco(ox - 27, oy - 18, 20, 0, -8 - alza / 2), _arco(ox + 7, oy - 18, 20, 0, -8 - alza / 2)]
+    if cara == "feliz":
+        g += [_raya(ox - 36, oy + 18, ox - 27, oy + 14, ACENTO, 5), _raya(ox + 27, oy + 14, ox + 36, oy + 18, ACENTO, 5)]
+    if pose == "sentado":  # puntos suspensivos: lo está pensando
+        g += [f'<circle cx="{cx + 78 + i * 30}" cy="{cab_y - 52 - i * 14}" r="{6 + i * 2}" fill="{TINTA}" stroke="none"/>' for i in range(3)]
+    if pose == "empujando":  # líneas de fuerza detrás y en los pies
+        g += [_raya(-150 * mira, h, -100 * mira, h) for h in (-250, -200, -150)]
+        g += [_arco(-105 * mira, -8, -34 * mira, -14, -14), _arco(-95 * mira, -30, -26 * mira, -18, -10)]
+    if pose == "levantando":  # brazos que tiemblan
+        g += [_arco(58 * mira, -135, 16 * mira, 22, -12), _arco(44 * mira, -112, 14 * mira, 20, -10),
+              enfasis(cx, cab_y, 68, [-120, -90, -60], 22, TINTA, 5)]
+    if pose == "cabizbajo":  # nubecita de desánimo
+        g += [f'<path d="M{cx - 48},{cab_y - 92} q-24,-4 -12,-24 q8,-12 24,-8 q10,-26 38,-18 q22,-4 24,16 q26,0 22,20 q-4,16 -26,14 z" stroke="{TINTA}" stroke-width="5"/>']
+        g += [_raya(cx + d, cab_y - 78, cx + d - 7, cab_y - 62, ancho=5) for d in (-30, -2, 26)]
+    if pose == "celebrando":
+        g += [enfasis(cx, cab_y, 70, [-140, -115, -90, -65, -40], 32),
+              _arco(-112, -330, -4, 44, -22), _arco(112, -330, 4, 44, 22)]
+    if pose == "mirando_celular":
+        g += [enfasis(cx - 8, cab_y, 66, [-150, -125, -100], 22, TINTA, 5)]
+    if pose == "saca":
+        g += [enfasis(92 * mira, -185, 30, [-120, -90, -60], 20, TINTA, 5)]
+    return "".join(g)
+
+
 # ---------- monigote ----------
 
 def monigote(fondo, x, y=PISO, escala=1.0, pose="parado", cara="feliz", anteojos=False, mira=1, color_ropa=None):
@@ -196,7 +251,7 @@ def monigote(fondo, x, y=PISO, escala=1.0, pose="parado", cara="feliz", anteojos
         p.append(f'<circle cx="{cx-16+ox}" cy="{oy}" r="15" stroke="{t}" stroke-width="4"/>'
                  f'<circle cx="{cx+16+ox}" cy="{oy}" r="15" stroke="{t}" stroke-width="4"/>'
                  f'<path d="M{cx-1+ox},{oy} L{cx+1+ox},{oy}" stroke="{t}" stroke-width="4"/>')
-    return grupo("".join(p), x, y, escala)
+    return grupo("".join(p), x, y, escala) + grupo(gestos(pose, cara, mira), x, y, escala)
 
 
 # ---------- objetos ----------
@@ -211,9 +266,7 @@ def caja(fondo, x, y=PISO, w=260, h=200, color=None, etiqueta=None, abierta=Fals
     if abierta:
         p.append(f'<path d="M{x0},{y0} L{x0-w*0.22},{y0-h*0.45}" stroke="{t}"/><path d="M{x0+w},{y0} L{x0+w+w*0.22},{y0-h*0.45}" stroke="{t}"/>')
     if luz:
-        lc = "#FFFFFF" if fondo != "blanco" else "#00FFC0"
-        for dx, dy in [(-0.25, -0.9), (0, -1.1), (0.25, -0.9), (-0.42, -0.55), (0.42, -0.55)]:
-            p.append(f'<path d="M{x+dx*w*0.35},{y0-12} L{x+dx*w},{y0+dy*h*0.7}" stroke="{lc}" stroke-width="9"/>')
+        p.append(enfasis(x, y0 + 15, 60, [-145, -118, -90, -62, -35], 130, ACENTO, 10))
     if etiqueta:
         ty = y0 + h * 0.66
         txt_color = "#FFFFFF" if c in ("#3421FF", "#1D2C5C", "#000000") else "#1D2C5C"
@@ -266,7 +319,7 @@ def papeles(fondo, x, y=PISO, pilas=3, alto=8):
 def celular(fondo, x, y, brillo=True):
     t = tinta(fondo)
     p = [f'<rect x="{x-38}" y="{y-65}" width="76" height="130" rx="12" fill="#1D2C5C" stroke="{t}"/>',
-         f'<rect x="{x-28}" y="{y-52}" width="56" height="100" rx="4" fill="{"#FFFFFF" if fondo == "aguamarina" else "#00FFC0"}" stroke="none"/>']
+         f'<rect x="{x-28}" y="{y-52}" width="56" height="100" rx="4" fill="#FFFFFF" stroke="none"/>']
     if brillo:
         for a in range(-60, 61, 30):
             r = math.radians(a - 90)
@@ -296,3 +349,33 @@ def cuadro_torcido(fondo, x, y, w=200, h=150, rot=-8):
 
 def palabra_escrita(fondo, x, y, txt, tam=120, color=None):
     return texto_mano(fondo, x, y, txt, tam, color)
+
+
+def planta(fondo, x, y=PISO, escala=1.0, estado="chica"):
+    """Maceta con planta: metáfora de algo que se cuida. estado: chica, marchita o grande (con flor)."""
+    t, c = tinta(fondo), acento(fondo)
+    p = [f'<path d="M-90,-120 L90,-120 L68,0 L-68,0 Z" fill="{c}" stroke="{t}"/>',
+         f'<path d="M-104,-148 L104,-148 L104,-120 L-104,-120 Z" fill="{c}" stroke="{t}"/>']
+    hoja = lambda hx, hy, dx, dy: (f'<path d="M{hx},{hy} q{dx*.3},{dy-34} {dx},{dy} q{-dx*.45},{40} {-dx},{-dy} Z" '
+                                   f'fill="{relleno(fondo)}" stroke="{t}"/>')
+    if estado == "marchita":  # tallo vencido y hojas colgando
+        cae = lambda hx, hy, lado: (f'<path d="M{hx},{hy} q{lado*46},8 {lado*34},88 q{-lado*48},-30 {-lado*34},-88 Z" '
+                                    f'fill="{relleno(fondo)}" stroke="{t}"/>')
+        p += [f'<path d="M0,-148 C-4,-300 80,-340 122,-236" stroke="{t}"/>', cae(122, -236, 1), cae(3, -218, -1), cae(52, -300, 1)]
+    else:
+        alto = 330 if estado == "grande" else 170
+        p += [f'<path d="M0,-148 q10,{-alto/2} 0,{-alto}" stroke="{t}"/>', hoja(2, -200, -92, -46), hoja(4, -232, 92, -46)]
+        if estado == "grande":
+            p += [hoja(4, -310, -96, -40), hoja(4, -360, 96, -40)]
+            p += [f'<circle cx="{34*math.cos(math.radians(a)):.0f}" cy="{-500+34*math.sin(math.radians(a)):.0f}" r="24" '
+                  f'fill="{c}" stroke="{t}" stroke-width="5"/>' for a in range(-90, 270, 60)]
+            p.append(f'<circle cx="0" cy="-500" r="20" fill="{relleno(fondo)}" stroke="{t}" stroke-width="5"/>')
+    return grupo("".join(p), x, y, escala)
+
+
+def globo(fondo, x, y, escala=1.0):
+    """Globo de diálogo con tres puntos: invita a comentar. (x, y) es el centro."""
+    t, c = tinta(fondo), acento(fondo)
+    forma = f'<path d="M-150,-95 L150,-95 Q175,-95 175,-70 L175,55 Q175,80 150,80 L-30,80 L-95,140 L-85,80 L-150,80 Q-175,80 -175,55 L-175,-70 Q-175,-95 -150,-95 Z" fill="{c}" stroke="{t}"/>'
+    puntos = "".join(f'<circle cx="{d}" cy="-8" r="18" fill="{relleno(fondo)}" stroke="none"/>' for d in (-70, 0, 70))
+    return grupo(forma + puntos, x, y, escala)

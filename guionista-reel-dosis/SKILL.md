@@ -24,8 +24,8 @@ Si el guion vuelve "Con cambios", esta skill lo corrige respetando los comentari
 
 ## Antes de escribir, leer
 
-1. `references/formula-dosis.md`: los 7 tiempos del guion y el ritmo.
-2. `references/estetica-visual.md`: cómo describir cada cuadro con la marca de Weholos.
+1. `references/formula-dosis.md`: los 5 tiempos del guion y el ritmo.
+2. `references/estetica-visual.md`: el formato aprobado y cómo describir cada cuadro.
 3. `claude/reglas-weholos.json`: voz, prohibiciones, series editoriales y método Weholos. Manda sobre cualquier otra indicación de estilo.
 
 ## Voz: tuteo neutro latinoamericano
@@ -45,9 +45,9 @@ El público principal está en Hispanoamérica (Argentina, México, Colombia, Ch
 |---|---|---|
 | Artículo | No | Si no lo dicen, proponer 3 candidatos (ver paso 1) |
 | Fecha de estreno | No | El próximo martes libre del registro (sale un Dosis por semana) |
-| Duración | No | 45 a 60 s en total (110 a 140 palabras, con el cierre del artículo incluido) |
+| Duración | No | 45 a 60 s en total (85 a 110 palabras en la tabla; el cierre hablado se suma solo) |
 | Serie editorial | No | La que mejor encaje con el artículo |
-| Cierre | No | Pregunta al espectador o mini ejercicio de 1 a 5 min |
+| Cierre | No | Pregunta directa al espectador, que retoma la metáfora |
 
 ## Flujo
 
@@ -59,31 +59,32 @@ El público principal está en Hispanoamérica (Argentina, México, Colombia, Ch
 2. **Leer el artículo** con `python scripts/blog_articulos.py leer <slug> <archivo.md>`.
 3. **Extraer** del artículo:
    - la idea central, en una frase;
-   - el dato, la cita o el experto más fuerte, con su fuente;
+   - por qué pasa: una o dos causas respaldadas, con su fuente (para la tabla de fuentes, no para nombrarla en el video);
    - el consejo práctico que se pueda hacer en 1 a 5 minutos.
-4. **Verificar las fuentes.** El blog casi no cita fuentes. Por cada dato, cita o experto que entre al guion:
+4. **Verificar las fuentes.** El blog casi no cita fuentes. Por cada afirmación, dato, cita o experto que entre al guion:
    - si el artículo da la fuente, usarla;
    - si no, buscar una fuente confiable (universidad, organismo, libro del autor, RAE) y anotarla;
    - si el artículo dice algo distinto de la fuente original, usar la fuente y anotar la diferencia para corregir el blog;
    - si no aparece una fuente, **sacar el dato** del guion. Nunca inventar cifras, estudios ni citas.
    - Las frases célebres atribuidas (Séneca, Dalai Lama…) van con "se le atribuye" o se descartan si la atribución es dudosa.
 5. **Elegir la metáfora central:** un objeto cotidiano que se pueda dibujar con pocos trazos y cambiar de estado.
-6. **Escribir el guion** con los 7 tiempos de la fórmula. Una frase por cuadro, una palabra clave por cuadro, tuteo neutro latinoamericano.
-7. **Describir cada cuadro:** subtítulo, ilustración (qué hay y qué cambia respecto del cuadro anterior) y fondo (solo blanco o aguamarina, ver `estetica-visual.md`).
+6. **Escribir el guion** con los 5 tiempos de la fórmula, directo a la idea: sin presentar expertos ni explicar etimologías. Una frase por cuadro, una palabra clave por cuadro, tuteo neutro latinoamericano.
+7. **Describir cada cuadro:** subtítulo, ilustración (qué hay, qué gesto hace el monigote y qué cambia respecto del cuadro anterior) y fondo (siempre blanco, ver `estetica-visual.md`).
    - El **subtítulo es exactamente la voz** de ese cuadro, con la palabra clave entre `**`. La palabra clave tiene que estar dicha en la voz (si la voz dice "cinco", la clave es "cinco", no "5"). Esta descripción es la que usa la skill de ilustraciones: tiene que ser concreta.
 8. **Validar:**
-   - duración total de 45 a 60 s y de 110 a 140 palabras, contando las 8 de la pantalla del artículo;
-   - el gancho (cuadro 1) tiene de 4 a 8 palabras y una palabra clave: el editor lo repite gigante en los primeros 2 s;
-   - "Artículo fuente" tiene el formato `<título> · <link>` y el link abre: de ahí sale la URL que se ve al final;
-   - el gancho se entiende sin audio;
+   - duración total de 45 a 60 s y de 85 a 110 palabras en la tabla (la voz de cierre suma unas 19);
+   - el título (`# Dosis · …`) tiene de 4 a 8 palabras y **termina en la palabra fuerte**: es la portada, que cierra el reel, y esa última palabra va gigante y late;
+   - el cuadro 1 dice la misma idea que el título;
+   - antes de la pregunta final va un cuadro que pide el comentario ("Cuéntanos en los comentarios."); la invitación a seguir y leer el artículo la agrega la exportación (no escribirla en la tabla);
+   - "Artículo fuente" tiene el formato `<título> · <link>` y el link abre: el título sale en la pantalla final;
    - la metáfora aparece al menos 3 veces;
    - nada de lo prohibido en las reglas de marca (promesas de salud, diagnósticos, cifras sin fuente, "cura", "milagro");
    - temas de salud física o alimentación: consejo general, sin indicaciones médicas, con la sugerencia de consultar a un profesional si aplica;
    - ninguna palabra regional de la lista de voz;
-   - un solo CTA. La pantalla del artículo es fija de la serie y no cuenta como CTA: no escribirla en la tabla, la agrega `exportar_escenas.py`.
+   - la pantalla final es fija de la serie: no escribirla en la tabla, la agrega `exportar_escenas.py`.
 9. **Guardar** el guion con `references/plantilla-guion.md` en `05 Reel 2 Dosis In progress/guiones/AAAA-MM-DD-<slug>.md` (la fecha es la de estreno), con estado **Pendiente de aprobación** y el checklist de revisión completo al final.
 10. **Anotar** el artículo en `guiones/registro.md`: fecha de estreno, slug, título del guion, pilar y estado.
-11. **Entregar** un resumen corto: gancho, metáfora, duración, qué hay que verificar y qué tiene que decidir quien apruebe.
+11. **Entregar** un resumen corto: título, metáfora, duración, qué hay que verificar y qué tiene que decidir quien apruebe.
 
 ## Reglas
 

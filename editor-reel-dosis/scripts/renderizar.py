@@ -3,8 +3,8 @@
 Uso:
   python renderizar.py <carpeta_produccion> [--fps 30] [--musica pista.mp3] [--efectos 1.0] [--procesos 3] [--previa]
 
-Estructura: gancho relámpago (2 s, sin voz) -> escenas con voz -> pantalla del artículo con su URL
-(escena "tipo": "cierre") -> tarjeta final (2 s).
+Estructura: escenas con voz (arranca directo) -> pantalla del artículo con voz (escena "tipo": "cierre")
+-> portada con latido (3 s, sin voz).
 
 Necesita en la carpeta: escenas.json, ilustraciones/NN.svg, voz/voz.mp3, voz/tiempos.json.
 Escribe:
@@ -22,14 +22,19 @@ import pathlib
 import shutil
 import subprocess
 import sys
+import urllib.parse
 
 import efectos
 
 AQUI = pathlib.Path(__file__).resolve().parent
 ASSETS = AQUI.parent / "assets"
 PLANTILLA = ASSETS / "plantilla.html"
-TARJETA_SEG = 2.0
-PORTADA_SEG = 2.0  # gancho relámpago en pantalla antes de la voz
+PORTADA_SEG = 3.0  # portada al final, después de la voz
+
+
+def _relativa(ruta, carpeta):
+    """Ruta desde la carpeta de producción: reel.html se sube al repo y tiene que abrir en cualquier equipo."""
+    return urllib.parse.quote(pathlib.Path(os.path.relpath(ruta, carpeta.resolve())).as_posix())
 
 
 def armar_html(carpeta):
@@ -47,12 +52,12 @@ def armar_html(carpeta):
     serie, _, lema = tarjeta.partition(",")
     html = PLANTILLA.read_text(encoding="utf-8")
     for k, v in {
-        "{{FUENTES}}": (ASSETS / "fonts").as_uri(),
+        "{{FUENTES}}": _relativa(ASSETS / "fonts", carpeta),
         "{{SERIE}}": serie.strip(), "{{LEMA}}": lema.strip(),
         "{{DATOS}}": json.dumps(datos, ensure_ascii=False),
         "{{TIEMPOS}}": json.dumps(tiempos, ensure_ascii=False),
         "{{SVGS}}": json.dumps(svgs, ensure_ascii=False),
-        "{{TARJETA_SEG}}": str(TARJETA_SEG), "{{PORTADA_SEG}}": str(PORTADA_SEG),
+        "{{PORTADA_SEG}}": str(PORTADA_SEG), "{{MARCA}}": _relativa(ASSETS / "marca", carpeta),
     }.items():
         html = html.replace(k, v)
     destino = carpeta / "reel.html"
@@ -63,18 +68,13 @@ def armar_html(carpeta):
 def previa(page, carpeta, tiempos):
     from PIL import Image
     cuadros = []
-    momentos = [0.0] + [PORTADA_SEG + e["ini"] + (e["fin"] - e["ini"]) * 0.85 for e in tiempos["escenas"]]
-    for k, t in enumerate(momentos):  # el primero es el cuadro 0: el gancho ya tiene que leerse
+    momentos = [e["ini"] + (e["fin"] - e["ini"]) * 0.85 for e in tiempos["escenas"]] + [tiempos["duracion"] + PORTADA_SEG - 0.1]
+    for k, t in enumerate(momentos):  # la portada cierra la hoja
         page.evaluate(f"render({t})")
         tmp = carpeta / f"_p{k}.png"
         page.screenshot(path=str(tmp))
         cuadros.append(Image.open(tmp).resize((270, 480)))
         tmp.unlink()
-    page.evaluate(f"render({PORTADA_SEG + tiempos['duracion'] + 1})")
-    tmp = carpeta / "_pt.png"
-    page.screenshot(path=str(tmp))
-    cuadros.append(Image.open(tmp).resize((270, 480)))
-    tmp.unlink()
     cols = 7
     filas = (len(cuadros) + cols - 1) // cols
     hoja = Image.new("RGB", (cols * 270, filas * 480), "#222222")
@@ -113,7 +113,7 @@ def main():
     ap.add_argument("--fps", type=int, default=30)
     ap.add_argument("--musica")
     ap.add_argument("--previa", action="store_true")
-    ap.add_argument("--efectos", type=float, default=1.0, help="volumen de los sonidos sutiles (0 = sin sonidos, salvo el gancho)")
+    ap.add_argument("--efectos", type=float, default=1.0, help="volumen de los sonidos sutiles (0 = sin sonidos, salvo el latido)")
     ap.add_argument("--procesos", type=int, default=3, help="Chromes en paralelo")
     a = ap.parse_args()
     carpeta = pathlib.Path(a.carpeta).resolve()
@@ -154,7 +154,7 @@ def main():
     for e in efectos.pista(eventos, dur, sonidos, a.efectos):
         print(f"  sonido {e['t']:6.2f} s  {e['s']}")
     cmd = [ffmpeg, "-v", "error", "-y", "-i", str(mudo), "-i", str(carpeta / "voz" / "voz.mp3"), "-i", str(sonidos)]
-    filtros = [f"[1:a]aresample=44100,adelay={int(PORTADA_SEG * 1000)}:all=1[v]"]
+    filtros = [f"[1:a]aresample=44100[v]"]
     pistas = "[v][2:a]"
     if a.musica:
         cmd += ["-stream_loop", "-1", "-i", a.musica]

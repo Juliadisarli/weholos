@@ -1,0 +1,663 @@
+{
+  "slug": "2027-01-05-amor-propio",
+  "titulo": "Quererte no es ser egoísta",
+  "estado": "Aprobado",
+  "escenas": [
+    {
+      "n": 1,
+      "voz": "Quererte no es ser egoísta.",
+      "texto": [
+        {
+          "p": "Quererte",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "ser",
+          "clave": false
+        },
+        {
+          "p": "egoísta.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote abrazando una maceta con una planta chica.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 2,
+      "voz": "Imagina tu amor propio como una planta.",
+      "texto": [
+        {
+          "p": "Imagina",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "amor",
+          "clave": false
+        },
+        {
+          "p": "propio",
+          "clave": false
+        },
+        {
+          "p": "como",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "planta.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "La planta sola en el centro, con énfasis.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 3,
+      "voz": "Si siempre la dejas para después, se marchita.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "siempre",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "dejas",
+          "clave": false
+        },
+        {
+          "p": "para",
+          "clave": false
+        },
+        {
+          "p": "después,",
+          "clave": false
+        },
+        {
+          "p": "se",
+          "clave": false
+        },
+        {
+          "p": "marchita.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Calendario que dice MAÑANA y la planta caída.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 4,
+      "voz": "Dices que sí a todo y te quedas al final.",
+      "texto": [
+        {
+          "p": "Dices",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "sí",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "todo",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "quedas",
+          "clave": false
+        },
+        {
+          "p": "al",
+          "clave": false
+        },
+        {
+          "p": "final.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote cargando cajas, la planta atrás.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 14,
+      "voz": "Y empiezas a tratarte con mucha dureza.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "empiezas",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "tratarte",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "mucha",
+          "clave": false
+        },
+        {
+          "p": "dureza.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote cabizbajo y la planta caída.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 5,
+      "voz": "¿Qué la hace crecer? Dos cosas.",
+      "texto": [
+        {
+          "p": "¿Qué",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "hace",
+          "clave": false
+        },
+        {
+          "p": "crecer?",
+          "clave": false
+        },
+        {
+          "p": "Dos",
+          "clave": true
+        },
+        {
+          "p": "cosas.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Dos círculos numerados.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 6,
+      "voz": "Una: hablarte como le hablarías a un amigo.",
+      "texto": [
+        {
+          "p": "Una:",
+          "clave": false
+        },
+        {
+          "p": "hablarte",
+          "clave": false
+        },
+        {
+          "p": "como",
+          "clave": false
+        },
+        {
+          "p": "le",
+          "clave": false
+        },
+        {
+          "p": "hablarías",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "amigo.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Círculo 1: dos monigotes contentos.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 7,
+      "voz": "Dos: aprender a decir que no, sin culpa.",
+      "texto": [
+        {
+          "p": "Dos:",
+          "clave": false
+        },
+        {
+          "p": "aprender",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "decir",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "no,",
+          "clave": true
+        },
+        {
+          "p": "sin",
+          "clave": false
+        },
+        {
+          "p": "culpa.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Círculo 2: monigote con un cartel que dice NO.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 8,
+      "voz": "Y hay una buena noticia: no tienes que cambiar todo.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "hay",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "buena",
+          "clave": false
+        },
+        {
+          "p": "noticia:",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "tienes",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "cambiar",
+          "clave": false
+        },
+        {
+          "p": "todo.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "La planta con chispas.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 9,
+      "voz": "Basta un poco de agua.",
+      "texto": [
+        {
+          "p": "Basta",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "poco",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "agua.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Regadera que riega la planta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 10,
+      "voz": "Prueba esto hoy: escribe tres cosas que hiciste bien.",
+      "texto": [
+        {
+          "p": "Prueba",
+          "clave": false
+        },
+        {
+          "p": "esto",
+          "clave": false
+        },
+        {
+          "p": "hoy:",
+          "clave": false
+        },
+        {
+          "p": "escribe",
+          "clave": false
+        },
+        {
+          "p": "tres",
+          "clave": true
+        },
+        {
+          "p": "cosas",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "hiciste",
+          "clave": false
+        },
+        {
+          "p": "bien.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Hoja con tres renglones marcados y calendario HOY.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 11,
+      "voz": "No importa si son muy pequeñas.",
+      "texto": [
+        {
+          "p": "No",
+          "clave": false
+        },
+        {
+          "p": "importa",
+          "clave": false
+        },
+        {
+          "p": "si",
+          "clave": false
+        },
+        {
+          "p": "son",
+          "clave": false
+        },
+        {
+          "p": "muy",
+          "clave": false
+        },
+        {
+          "p": "pequeñas.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Tres gotitas que caen sobre la planta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 12,
+      "voz": "Cada una cuenta, y tu planta lo nota.",
+      "texto": [
+        {
+          "p": "Cada",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "cuenta,",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "planta",
+          "clave": false
+        },
+        {
+          "p": "lo",
+          "clave": false
+        },
+        {
+          "p": "nota.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Planta grande con flor y monigote festejando.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 16,
+      "voz": "Cuéntanos en los comentarios.",
+      "texto": [
+        {
+          "p": "Cuéntanos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "los",
+          "clave": false
+        },
+        {
+          "p": "comentarios.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote y un globo de diálogo, la planta al lado.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 13,
+      "voz": "¿Qué necesita hoy tu planta?",
+      "texto": [
+        {
+          "p": "¿Qué",
+          "clave": false
+        },
+        {
+          "p": "necesita",
+          "clave": false
+        },
+        {
+          "p": "hoy",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "planta?",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "La planta con un signo de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 17,
+      "tipo": "cierre",
+      "voz": "Si esto te sirvió, síguenos en Weholos. En nuestro blog te espera el artículo completo, con el link en la bio.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "esto",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "sirvió,",
+          "clave": false
+        },
+        {
+          "p": "síguenos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "Weholos.",
+          "clave": false
+        },
+        {
+          "p": "En",
+          "clave": false
+        },
+        {
+          "p": "nuestro",
+          "clave": false
+        },
+        {
+          "p": "blog",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "espera",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "artículo",
+          "clave": false
+        },
+        {
+          "p": "completo,",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "link",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "bio.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Pantalla final (la arma el editor)",
+      "fondo": "blanco",
+      "articulo": "El Desarrollo del Amor Propio: La Base del Crecimiento Personal y Emocional",
+      "url": "weholos.com/el-desarrollo-del-amor-propio-la-base-del-crecimiento-personal-y-emocional",
+      "invita": "Encuentra el artículo completo"
+    }
+  ]
+}

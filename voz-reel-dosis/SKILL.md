@@ -14,7 +14,7 @@ La voz sigue hasta la pantalla final, que invita a seguir en Weholos (se dice "W
 1. Confirmar que existe `<carpeta_produccion>/escenas.json` (lo crea el paso 2 con `exportar_escenas.py`).
 2. Generar:
    `python voz-reel-dosis/scripts/generar_voz.py <carpeta_produccion>`
-   Usa por defecto la voz oficial y su velocidad. `--voz` y `--velocidad` solo para probar otra cosa.
+   Usa por defecto la voz oficial y su velocidad. Con `--voz` se elige otra de las tres voces aprobadas (ver "Voces disponibles").
 3. **Validar la sincronía** con `python editor-reel-dosis/scripts/validar_sincronia.py <carpeta>`: el subtítulo tiene que coincidir con la voz en texto y en tiempo.
 4. **Revisar la duración** que imprime el script: tiene que quedar entre 45 y 60 s.
    - Se cuenta el reel completo: voz (con la pantalla del artículo) + 3 s de portada al final (el script ya los suma a `tiempos.json`).
@@ -38,7 +38,7 @@ La voz sigue hasta la pantalla final, que invita a seguir en Weholos (se dice "W
 
 ## Voz de prueba sin ElevenLabs
 
-`--motor edge` usa voces neuronales gratuitas de Microsoft. Por defecto, `en-US-AvaMultilingualNeural`: habla español nativo y es la más natural y relajada de las gratuitas (comparada el 26/12/2026 con Emma, Paloma, Salomé y Dalia; Paloma pronunciaba mal "Piers Steel"). Usar velocidad 0.95. Sirve para revisar ritmo y tiempos antes de gastar créditos. No usarla para publicar: depende de un servicio no oficial.
+`--motor edge` usa voces neuronales gratuitas de Microsoft. Por defecto, `en-US-AvaMultilingualNeural`: habla español nativo. Usar velocidad 0.95. Sirve para revisar ritmo y tiempos antes de gastar créditos. No usarla para publicar: depende de un servicio no oficial.
 
 ## Voz oficial de la serie
 
@@ -64,11 +64,9 @@ Se eligen por nombre: `generar_voz.py <carpeta> --voz mujer-50s`. Todas usan ele
 | `mujer-50s` | Dosis Mujer Madura 50s | `kQ0Xixs8bMNEDJ39XaWl` |
 | `mujer-30s` | Dosis - Mujer 30s | `6GeY4S3FALEKQ17qEWby` |
 
-Nombres e IDs verificados en la cuenta el 29/12/2026. Ojo: en la cuenta hay otra voz casi igual de nombre, "Dosis Hombre Maduro 40s" sin guion (`JijQ2XShvSnKjwe1MjLH`), descartada por gangosa. Guiarse por el ID.
+Son las únicas voces aprobadas para la serie. Nombres e IDs verificados en la cuenta el 29/12/2026; si un nombre cambia, guiarse por el ID. Muestras: `05 Reel 2 Dosis In progress/muestras_voces_serie/`.
 
 Si el usuario no dice qué voz quiere, usar la oficial. Un reel lleva una sola voz de principio a fin: al cambiarla, no usar `--desde-escena`.
-
-Las voces anteriores, "Dosis Voice" (`LH9vZGFwmJzGyYZz5DOc`) y "Dosis - Latina neutra" (`75vOBj0SMxCPWZ2KIcsj`), quedaron en otra cuenta. El reel del 05/01/2027 todavía usa el audio guardado de "Dosis Voice".
 
 ## Pronunciación
 

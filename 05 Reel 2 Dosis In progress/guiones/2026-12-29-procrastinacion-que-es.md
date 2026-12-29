@@ -8,7 +8,7 @@
 | Pilar | Salud (mente y emociones) |
 | Serie editorial | Algo que aprendimos en Weholos, con cierre de Tu momento Weholos |
 | Metáfora central | Una caja (la tarea) que el personaje empuja de un día del calendario al siguiente |
-| Duración | 55,1 s en total (voz con cierre + portada final 3 s) · 125 palabras · voz "Dosis Voice" a 0.93 |
+| Duración | 56,4 s en total (voz con cierre + portada final 3 s) · 125 palabras · ElevenLabs eleven_v4 · voz "Dosis - Hombre Maduro 40s" (El Faraon) a 1.0, estabilidad 0.6 |
 
 ## Por qué este artículo
 
@@ -81,7 +81,8 @@ El artículo completo está en el link de la bio.
 | Paso | Estado |
 |---|---|
 | Video actualizado (26/12/2026) | `produccion/2026-12-29-procrastinacion-que-es/reel.mp4` · 55,1 s. Voz nueva, invitación a comentar y seguir, sin botón. Versión definitiva |
-| Para publicar | Checklist aprobado el 26/12/2026. Pendiente: poner el link del artículo en la bio y resolver la licencia comercial de ElevenLabs (plan gratuito) |
+| Video con la voz elegida (29/12/2026) | `produccion/2026-12-29-procrastinacion-que-es-voz-el-faraon/reel.mp4` · 56,4 s. Mismo guion y dibujos, voz "El Faraon", música ambiente de la serie y "Weholos" corregido. Reemplaza al del 26/12 |
+| Para publicar | Checklist aprobado el 26/12/2026, con la voz anterior. Pendiente: poner el link del artículo en la bio y revisar las condiciones de uso comercial de la voz "El Faraon" (cuenta en plan Starter) |
 
 ## Checklist de revisión manual
 

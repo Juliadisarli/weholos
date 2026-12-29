@@ -50,7 +50,7 @@ Se generan solos, sintetizados (sin licencias): latido en la portada, `pop` → 
 
 ## Música
 
-Por defecto sale sin música. Con `--musica`, la pista se mezcla al 12 % por debajo de la voz. Usar solo música con licencia para uso comercial en redes (por ejemplo, la biblioteca de audio de Instagram al publicar, o una pista libre de derechos con licencia guardada en la carpeta de producción).
+Todos los Dosis llevan la música ambiente de la serie, `assets/musica/dosis-ambiente.mp3` (generada en ElevenLabs Music, elegida el 29/12/2026). El script la agrega solo, siempre 18 dB por debajo de la voz (`--musica-db`; un número más alto la baja más), con entrada y salida suaves: tiene que quedar tenue y la voz, clara. `--musica pista.mp3` usa otra y `--musica no` la quita. Para probar músicas sin volver a renderizar la imagen: `--solo-audio --salida reel-prueba.mp4`, que reutiliza la imagen del `reel.mp4`. Usar solo música con licencia para uso comercial en redes (por ejemplo, la biblioteca de audio de Instagram al publicar, o una pista libre de derechos con licencia guardada en la carpeta de producción).
 
 ## Requisitos
 

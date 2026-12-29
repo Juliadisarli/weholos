@@ -42,9 +42,9 @@ def escuchar(audio):
     return [{"p": w.word.strip(), "ini": w.start, "fin": w.end} for s in segs for w in s.words]
 
 
-def inicio_por_sonido(audio, t0, t1):
+def inicio_por_sonido(audio, t0, t1, minimo=3):
     """Desempate: Whisper adelanta el comienzo de las palabras que siguen a un silencio.
-    Devuelve los momentos de [t0, t1] en que el sonido vuelve después de al menos 30 ms de silencio.
+    Devuelve los momentos de [t0, t1] en que el sonido vuelve después de al menos `minimo` tramos de 10 ms de silencio.
     Puede haber varios: una consonante cerrada dentro de la palabra anterior también deja un hueco."""
     import numpy as np
     paso = 160  # 10 ms
@@ -55,7 +55,7 @@ def inicio_por_sonido(audio, t0, t1):
         if db < -50:
             silencio += 1
         elif db > -35:
-            if silencio >= 3:
+            if silencio >= minimo:
                 vueltas.append(i / 16000)
             silencio = 0
     return vueltas

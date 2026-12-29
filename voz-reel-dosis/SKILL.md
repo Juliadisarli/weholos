@@ -14,7 +14,7 @@ La voz sigue hasta la pantalla final, que invita a seguir en Weholos (se dice "W
 1. Confirmar que existe `<carpeta_produccion>/escenas.json` (lo crea el paso 2 con `exportar_escenas.py`).
 2. Generar:
    `python voz-reel-dosis/scripts/generar_voz.py <carpeta_produccion>`
-   Usa por defecto la voz oficial y su velocidad. `--voz` y `--velocidad` solo para probar otra cosa.
+   Usa por defecto la voz oficial y su velocidad. Con `--voz` se elige otra de las tres voces aprobadas (ver "Voces disponibles").
 3. **Validar la sincronía** con `python editor-reel-dosis/scripts/validar_sincronia.py <carpeta>`: el subtítulo tiene que coincidir con la voz en texto y en tiempo.
 4. **Revisar la duración** que imprime el script: tiene que quedar entre 45 y 60 s.
    - Se cuenta el reel completo: voz (con la pantalla del artículo) + 3 s de portada al final (el script ya los suma a `tiempos.json`).
@@ -38,25 +38,41 @@ La voz sigue hasta la pantalla final, que invita a seguir en Weholos (se dice "W
 
 ## Voz de prueba sin ElevenLabs
 
-`--motor edge` usa voces neuronales gratuitas de Microsoft. Por defecto, `en-US-AvaMultilingualNeural`: habla español nativo y es la más natural y relajada de las gratuitas (comparada el 26/12/2026 con Emma, Paloma, Salomé y Dalia; Paloma pronunciaba mal "Piers Steel"). Usar velocidad 0.95. Sirve para revisar ritmo y tiempos antes de gastar créditos. No usarla para publicar: depende de un servicio no oficial.
+`--motor edge` usa voces neuronales gratuitas de Microsoft. Por defecto, `en-US-AvaMultilingualNeural`: habla español nativo. Usar velocidad 0.95. Sirve para revisar ritmo y tiempos antes de gastar créditos. No usarla para publicar: depende de un servicio no oficial.
 
 ## Voz oficial de la serie
 
 | Dato | Valor |
 |---|---|
-| Motor | ElevenLabs · eleven_multilingual_v2 |
-| Nombre | Dosis Voice (diseñada y elegida el 26/12/2026) |
-| Voice ID | `LH9vZGFwmJzGyYZz5DOc` |
-| Cómo suena | Mujer hispanoamericana, acento latino neutro, cálida, relajada y cercana |
-| Velocidad habitual | 0.93 (unas 120 palabras, con el cierre, dan 51 s de reel) |
+| Motor | ElevenLabs · eleven_v4 |
+| Nombre | "Dosis - Hombre Maduro 40s" en nuestra cuenta; en la biblioteca, "El Faraon" (elegida el 29/12/2026) |
+| Voice ID | `W1hAcdh0RNsPYUA7fkJh` |
+| Cómo suena | Hombre, grave, serio y natural; en la biblioteca figura con acento colombiano |
+| Estabilidad | 0.6 (más baja puede agregar gestos y respiraciones) |
+| Velocidad habitual | 1.0 (125 palabras, con el cierre, dan 56 s de reel). El v4 ignora la velocidad: si se cambia, el script acelera el audio |
+| Texto | Sin etiquetas de actuación (`[chuckles]`, `[sighs]`, `[curious]`): rompen el tono serio |
 
-Es una voz creada con **Voice Design** (gratis) en la cuenta de ElevenLabs cuya key está en `.env`. La key necesita los permisos **Text to Speech** y, para listar voces, **Voices: Read**. Con la key de otra cuenta da `voice_not_found`. No reemplazar la voz sin preguntar.
+Es una voz de la **biblioteca de ElevenLabs**, no exclusiva de Dosis, guardada en "My Voices" de la cuenta Starter cuya key está en `.env`. El script ya trae estos valores por defecto. La key necesita los permisos **Text to Speech** y, para listar voces, **Voices: Read**. Con la key de otra cuenta da `voice_not_found`. No reemplazar la voz sin preguntar.
 
-La voz anterior, "Dosis - Latina neutra" (`75vOBj0SMxCPWZ2KIcsj`), quedó en otra cuenta. Solo la usa el audio ya guardado del reel del 29/12/2026, que no hay que regenerar.
+### Voces disponibles
+
+Se eligen por nombre: `generar_voz.py <carpeta> --voz mujer-50s`. Todas usan eleven_v4, estabilidad 0.6 y la corrección de "Weholos". Sin `--voz` sale la oficial.
+
+| `--voz` | Nombre en ElevenLabs | Voice ID |
+|---|---|---|
+| `hombre-40s` (oficial) | Dosis - Hombre Maduro 40s | `W1hAcdh0RNsPYUA7fkJh` |
+| `mujer-50s` | Dosis Mujer Madura 50s | `kQ0Xixs8bMNEDJ39XaWl` |
+| `mujer-30s` | Dosis - Mujer 30s | `6GeY4S3FALEKQ17qEWby` |
+
+Son las únicas voces aprobadas para la serie. Nombres e IDs verificados en la cuenta el 29/12/2026; si un nombre cambia, guiarse por el ID. Muestras: `05 Reel 2 Dosis In progress/muestras_voces_serie/`.
+
+Si el usuario no dice qué voz quiere, usar la oficial. Un reel lleva una sola voz de principio a fin: al cambiarla, no usar `--desde-escena`.
 
 ## Pronunciación
 
 | Palabra | Cómo escribirla en la voz |
 |---|---|
 | Lee (imperativo) | No usarla: suena "Leé". Cambiar por "Encuentra" |
-| Weholos | **Wiolos** (la h es muda). El script lo cambia solo |
+| Weholos | Tiene que sonar **Wiolos**, con W de "web". Se le manda a la voz como **Ouiolos** (13 de 13 tomas sin B, con las tres voces): escrito "Wiolos", el v4 dice "Biolos", y "Uíolos" falla a veces. El script lo cambia solo; en pantalla sigue "Weholos". Escucharlo siempre en el cierre |
+
+**Corregir solo una parte:** `--desde-escena N` rehace la voz desde la escena N hasta el final y conserva el resto de la toma aprobada. Guardar antes una copia de `voz.mp3` y `tiempos.json`.

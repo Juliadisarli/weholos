@@ -31,5 +31,9 @@ Un estreno por semana, los martes. Un artículo del blog se usa una sola vez, sa
 | 2026-12-26 | Voz oficial nueva: "Dosis Voice" (ElevenLabs, Voice Design), velocidad 0.93. La anterior quedó en otra cuenta |
 | 2026-12-26 | El reel arranca directo con el contenido; la portada con latido va al final (reemplaza la portada al inicio) |
 | 2026-12-26 | **Estándar definitivo de la serie.** Los reels del 29/12 y del 05/01 quedan como versión final de sus artículos |
-| Pendiente | Licencia comercial de ElevenLabs (la cuenta está en el plan gratuito) |
-| Pendiente | Música de fondo con licencia |
+| 2026-12-29 | Voz oficial nueva: "Dosis - Hombre Maduro 40s" (`W1hAcdh0RNsPYUA7fkJh`, "El Faraon" en la biblioteca de ElevenLabs), eleven_v4, estabilidad 0.6, velocidad 1.0, sin etiquetas de actuación. Reemplaza a "Dosis Voice" |
+| Pendiente | Revisar las condiciones de uso comercial de la voz "El Faraon" (la cuenta está en el plan Starter) |
+| 2026-12-29 | Música ambiente de la serie, tenue y siempre por debajo de la voz: `editor-reel-dosis/assets/musica/dosis-ambiente.mp3` (ElevenLabs Music) |
+| 2026-12-29 | "Weholos" tiene que sonar "Wiolos", no "Biolos": a la voz se le escribe "Ouiolos" |
+| 2026-12-29 | Tres voces disponibles en la skill: `hombre-40s` (oficial, El Faraon), `mujer-50s` y `mujer-30s` |
+| Pendiente | Revisar las condiciones de uso comercial en redes de la música de ElevenLabs con el plan Starter |

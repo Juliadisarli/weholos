@@ -418,3 +418,83 @@ def sobre(fondo, x, y, escala=1.0):
                  f'<path d="M-95,-55 L0,15 L95,-55" stroke="{t}"/>'
                  f'<path d="M0,52 C-60,14 -34,-30 0,0 C34,-30 60,14 0,52 Z" fill="{c}" stroke="{t}" stroke-width="5"/>',
                  x, y, escala)
+
+
+def libro(fondo, x, y, escala=1.0, marca=None, pasando=False):
+    """Libro abierto visto de frente, tapa violeta. (x, y) = centro; mide 560 x 340.
+    marca (en la página derecha): "borron", "brote", "sol" o None. pasando: hoja a medio pasar."""
+    t, c, f = tinta(fondo), acento(fondo), relleno(fondo)
+    p = [f'<path d="M-280,-145 L-280,175 Q-140,145 0,185 Q140,145 280,175 L280,-145 Z" fill="{c}" stroke="{t}"/>',
+         f'<path d="M0,-135 Q-125,-185 -255,-160 L-255,140 Q-125,115 0,160 Z" fill="{f}" stroke="{t}"/>',
+         f'<path d="M0,-135 Q125,-185 255,-160 L255,140 Q125,115 0,160 Z" fill="{f}" stroke="{t}"/>']
+    p += [f'<path d="M-220,{h} Q-135,{h - 16} -40,{h + 8}" stroke="{t}" stroke-width="5"/>' for h in (-100, -50, 0, 50)]
+    if marca == "borron":
+        p.append(f'<path d="M80,-55 q35,-50 70,-10 q55,-15 45,35 q35,30 -15,50 q-10,45 -55,20 q-45,30 -55,-20 q-40,-30 0,-45 Z" fill="{t}" stroke="none"/>')
+    elif marca == "brote":
+        p.append(f'<path d="M135,75 q8,-60 0,-115" stroke="{t}"/>'
+                 f'<path d="M135,-25 q-70,6 -78,-50 q62,-10 78,50 Z M135,-40 q68,4 80,-56 q-66,-6 -80,56 Z" fill="{c}" stroke="{t}" stroke-width="5"/>')
+    elif marca == "sol":
+        p.append(f'<circle cx="130" cy="-15" r="45" fill="{c}" stroke="{t}" stroke-width="5"/>'
+                 + enfasis(130, -15, 60, range(0, 360, 45), 26, ACENTO, 8))
+    if pasando:
+        p.append(f'<path d="M0,-135 Q40,-270 140,-250 Q95,-120 130,70 Q60,95 0,160 Z" fill="{f}" stroke="{t}"/>')
+    return grupo("".join(p), x, y, escala)
+
+
+def paraguas(fondo, x, y, escala=1.0, abierto=True):
+    """Paraguas violeta. (x, y) = la mano que lo sostiene; abierto mide 340 de ancho y sube 390."""
+    t, c = tinta(fondo), acento(fondo)
+    mango = f'<path d="M0,-260 L0,22 q0,26 -24,24 q-18,-2 -18,-20" stroke="{t}" stroke-width="9"/>'
+    if abierto:
+        tela = (f'<path d="M-170,-250 Q-160,-390 0,-390 Q160,-390 170,-250 q-28,-30 -57,0 q-28,-30 -56,0 '
+                f'q-28,-30 -57,0 q-28,-30 -57,0 q-28,-30 -56,0 q-28,-30 -57,0 Z" fill="{c}" stroke="{t}"/>')
+    else:
+        tela = f'<path d="M0,-300 L34,-70 Q0,-92 -34,-70 Z" fill="{c}" stroke="{t}"/>'
+    return grupo(mango + tela, x, y, escala)
+
+
+def nube(fondo, x, y, escala=1.0):
+    """Nube. (x, y) = centro; mide unos 300 x 160."""
+    return grupo(f'<path d="M-110,60 C-180,60 -180,-35 -100,-30 C-100,-105 20,-125 50,-60 C105,-100 175,-35 130,0 '
+                 f'C185,15 165,65 110,60 Z" fill="{relleno(fondo)}" stroke="{tinta(fondo)}"/>', x, y, escala)
+
+
+def lluvia(fondo, puntos, color=None, largo=44):
+    """Gotas como rayas inclinadas en violeta; puntos = [(x, y), ...]."""
+    c = color or acento(fondo)
+    return "".join(f'<line x1="{x}" y1="{y}" x2="{x - largo * 0.3:.0f}" y2="{y + largo}" stroke="{c}" stroke-width="9"/>'
+                   for x, y in puntos)
+
+
+def mano(fondo, x, y, escala=1.0, cerrada=False, arena=True, corazon=False):
+    """Mano con arena violeta. Abierta: palma ahuecada que la sostiene. Cerrada: puño que la deja escapar.
+    (x, y) = centro de la mano; mide unos 440 de ancho. El puño deja caer granos hasta y+330."""
+    t, c, f = tinta(fondo), acento(fondo), relleno(fondo)
+    p = []
+    if cerrada:
+        p.append(f'<path d="M-280,-35 L-95,-55 L-95,70 L-280,85" fill="{f}" stroke="{t}"/>')
+        p.append(f'<path d="M-100,-55 Q-80,-105 0,-100 L90,-95 Q135,-90 130,-55 Q160,-35 135,-10 Q165,15 132,38 '
+                 f'Q155,70 115,90 Q40,120 -40,100 L-100,70 Z" fill="{f}" stroke="{t}"/>')
+        p.append(f'<path d="M135,-10 L45,-12 M132,38 L45,36 M130,-55 L45,-57 M-55,-20 Q20,-35 50,15 Q60,55 10,50" stroke="{t}" stroke-width="6"/>')
+        if arena:
+            granos = [(30, 140), (48, 170), (22, 195), (44, 225), (28, 258), (55, 275), (8, 300), (40, 310), (70, 318), (-20, 322)]
+            p += [f'<circle cx="{gx}" cy="{gy}" r="10" fill="{c}" stroke="none"/>' for gx, gy in granos]
+    else:
+        if arena:
+            p.append(f'<path d="M-95,35 Q-40,-20 0,-45 Q50,-70 95,-25 L150,30 Q30,85 -95,35 Z" fill="{c}" stroke="{t}" stroke-width="5"/>')
+        p.append(f'<path d="M-260,95 L-120,20 Q-40,85 70,60 L180,5 Q225,-10 222,30 Q170,125 50,145 Q-50,155 -110,120 L-225,195" fill="{f}" stroke="{t}"/>')
+        p.append(f'<path d="M-105,30 Q-40,35 -20,75" stroke="{t}" stroke-width="6"/>')
+        if corazon:
+            p.append(f'<path d="M10,-85 C-55,-125 -30,-175 10,-140 C50,-175 75,-125 10,-85 Z" fill="{c}" stroke="{t}" stroke-width="5"/>')
+    return grupo("".join(p), x, y, escala)
+
+
+def bateria(fondo, x, y, escala=1.0, nivel=1.0):
+    """Batería vertical con carga violeta. (x, y) = centro; mide 240 x 420. nivel: 0 a 1, en franjas de un cuarto."""
+    t, c, f = tinta(fondo), acento(fondo), relleno(fondo)
+    p = [f'<rect x="-45" y="-232" width="90" height="34" rx="8" fill="{f}" stroke="{t}"/>',
+         f'<rect x="-120" y="-200" width="240" height="410" rx="34" fill="{f}" stroke="{t}" stroke-width="10"/>']
+    franjas = 0 if nivel <= 0 else max(1, round(min(nivel, 1.0) * 4))
+    p += [f'<rect x="-90" y="{112 - i * 96}" width="180" height="70" rx="12" fill="{c}" stroke="{t}" stroke-width="4"/>'
+          for i in range(franjas)]
+    return grupo("".join(p), x, y, escala)

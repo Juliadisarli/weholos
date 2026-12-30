@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | **Aprobado** |
+| Estado | **Publicado** (confirmado el 2026-12-30) |
 | Estreno | Martes 2026-12-29 |
 | Artículo fuente | Vencer la Procrastinación y Lograr Tus Metas · https://weholos.com/procrastinacion-que-es/ |
 | Pilar | Salud (mente y emociones) |

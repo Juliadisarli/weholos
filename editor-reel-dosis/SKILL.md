@@ -32,6 +32,19 @@ description: "Arma el video final de un reel de la serie Dosis (1080x1920, 30 fp
 5. Si algo falla, corregirlo en su paso: el texto en el guion, el dibujo en `ilustraciones.py`, el ritmo en la voz. Después volver a renderizar.
 6. Actualizar el estado del guion a **Para revisión final**. Después de la revisión humana pasa a **Listo para publicar**, y se anota en el registro.
 
+## Entrega: textos para publicar
+
+Decisión del 30/12/2026: **cada vez que se genera un reel** (también al volver a renderizarlo), la respuesta que lo entrega incluye los textos listos para copiar, cada uno en su propio bloque de código. Guardarlos además en el guion, en la sección "Textos para publicar".
+
+| Bloque | Qué lleva |
+|---|---|
+| YouTube · Título | Hasta 100 caracteres, con la palabra fuerte y `#Shorts` |
+| YouTube · Descripción | El caption del guion, el link del artículo y de 3 a 5 hashtags |
+| YouTube · Etiquetas | Separadas por comas, hasta 500 caracteres en total |
+| TikTok · Descripción | TikTok no tiene título aparte: gancho en la primera línea, caption breve y de 3 a 5 hashtags. "Link en la bio" |
+
+Se aplican las mismas reglas de voz y marca que al guion. Dónde va el link en cada red: ver `estetica-visual.md` de la skill del guion.
+
 ## Estructura del reel
 
 | Parte | Duración | Qué es |

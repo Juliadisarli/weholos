@@ -1,0 +1,614 @@
+{
+  "slug": "2027-02-02-soltar-la-llave-para-liberar-tu-potencial-interior",
+  "titulo": "Si todavía duele, te toca soltar",
+  "estado": "Aprobado",
+  "escenas": [
+    {
+      "n": 1,
+      "voz": "Si todavía duele, ahora te toca a ti.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "todavía",
+          "clave": false
+        },
+        {
+          "p": "duele,",
+          "clave": false
+        },
+        {
+          "p": "ahora",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "toca",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "ti.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote encorvado sobre un libro abierto; una flecha lo señala.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 2,
+      "voz": "Imagina tu vida como un libro.",
+      "texto": [
+        {
+          "p": "Imagina",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "vida",
+          "clave": false
+        },
+        {
+          "p": "como",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "libro.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Libro grande abierto, con énfasis.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 3,
+      "voz": "Alguien te trató como no merecías.",
+      "texto": [
+        {
+          "p": "Alguien",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "trató",
+          "clave": false
+        },
+        {
+          "p": "como",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "merecías.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "En la página, un monigote le da la espalda a otro.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 4,
+      "voz": "Y sí, fue injusto. No fue tu culpa.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "sí,",
+          "clave": false
+        },
+        {
+          "p": "fue",
+          "clave": false
+        },
+        {
+          "p": "injusto.",
+          "clave": true
+        },
+        {
+          "p": "No",
+          "clave": false
+        },
+        {
+          "p": "fue",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "culpa.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote con la mano en el pecho; la página con un borrón.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 5,
+      "voz": "Pero esa página la sigues abriendo tú.",
+      "texto": [
+        {
+          "p": "Pero",
+          "clave": false
+        },
+        {
+          "p": "esa",
+          "clave": false
+        },
+        {
+          "p": "página",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "sigues",
+          "clave": false
+        },
+        {
+          "p": "abriendo",
+          "clave": false
+        },
+        {
+          "p": "tú.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "La mano del monigote vuelve a abrir el libro en la página del borrón.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 6,
+      "voz": "Cada vez que dices «por tu culpa no puedo».",
+      "texto": [
+        {
+          "p": "Cada",
+          "clave": false
+        },
+        {
+          "p": "vez",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "dices",
+          "clave": false
+        },
+        {
+          "p": "«por",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "culpa",
+          "clave": true
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "puedo».",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote habla; el globo pesado lo aplasta un poco.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 7,
+      "voz": "Y así, esperando, tu felicidad queda en pausa.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "así,",
+          "clave": false
+        },
+        {
+          "p": "esperando,",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "felicidad",
+          "clave": false
+        },
+        {
+          "p": "queda",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "pausa.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote sentado junto a un reloj y un botón de pausa.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 8,
+      "voz": "No supiste soltar. Y está bien reconocerlo.",
+      "texto": [
+        {
+          "p": "No",
+          "clave": false
+        },
+        {
+          "p": "supiste",
+          "clave": false
+        },
+        {
+          "p": "soltar.",
+          "clave": true
+        },
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "está",
+          "clave": false
+        },
+        {
+          "p": "bien",
+          "clave": false
+        },
+        {
+          "p": "reconocerlo.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote mira sus propias manos, que aprietan la página.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 9,
+      "voz": "Hacerte responsable no es culparte.",
+      "texto": [
+        {
+          "p": "Hacerte",
+          "clave": false
+        },
+        {
+          "p": "responsable",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "culparte.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "El monigote se pone de pie, con la mano en el pecho.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 10,
+      "voz": "Es ubicar para resignificar y seguir adelante.",
+      "texto": [
+        {
+          "p": "Es",
+          "clave": false
+        },
+        {
+          "p": "ubicar",
+          "clave": false
+        },
+        {
+          "p": "para",
+          "clave": false
+        },
+        {
+          "p": "resignificar",
+          "clave": true
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "seguir",
+          "clave": false
+        },
+        {
+          "p": "adelante.",
+          "clave": false
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "El monigote acomoda la página del borrón, que pasa a ser un dibujo con un brote.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 11,
+      "voz": "La página no se pasa sola. La pasas tú.",
+      "texto": [
+        {
+          "p": "La",
+          "clave": false
+        },
+        {
+          "p": "página",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "se",
+          "clave": false
+        },
+        {
+          "p": "pasa",
+          "clave": false
+        },
+        {
+          "p": "sola.",
+          "clave": false
+        },
+        {
+          "p": "La",
+          "clave": false
+        },
+        {
+          "p": "pasas",
+          "clave": false
+        },
+        {
+          "p": "tú.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "El monigote pasa la página con la mano y aparece una nueva con un sol.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 12,
+      "voz": "¿Pensaste en alguien querido? Envíaselo con cariño.",
+      "texto": [
+        {
+          "p": "¿Pensaste",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "alguien",
+          "clave": false
+        },
+        {
+          "p": "querido?",
+          "clave": false
+        },
+        {
+          "p": "Envíaselo",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "cariño.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote entrega un sobre con un corazón (`sobre`) a otro monigote.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 13,
+      "voz": "Cuéntanos en los comentarios.",
+      "texto": [
+        {
+          "p": "Cuéntanos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "los",
+          "clave": false
+        },
+        {
+          "p": "comentarios.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote, globo de diálogo (`globo`) y el libro.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 14,
+      "voz": "¿Qué página quieres pasar hoy?",
+      "texto": [
+        {
+          "p": "¿Qué",
+          "clave": false
+        },
+        {
+          "p": "página",
+          "clave": true
+        },
+        {
+          "p": "quieres",
+          "clave": false
+        },
+        {
+          "p": "pasar",
+          "clave": false
+        },
+        {
+          "p": "hoy?",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Mano a punto de pasar la página.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 15,
+      "tipo": "cierre",
+      "voz": "Si esto te sirvió, síguenos en Weholos. En nuestro blog te espera el artículo completo, con el link en la bio.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "esto",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "sirvió,",
+          "clave": false
+        },
+        {
+          "p": "síguenos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "Weholos.",
+          "clave": false
+        },
+        {
+          "p": "En",
+          "clave": false
+        },
+        {
+          "p": "nuestro",
+          "clave": false
+        },
+        {
+          "p": "blog",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "espera",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "artículo",
+          "clave": false
+        },
+        {
+          "p": "completo,",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "link",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "bio.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Pantalla final (la arma el editor)",
+      "fondo": "blanco",
+      "articulo": "Soltar: La Llave para Liberar Tu Potencial Interior",
+      "url": "weholos.com/soltar-la-llave-para-liberar-tu-potencial-interior",
+      "invita": "Encuentra el artículo completo"
+    }
+  ]
+}

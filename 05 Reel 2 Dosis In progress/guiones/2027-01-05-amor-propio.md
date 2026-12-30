@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | **Aprobado** |
+| Estado | **Publicado** (confirmado el 2026-12-30) |
 | Estreno | Martes 2027-01-05 |
 | Artículo fuente | El Desarrollo del Amor Propio: La Base del Crecimiento Personal y Emocional · https://weholos.com/el-desarrollo-del-amor-propio-la-base-del-crecimiento-personal-y-emocional/ |
 | Pilar | Amor |

@@ -80,7 +80,8 @@ const ESC = TIEMPOS.escenas.map((t, i) => {
   const e = DATOS.escenas[i];
   const voz = TIEMPOS.palabras.filter(w => w.ini >= t.ini - 0.01 && w.ini < t.fin - 0.01);
   const claves = new Set(e.texto.filter(x => x.clave).map(x => norm(x.p)));
-  const subs = (t.palabras || []).map(w => ({...w, clave: claves.has(norm(w.p))}));
+  // por posición cuando subtítulo y texto coinciden: así "tu" no se destaca porque "tú" sea la clave
+  const subs = (t.palabras || []).map((w, i, todas) => ({...w, clave: todas.length === e.texto.length ? e.texto[i].clave : claves.has(norm(w.p))}));
   return {...e, ini: t.ini, fin: t.fin, voz, subs};
 });
 window.DURACION = TIEMPOS.duracion + PORTADA_SEG;

@@ -46,7 +46,7 @@ La voz sigue hasta la pantalla final, que invita a seguir en Weholos (se dice "W
 |---|---|
 | Motor | ElevenLabs · eleven_v4 |
 | Nombre | "Dosis - Hombre Maduro 40s" en nuestra cuenta; en la biblioteca, "El Faraon" (elegida el 29/12/2026) |
-| Voice ID | `W1hAcdh0RNsPYUA7fkJh` |
+| Voice ID | `8mBRP99B2Ng2QwsJMFQl` |
 | Cómo suena | Hombre, grave, serio y natural; en la biblioteca figura con acento colombiano |
 | Estabilidad | 0.6 (más baja puede agregar gestos y respiraciones) |
 | Velocidad habitual | 1.0 (125 palabras, con el cierre, dan 56 s de reel). El v4 ignora la velocidad: si se cambia, el script acelera el audio |
@@ -60,7 +60,7 @@ Se eligen por nombre: `generar_voz.py <carpeta> --voz mujer-50s`. Todas usan ele
 
 | `--voz` | Nombre en ElevenLabs | Voice ID |
 |---|---|---|
-| `hombre-40s` (oficial) | Dosis - Hombre Maduro 40s | `W1hAcdh0RNsPYUA7fkJh` |
+| `hombre-40s` (oficial) | Dosis - Hombre Maduro 40s | `8mBRP99B2Ng2QwsJMFQl` |
 | `mujer-50s` | Dosis Mujer Madura 50s | `kQ0Xixs8bMNEDJ39XaWl` |
 | `mujer-30s` | Dosis - Mujer 30s | `6GeY4S3FALEKQ17qEWby` |
 

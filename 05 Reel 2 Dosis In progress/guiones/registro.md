@@ -6,7 +6,9 @@ Un estreno por semana, los martes. Un artículo del blog se usa una sola vez, sa
 |---|---|---|---|---|---|
 | 2026-12-29 | procrastinacion-que-es | [Dejarlo para mañana no es pereza](2026-12-29-procrastinacion-que-es.md) | Salud | Aprobado (versión definitiva) | — |
 | 2027-01-05 | el-desarrollo-del-amor-propio-la-base-del-crecimiento-personal-y-emocional | [Quererte no es ser egoísta](2027-01-05-amor-propio.md) | Amor | Aprobado (versión definitiva) | — |
-| 2027-01-12 | — | — | Amor (sugerido) | Libre | — |
+| 2027-01-12 | gestion-del-estres-estrategias-efectivas | [Te va a desbordar una tontería](2027-01-12-gestion-del-estres.md) | Salud | Pendiente de aprobación | — |
+| 2027-01-19 | — | — | Dinero (sugerido) | Libre | — |
+| 2027-01-26 | ikigai | [¿Para qué suena tu despertador?](2027-01-26-ikigai.md) | Salud | Publicado | — |
 
 ## Decisiones de la serie
 
@@ -36,4 +38,7 @@ Un estreno por semana, los martes. Un artículo del blog se usa una sola vez, sa
 | 2026-12-29 | Música ambiente de la serie, tenue y siempre por debajo de la voz: `editor-reel-dosis/assets/musica/dosis-ambiente.mp3` (ElevenLabs Music) |
 | 2026-12-29 | "Weholos" tiene que sonar "Wiolos", no "Biolos": a la voz se le escribe "Ouiolos" |
 | 2026-12-29 | Tres voces disponibles en la skill: `hombre-40s` (oficial, El Faraon), `mujer-50s` y `mujer-30s` |
+| 2026-12-30 | Estructura del relato en 3 actos: crazy hook, sad turn y ending that hits. La acción de cada reel no repite el ejercicio de los anteriores |
+| 2026-12-30 | Cada reel invita, después del remate, a compartirlo con alguien querido: breve, concreto y amoroso |
+| 2026-12-30 | ID de la voz oficial "El Faraon": `8mBRP99B2Ng2QwsJMFQl` (reemplaza a `W1hAcdh0RNsPYUA7fkJh`) |
 | Pendiente | Revisar las condiciones de uso comercial en redes de la música de ElevenLabs con el plan Starter |

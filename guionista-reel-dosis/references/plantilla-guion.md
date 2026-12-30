@@ -21,11 +21,22 @@ Una o dos líneas: qué idea del artículo tiene gancho y por qué funciona en e
 ## Guion para leer en voz alta
 El texto de la voz en off seguido, sin tabla, para leerlo de corrido y sentir el ritmo.
 
+## Los 3 actos
+
+| Acto | Cuadros | La frase que lo sostiene |
+|---|---|---|
+| 1. Crazy hook | 1–… | … |
+| 2. Sad turn | …–… | … |
+| 3. Ending that hits | …–N | remate: … |
+
+**Acción propuesta:** <ejercicio> · No repite: <las acciones de los guiones anteriores>
+
 ## Guion cuadro por cuadro
 
 | # | Tiempo | Voz en off | Subtítulo (= voz, palabra clave en negrita) | Ilustración | Fondo |
 |---|---|---|---|---|---|
 | 1 | 0:00–0:03 | … | la misma frase con la **palabra clave** | … | Blanco |
+| N-2 | … | invitación a compartir con alguien querido | la misma frase con la **palabra clave** | … | Blanco |
 | N-1 | … | Cuéntanos en los comentarios. | Cuéntanos en los **comentarios.** (subrayado a mano) | Globo de diálogo (`globo`) | Blanco |
 | N | … | pregunta que retoma la metáfora | … | … | Blanco |
 
@@ -39,7 +50,7 @@ La agrega la exportación, con su voz fija, el título de "Artículo fuente". No
 | … | artículo / link externo | ok / **verificar** |
 
 ## Caption propuesto
-Primera línea con el gancho en otras palabras, de 3 a 5 líneas de contexto, la invitación a comentar y seguir, "el artículo completo está en el link de la bio" y de 3 a 5 hashtags.
+Primera línea con el gancho en otras palabras, de 3 a 5 líneas de contexto, la invitación a compartirlo con alguien querido, a comentar y seguir, "el artículo completo está en el link de la bio" y de 3 a 5 hashtags.
 
 ## Para decidir en la aprobación
 - Preguntas puntuales para quien aprueba (frase dudosa, alternativa de gancho, etc.).
@@ -53,6 +64,9 @@ Leer el guion completo en voz alta antes de marcar.
 - [ ] La portada final (título) se entiende sin audio
 - [ ] La idea central del artículo está y es fiel a lo que dice
 - [ ] Hay una sola idea por cuadro y nada sobra
+- [ ] Se distinguen los 3 actos: crazy hook, sad turn y ending that hits
+- [ ] La acción no repite el ejercicio de un reel anterior
+- [ ] Invita a compartirlo con alguien querido, breve y sin presión
 - [ ] La voz cierra con una pregunta que retoma la metáfora
 
 **Fuentes**

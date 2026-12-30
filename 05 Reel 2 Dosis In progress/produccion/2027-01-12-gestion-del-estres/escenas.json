@@ -1,0 +1,630 @@
+{
+  "slug": "2027-01-12-gestion-del-estres",
+  "titulo": "No tienes que poder con todo",
+  "estado": "Pendiente de aprobación",
+  "escenas": [
+    {
+      "n": 1,
+      "voz": "No tienes que poder con todo.",
+      "texto": [
+        {
+          "p": "No",
+          "clave": false
+        },
+        {
+          "p": "tienes",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "poder",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "todo.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote cargando cajas.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 2,
+      "voz": "Imagina tu estrés como un vaso.",
+      "texto": [
+        {
+          "p": "Imagina",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "estrés",
+          "clave": false
+        },
+        {
+          "p": "como",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "vaso.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Vaso casi vacío, con énfasis.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 3,
+      "voz": "Cada pendiente es una gota.",
+      "texto": [
+        {
+          "p": "Cada",
+          "clave": false
+        },
+        {
+          "p": "pendiente",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "gota.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Una gota cae en el vaso.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 4,
+      "voz": "Correos, cuentas, mensajes: todo va sumando.",
+      "texto": [
+        {
+          "p": "Correos,",
+          "clave": false
+        },
+        {
+          "p": "cuentas,",
+          "clave": false
+        },
+        {
+          "p": "mensajes:",
+          "clave": false
+        },
+        {
+          "p": "todo",
+          "clave": false
+        },
+        {
+          "p": "va",
+          "clave": false
+        },
+        {
+          "p": "sumando.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Celular, papeles y el vaso más lleno.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 5,
+      "voz": "Hasta que un día, algo mínimo lo desborda.",
+      "texto": [
+        {
+          "p": "Hasta",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "día,",
+          "clave": false
+        },
+        {
+          "p": "algo",
+          "clave": false
+        },
+        {
+          "p": "mínimo",
+          "clave": false
+        },
+        {
+          "p": "lo",
+          "clave": false
+        },
+        {
+          "p": "desborda.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "El vaso rebalsa.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 6,
+      "voz": "¿Cómo se vacía un poco? Dos formas.",
+      "texto": [
+        {
+          "p": "¿Cómo",
+          "clave": false
+        },
+        {
+          "p": "se",
+          "clave": false
+        },
+        {
+          "p": "vacía",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "poco?",
+          "clave": false
+        },
+        {
+          "p": "Dos",
+          "clave": true
+        },
+        {
+          "p": "formas.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Dos círculos numerados.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 7,
+      "voz": "Una: respirar lento, prestando atención solo al aire.",
+      "texto": [
+        {
+          "p": "Una:",
+          "clave": false
+        },
+        {
+          "p": "respirar",
+          "clave": true
+        },
+        {
+          "p": "lento,",
+          "clave": false
+        },
+        {
+          "p": "prestando",
+          "clave": false
+        },
+        {
+          "p": "atención",
+          "clave": false
+        },
+        {
+          "p": "solo",
+          "clave": false
+        },
+        {
+          "p": "al",
+          "clave": false
+        },
+        {
+          "p": "aire.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Círculo 1: monigote tranquilo y líneas de aire.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 8,
+      "voz": "Dos: anotar tus pendientes y elegir solo uno.",
+      "texto": [
+        {
+          "p": "Dos:",
+          "clave": false
+        },
+        {
+          "p": "anotar",
+          "clave": true
+        },
+        {
+          "p": "tus",
+          "clave": false
+        },
+        {
+          "p": "pendientes",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "elegir",
+          "clave": false
+        },
+        {
+          "p": "solo",
+          "clave": false
+        },
+        {
+          "p": "uno.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Círculo 2: hoja con tres renglones.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 9,
+      "voz": "Y hay una buena noticia: no necesitas una hora.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "hay",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "buena",
+          "clave": false
+        },
+        {
+          "p": "noticia:",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "necesitas",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "hora.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Reloj y chispas.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 10,
+      "voz": "Prueba esto hoy: respira despacio durante un minuto.",
+      "texto": [
+        {
+          "p": "Prueba",
+          "clave": false
+        },
+        {
+          "p": "esto",
+          "clave": false
+        },
+        {
+          "p": "hoy:",
+          "clave": false
+        },
+        {
+          "p": "respira",
+          "clave": false
+        },
+        {
+          "p": "despacio",
+          "clave": false
+        },
+        {
+          "p": "durante",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "minuto.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Calendario HOY, reloj de un minuto y monigote.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 11,
+      "voz": "Después, escríbele a alguien y cuéntale cómo estás.",
+      "texto": [
+        {
+          "p": "Después,",
+          "clave": false
+        },
+        {
+          "p": "escríbele",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "alguien",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "cuéntale",
+          "clave": true
+        },
+        {
+          "p": "cómo",
+          "clave": false
+        },
+        {
+          "p": "estás.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Dos monigotes y un globo.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 12,
+      "voz": "Y si el estrés te supera, pide ayuda profesional.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "si",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "estrés",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "supera,",
+          "clave": false
+        },
+        {
+          "p": "pide",
+          "clave": false
+        },
+        {
+          "p": "ayuda",
+          "clave": false
+        },
+        {
+          "p": "profesional.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Dos monigotes juntos.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 13,
+      "voz": "Cuéntanos en los comentarios.",
+      "texto": [
+        {
+          "p": "Cuéntanos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "los",
+          "clave": false
+        },
+        {
+          "p": "comentarios.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote, globo de diálogo y el vaso.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 14,
+      "voz": "¿Qué gota pesa más hoy en tu vaso?",
+      "texto": [
+        {
+          "p": "¿Qué",
+          "clave": false
+        },
+        {
+          "p": "gota",
+          "clave": false
+        },
+        {
+          "p": "pesa",
+          "clave": false
+        },
+        {
+          "p": "más",
+          "clave": false
+        },
+        {
+          "p": "hoy",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "vaso?",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "El vaso con un signo de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 15,
+      "tipo": "cierre",
+      "voz": "Si esto te sirvió, síguenos en Weholos. En nuestro blog te espera el artículo completo, con el link en la bio.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "esto",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "sirvió,",
+          "clave": false
+        },
+        {
+          "p": "síguenos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "Weholos.",
+          "clave": false
+        },
+        {
+          "p": "En",
+          "clave": false
+        },
+        {
+          "p": "nuestro",
+          "clave": false
+        },
+        {
+          "p": "blog",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "espera",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "artículo",
+          "clave": false
+        },
+        {
+          "p": "completo,",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "link",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "bio.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Pantalla final (la arma el editor)",
+      "fondo": "blanco",
+      "articulo": "Gestión del Estrés: Estrategias Efectivas",
+      "url": "weholos.com/gestion-del-estres-estrategias-efectivas",
+      "invita": "Encuentra el artículo completo"
+    }
+  ]
+}

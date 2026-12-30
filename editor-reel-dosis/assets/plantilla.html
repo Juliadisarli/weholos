@@ -100,6 +100,12 @@ document.fonts.ready.then(() => {  // textos largos: achicar hasta que no tapen 
     hoja.style.display = antes;
   };
   ajustar(tapa, ".tit", 500, 56);
+  { // una palabra final muy larga no puede salirse del ancho del título
+    const antes = tapa.style.display; tapa.style.display = "block";
+    const tit = tapa.querySelector(".tit"), late = tit.querySelector(".late");
+    for (let px = parseFloat(getComputedStyle(late).fontSize); late.offsetWidth > tit.clientWidth && px > 56; px -= 2) late.style.fontSize = px + "px";
+    tapa.style.display = antes;
+  }
   ajustar(cierre, ".ficha .tit", 210, 36);
   render(ultimo);
 });

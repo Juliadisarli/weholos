@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | **Pendiente de aprobación** |
+| Estado | **Publicado** (confirmado el 2026-12-30) |
 | Estreno | Martes 2027-01-12 |
 | Artículo fuente | Gestión del Estrés: Estrategias Efectivas · https://weholos.com/gestion-del-estres-estrategias-efectivas/ |
 | Pilar | Salud |

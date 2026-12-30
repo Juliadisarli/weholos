@@ -1,0 +1,631 @@
+{
+  "slug": "2027-02-23-gestion-del-estres-estrategias-efectivas",
+  "titulo": "Cargas el celular y te olvidas de ti",
+  "estado": "Aprobado",
+  "escenas": [
+    {
+      "n": 1,
+      "voz": "Cargas tu celular todas las noches. ¿Y tú?",
+      "texto": [
+        {
+          "p": "Cargas",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "celular",
+          "clave": false
+        },
+        {
+          "p": "todas",
+          "clave": false
+        },
+        {
+          "p": "las",
+          "clave": false
+        },
+        {
+          "p": "noches.",
+          "clave": false
+        },
+        {
+          "p": "¿Y",
+          "clave": false
+        },
+        {
+          "p": "tú?",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Celular enchufado; al lado, monigote agotado.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 2,
+      "voz": "Imagina tu energía como una batería.",
+      "texto": [
+        {
+          "p": "Imagina",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "energía",
+          "clave": false
+        },
+        {
+          "p": "como",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "batería.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Batería grande violeta, llena.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 3,
+      "voz": "Te levantas ya a la mitad.",
+      "texto": [
+        {
+          "p": "Te",
+          "clave": false
+        },
+        {
+          "p": "levantas",
+          "clave": false
+        },
+        {
+          "p": "ya",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "mitad.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote junto a la batería a la mitad; calendario HOY.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 4,
+      "voz": "Pendientes, prisa, pantallas: todo consume.",
+      "texto": [
+        {
+          "p": "Pendientes,",
+          "clave": false
+        },
+        {
+          "p": "prisa,",
+          "clave": false
+        },
+        {
+          "p": "pantallas:",
+          "clave": false
+        },
+        {
+          "p": "todo",
+          "clave": false
+        },
+        {
+          "p": "consume.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Papeles, reloj y celular alrededor de la batería, que baja.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 5,
+      "voz": "Tu cuerpo avisa: cuello tenso, mal humor, mal sueño.",
+      "texto": [
+        {
+          "p": "Tu",
+          "clave": false
+        },
+        {
+          "p": "cuerpo",
+          "clave": false
+        },
+        {
+          "p": "avisa:",
+          "clave": true
+        },
+        {
+          "p": "cuello",
+          "clave": false
+        },
+        {
+          "p": "tenso,",
+          "clave": false
+        },
+        {
+          "p": "mal",
+          "clave": false
+        },
+        {
+          "p": "humor,",
+          "clave": false
+        },
+        {
+          "p": "mal",
+          "clave": false
+        },
+        {
+          "p": "sueño.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote encorvado con nube; luna.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 6,
+      "voz": "Y respondes: aguanto un poco más.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "respondes:",
+          "clave": false
+        },
+        {
+          "p": "aguanto",
+          "clave": true
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "poco",
+          "clave": false
+        },
+        {
+          "p": "más.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote con un globo; batería casi vacía.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 7,
+      "voz": "Hasta que gritas a quien no tenía la culpa.",
+      "texto": [
+        {
+          "p": "Hasta",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "gritas",
+          "clave": true
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "quien",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "tenía",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "culpa.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote gritando a otro que está triste.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 8,
+      "voz": "No estás fallando. Estás en rojo.",
+      "texto": [
+        {
+          "p": "No",
+          "clave": false
+        },
+        {
+          "p": "estás",
+          "clave": false
+        },
+        {
+          "p": "fallando.",
+          "clave": false
+        },
+        {
+          "p": "Estás",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "rojo.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Batería con una sola franja y signo de alerta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 9,
+      "voz": "Recargar no es un premio. Es parte del día.",
+      "texto": [
+        {
+          "p": "Recargar",
+          "clave": true
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "premio.",
+          "clave": false
+        },
+        {
+          "p": "Es",
+          "clave": false
+        },
+        {
+          "p": "parte",
+          "clave": false
+        },
+        {
+          "p": "del",
+          "clave": false
+        },
+        {
+          "p": "día.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Batería conectada a un enchufe; reloj.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 10,
+      "voz": "Hoy pon una canción que te guste",
+      "texto": [
+        {
+          "p": "Hoy",
+          "clave": false
+        },
+        {
+          "p": "pon",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "canción",
+          "clave": true
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "guste",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote con notas musicales; calendario HOY.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 11,
+      "voz": "y muévete hasta que termine.",
+      "texto": [
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "muévete",
+          "clave": true
+        },
+        {
+          "p": "hasta",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "termine.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote celebrando entre notas; batería subiendo.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 12,
+      "voz": "No esperes a apagarte para enchufarte.",
+      "texto": [
+        {
+          "p": "No",
+          "clave": false
+        },
+        {
+          "p": "esperes",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "apagarte",
+          "clave": false
+        },
+        {
+          "p": "para",
+          "clave": false
+        },
+        {
+          "p": "enchufarte.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Batería llena conectada; monigote sonríe.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 13,
+      "voz": "¿Ves a alguien sin batería? Envíale esto.",
+      "texto": [
+        {
+          "p": "¿Ves",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "alguien",
+          "clave": false
+        },
+        {
+          "p": "sin",
+          "clave": false
+        },
+        {
+          "p": "batería?",
+          "clave": false
+        },
+        {
+          "p": "Envíale",
+          "clave": true
+        },
+        {
+          "p": "esto.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote entrega un sobre con un corazón (`sobre`) a otro monigote.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 14,
+      "voz": "Cuéntanos en los comentarios.",
+      "texto": [
+        {
+          "p": "Cuéntanos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "los",
+          "clave": false
+        },
+        {
+          "p": "comentarios.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote, globo de diálogo (`globo`) y la batería.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 15,
+      "voz": "¿Qué te está descargando hoy?",
+      "texto": [
+        {
+          "p": "¿Qué",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "está",
+          "clave": false
+        },
+        {
+          "p": "descargando",
+          "clave": true
+        },
+        {
+          "p": "hoy?",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Batería casi vacía y signo de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 16,
+      "tipo": "cierre",
+      "voz": "Si esto te sirvió, síguenos en Weholos. En nuestro blog te espera el artículo completo, con el link en la bio.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "esto",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "sirvió,",
+          "clave": false
+        },
+        {
+          "p": "síguenos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "Weholos.",
+          "clave": false
+        },
+        {
+          "p": "En",
+          "clave": false
+        },
+        {
+          "p": "nuestro",
+          "clave": false
+        },
+        {
+          "p": "blog",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "espera",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "artículo",
+          "clave": false
+        },
+        {
+          "p": "completo,",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "link",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "bio.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Pantalla final (la arma el editor)",
+      "fondo": "blanco",
+      "articulo": "Gestión del Estrés: Estrategias Efectivas",
+      "url": "weholos.com/gestion-del-estres-estrategias-efectivas",
+      "invita": "Encuentra el artículo completo"
+    }
+  ]
+}

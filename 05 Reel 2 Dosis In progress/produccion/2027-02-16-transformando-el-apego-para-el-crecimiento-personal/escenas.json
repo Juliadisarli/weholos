@@ -1,0 +1,594 @@
+{
+  "slug": "2027-02-16-transformando-el-apego-para-el-crecimiento-personal",
+  "titulo": "Cuanto más aprietas, más se te escapa",
+  "estado": "Aprobado",
+  "escenas": [
+    {
+      "n": 1,
+      "voz": "Cuanto más aprietas, más se te escapa.",
+      "texto": [
+        {
+          "p": "Cuanto",
+          "clave": false
+        },
+        {
+          "p": "más",
+          "clave": false
+        },
+        {
+          "p": "aprietas,",
+          "clave": false
+        },
+        {
+          "p": "más",
+          "clave": false
+        },
+        {
+          "p": "se",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "escapa.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Mano cerrada en puño; la arena violeta se escurre entre los dedos.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 2,
+      "voz": "Imagina lo que amas como arena.",
+      "texto": [
+        {
+          "p": "Imagina",
+          "clave": false
+        },
+        {
+          "p": "lo",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "amas",
+          "clave": false
+        },
+        {
+          "p": "como",
+          "clave": false
+        },
+        {
+          "p": "arena.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Mano abierta con un montoncito de arena y un corazón.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 3,
+      "voz": "Envías un mensaje y miras el celular.",
+      "texto": [
+        {
+          "p": "Envías",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "mensaje",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "miras",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "celular.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote mirando el celular.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 4,
+      "voz": "Cinco minutos. Diez. Sigue sin responder.",
+      "texto": [
+        {
+          "p": "Cinco",
+          "clave": false
+        },
+        {
+          "p": "minutos.",
+          "clave": false
+        },
+        {
+          "p": "Diez.",
+          "clave": false
+        },
+        {
+          "p": "Sigue",
+          "clave": false
+        },
+        {
+          "p": "sin",
+          "clave": false
+        },
+        {
+          "p": "responder.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Reloj que avanza junto al monigote.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 5,
+      "voz": "Y tu cabeza inventa lo peor.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "cabeza",
+          "clave": false
+        },
+        {
+          "p": "inventa",
+          "clave": false
+        },
+        {
+          "p": "lo",
+          "clave": false
+        },
+        {
+          "p": "peor.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote con un globo lleno de signos de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 6,
+      "voz": "Preguntas otra vez. Reclamas. Vigilas.",
+      "texto": [
+        {
+          "p": "Preguntas",
+          "clave": false
+        },
+        {
+          "p": "otra",
+          "clave": false
+        },
+        {
+          "p": "vez.",
+          "clave": false
+        },
+        {
+          "p": "Reclamas.",
+          "clave": false
+        },
+        {
+          "p": "Vigilas.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Tres globos de mensaje y una lupa.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 7,
+      "voz": "Y esa persona puede empezar a alejarse.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "esa",
+          "clave": false
+        },
+        {
+          "p": "persona",
+          "clave": false
+        },
+        {
+          "p": "puede",
+          "clave": false
+        },
+        {
+          "p": "empezar",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "alejarse.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "El segundo monigote se aleja; flecha hacia afuera.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 8,
+      "voz": "No es que quieras demasiado. Es miedo a perder.",
+      "texto": [
+        {
+          "p": "No",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "quieras",
+          "clave": false
+        },
+        {
+          "p": "demasiado.",
+          "clave": false
+        },
+        {
+          "p": "Es",
+          "clave": false
+        },
+        {
+          "p": "miedo",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "perder.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Puño apretado junto al monigote triste; la arena cae.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 9,
+      "voz": "Hoy prueba abrir la mano:",
+      "texto": [
+        {
+          "p": "Hoy",
+          "clave": false
+        },
+        {
+          "p": "prueba",
+          "clave": false
+        },
+        {
+          "p": "abrir",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "mano:",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Mano que se abre; calendario HOY.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 10,
+      "voz": "deja el celular lejos durante una hora.",
+      "texto": [
+        {
+          "p": "deja",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "celular",
+          "clave": false
+        },
+        {
+          "p": "lejos",
+          "clave": false
+        },
+        {
+          "p": "durante",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "hora.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "El celular sobre una mesa, lejos del monigote; reloj de una hora.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 11,
+      "voz": "Querer no es apretar. Es sostener con la mano abierta.",
+      "texto": [
+        {
+          "p": "Querer",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "apretar.",
+          "clave": false
+        },
+        {
+          "p": "Es",
+          "clave": false
+        },
+        {
+          "p": "sostener",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "mano",
+          "clave": false
+        },
+        {
+          "p": "abierta.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Mano abierta con la arena quieta y el corazón.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 12,
+      "voz": "¿Te acordaste de alguien? Envíaselo con cariño.",
+      "texto": [
+        {
+          "p": "¿Te",
+          "clave": false
+        },
+        {
+          "p": "acordaste",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "alguien?",
+          "clave": false
+        },
+        {
+          "p": "Envíaselo",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "cariño.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote entrega un sobre con un corazón (`sobre`) a otro monigote.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 13,
+      "voz": "Cuéntanos en los comentarios.",
+      "texto": [
+        {
+          "p": "Cuéntanos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "los",
+          "clave": false
+        },
+        {
+          "p": "comentarios.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote, globo de diálogo (`globo`) y la mano abierta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 14,
+      "voz": "¿Qué estás apretando demasiado fuerte?",
+      "texto": [
+        {
+          "p": "¿Qué",
+          "clave": false
+        },
+        {
+          "p": "estás",
+          "clave": false
+        },
+        {
+          "p": "apretando",
+          "clave": true
+        },
+        {
+          "p": "demasiado",
+          "clave": false
+        },
+        {
+          "p": "fuerte?",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Puño cerrado y signo de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 15,
+      "tipo": "cierre",
+      "voz": "Si esto te sirvió, síguenos en Weholos. En nuestro blog te espera el artículo completo, con el link en la bio.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "esto",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "sirvió,",
+          "clave": false
+        },
+        {
+          "p": "síguenos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "Weholos.",
+          "clave": false
+        },
+        {
+          "p": "En",
+          "clave": false
+        },
+        {
+          "p": "nuestro",
+          "clave": false
+        },
+        {
+          "p": "blog",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "espera",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "artículo",
+          "clave": false
+        },
+        {
+          "p": "completo,",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "link",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "bio.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Pantalla final (la arma el editor)",
+      "fondo": "blanco",
+      "articulo": "Transformando el Apego para el Crecimiento Personal",
+      "url": "weholos.com/transformando-el-apego-para-el-crecimiento-personal",
+      "invita": "Encuentra el artículo completo"
+    }
+  ]
+}

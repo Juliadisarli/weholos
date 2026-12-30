@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1000" width="1080" height="1000">
+<defs>
+  <filter id="mano" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="1" result="r"/>
+    <feDisplacementMap in="SourceGraphic" in2="r" scale="5"/>
+  </filter>
+</defs>
+<g filter="url(#mano)" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="7">
+<path d="M90,880 Q540.0,884 990,878" stroke="#000000"/>
+<g transform="translate(270,880) rotate(0) scale(1.0)"><path d="M0,-150 L-38,0" stroke="#000000"/><path d="M0,-150 L38,0" stroke="#000000"/><path d="M0,-275 L0,-150" stroke="#000000"/><path d="M0,-245 Q50.5,-205.0 85,-195" stroke="#000000"/><path d="M0,-245 Q-33.0,-180.0 -50,-145" stroke="#000000"/><circle cx="0" cy="-330" r="52" fill="#FFFFFF" stroke="#000000"/><circle cx="-6" cy="-336" r="6" fill="#000000" stroke="none"/><circle cx="26" cy="-336" r="6" fill="#000000" stroke="none"/><path d="M-6,-302 Q10,-316 26,-302" stroke="#000000" stroke-width="5"/></g><g transform="translate(270,880) rotate(0) scale(1.0)"><line x1="-18" y1="-350" x2="2" y2="-360" stroke="#000000" stroke-width="5"/><line x1="38" y1="-350" x2="18" y2="-360" stroke="#000000" stroke-width="5"/><line x1="77" y1="-211" x2="67" y2="-228" stroke="#000000" stroke-width="5"/><line x1="92" y1="-215" x2="92" y2="-235" stroke="#000000" stroke-width="5"/><line x1="107" y1="-211" x2="117" y2="-228" stroke="#000000" stroke-width="5"/></g>
+<g transform="translate(620,640) rotate(0) scale(1.0)"><path d="M-280,-145 L-280,175 Q-140,145 0,185 Q140,145 280,175 L280,-145 Z" fill="#3421FF" stroke="#000000"/><path d="M0,-135 Q-125,-185 -255,-160 L-255,140 Q-125,115 0,160 Z" fill="#FFFFFF" stroke="#000000"/><path d="M0,-135 Q125,-185 255,-160 L255,140 Q125,115 0,160 Z" fill="#FFFFFF" stroke="#000000"/><path d="M-220,-100 Q-135,-116 -40,-92" stroke="#000000" stroke-width="5"/><path d="M-220,-50 Q-135,-66 -40,-42" stroke="#000000" stroke-width="5"/><path d="M-220,0 Q-135,-16 -40,8" stroke="#000000" stroke-width="5"/><path d="M-220,50 Q-135,34 -40,58" stroke="#000000" stroke-width="5"/><path d="M80,-55 q35,-50 70,-10 q55,-15 45,35 q35,30 -15,50 q-10,45 -55,20 q-45,30 -55,-20 q-40,-30 0,-45 Z" fill="#000000" stroke="none"/></g>
+<g class="anim" data-palabra="2" data-efecto="pop"><line x1="349" y1="664" x2="323" y2="642" stroke="#3421FF" stroke-width="7"/><line x1="373" y1="651" x2="367" y2="617" stroke="#3421FF" stroke-width="7"/><line x1="400" y1="655" x2="417" y2="626" stroke="#3421FF" stroke-width="7"/></g>
+</g>
+</svg>

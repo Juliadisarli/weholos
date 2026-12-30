@@ -1,0 +1,663 @@
+{
+  "slug": "2027-02-09-estoicismo-que-es-2",
+  "titulo": "No controlas la lluvia, sí tu paraguas",
+  "estado": "Aprobado",
+  "escenas": [
+    {
+      "n": 1,
+      "voz": "No controlas la lluvia. Tu paraguas, sí.",
+      "texto": [
+        {
+          "p": "No",
+          "clave": false
+        },
+        {
+          "p": "controlas",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "lluvia.",
+          "clave": false
+        },
+        {
+          "p": "Tu",
+          "clave": false
+        },
+        {
+          "p": "paraguas,",
+          "clave": true
+        },
+        {
+          "p": "sí.",
+          "clave": false
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote bajo la lluvia abre un paraguas violeta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 2,
+      "voz": "Imagina tu día como un cielo.",
+      "texto": [
+        {
+          "p": "Imagina",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "día",
+          "clave": false
+        },
+        {
+          "p": "como",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "cielo.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Cielo con una nube grande sobre el monigote.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 3,
+      "voz": "Tráfico, un mensaje seco, una crítica.",
+      "texto": [
+        {
+          "p": "Tráfico,",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "mensaje",
+          "clave": false
+        },
+        {
+          "p": "seco,",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "crítica.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Auto, celular y globo de diálogo aparecen dentro de tres gotas grandes.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 4,
+      "voz": "Y tú, peleando con las nubes.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "tú,",
+          "clave": false
+        },
+        {
+          "p": "peleando",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "las",
+          "clave": false
+        },
+        {
+          "p": "nubes.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote empuja una nube con las manos.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 5,
+      "voz": "Repites la escena una y otra vez.",
+      "texto": [
+        {
+          "p": "Repites",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "escena",
+          "clave": true
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "otra",
+          "clave": false
+        },
+        {
+          "p": "vez.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "La nube sigue encima; flecha circular alrededor del monigote.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 6,
+      "voz": "Llegas a casa cargando todo ese enojo.",
+      "texto": [
+        {
+          "p": "Llegas",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "casa",
+          "clave": false
+        },
+        {
+          "p": "cargando",
+          "clave": false
+        },
+        {
+          "p": "todo",
+          "clave": false
+        },
+        {
+          "p": "ese",
+          "clave": false
+        },
+        {
+          "p": "enojo.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote entra a una casa con la nube encima.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 7,
+      "voz": "Y lo paga quien más te quiere.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "lo",
+          "clave": false
+        },
+        {
+          "p": "paga",
+          "clave": false
+        },
+        {
+          "p": "quien",
+          "clave": false
+        },
+        {
+          "p": "más",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "quiere.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "La nube moja a un segundo monigote que está triste.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 8,
+      "voz": "Lo que pasó no dependía de ti. Tu respuesta, sí.",
+      "texto": [
+        {
+          "p": "Lo",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "pasó",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "dependía",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "ti.",
+          "clave": false
+        },
+        {
+          "p": "Tu",
+          "clave": false
+        },
+        {
+          "p": "respuesta,",
+          "clave": true
+        },
+        {
+          "p": "sí.",
+          "clave": false
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Nube arriba, fuera de alcance; el monigote toma el paraguas.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 9,
+      "voz": "Hoy, antes de contestar, pregúntate en voz baja:",
+      "texto": [
+        {
+          "p": "Hoy,",
+          "clave": false
+        },
+        {
+          "p": "antes",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "contestar,",
+          "clave": false
+        },
+        {
+          "p": "pregúntate",
+          "clave": true
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "voz",
+          "clave": false
+        },
+        {
+          "p": "baja:",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote con el celular en la mano y calendario HOY.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 10,
+      "voz": "¿Esto depende de mí?",
+      "texto": [
+        {
+          "p": "¿Esto",
+          "clave": false
+        },
+        {
+          "p": "depende",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "mí?",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Globo de diálogo con un signo de pregunta junto al paraguas cerrado.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 11,
+      "voz": "Si es sí, actúa: es tu paraguas. Si no, deja que llueva.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "sí,",
+          "clave": false
+        },
+        {
+          "p": "actúa:",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "paraguas.",
+          "clave": true
+        },
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "no,",
+          "clave": false
+        },
+        {
+          "p": "deja",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "llueva.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "El monigote abre el paraguas; la lluvia cae alrededor.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 12,
+      "voz": "No pararás la lluvia. Pero puedes no mojarte por dentro.",
+      "texto": [
+        {
+          "p": "No",
+          "clave": false
+        },
+        {
+          "p": "pararás",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "lluvia.",
+          "clave": false
+        },
+        {
+          "p": "Pero",
+          "clave": false
+        },
+        {
+          "p": "puedes",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "mojarte",
+          "clave": false
+        },
+        {
+          "p": "por",
+          "clave": false
+        },
+        {
+          "p": "dentro.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Sigue lloviendo; el monigote sonríe seco bajo el paraguas.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 13,
+      "voz": "¿Conoces a alguien así? Envíaselo con cariño.",
+      "texto": [
+        {
+          "p": "¿Conoces",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "alguien",
+          "clave": false
+        },
+        {
+          "p": "así?",
+          "clave": false
+        },
+        {
+          "p": "Envíaselo",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "cariño.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote entrega un sobre con un corazón (`sobre`) a otro monigote.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 14,
+      "voz": "Cuéntanos en los comentarios.",
+      "texto": [
+        {
+          "p": "Cuéntanos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "los",
+          "clave": false
+        },
+        {
+          "p": "comentarios.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote, globo de diálogo (`globo`) y el paraguas.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 15,
+      "voz": "¿Qué lluvia intentas detener hoy?",
+      "texto": [
+        {
+          "p": "¿Qué",
+          "clave": false
+        },
+        {
+          "p": "lluvia",
+          "clave": true
+        },
+        {
+          "p": "intentas",
+          "clave": false
+        },
+        {
+          "p": "detener",
+          "clave": false
+        },
+        {
+          "p": "hoy?",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Paraguas grande, lluvia y signo de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 16,
+      "tipo": "cierre",
+      "voz": "Si esto te sirvió, síguenos en Weholos. En nuestro blog te espera el artículo completo, con el link en la bio.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "esto",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "sirvió,",
+          "clave": false
+        },
+        {
+          "p": "síguenos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "Weholos.",
+          "clave": false
+        },
+        {
+          "p": "En",
+          "clave": false
+        },
+        {
+          "p": "nuestro",
+          "clave": false
+        },
+        {
+          "p": "blog",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "espera",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "artículo",
+          "clave": false
+        },
+        {
+          "p": "completo,",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "link",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "bio.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Pantalla final (la arma el editor)",
+      "fondo": "blanco",
+      "articulo": "Filosofía Estoica en la Vida Moderna: Principios para el Bienestar",
+      "url": "weholos.com/estoicismo-que-es-2",
+      "invita": "Encuentra el artículo completo"
+    }
+  ]
+}

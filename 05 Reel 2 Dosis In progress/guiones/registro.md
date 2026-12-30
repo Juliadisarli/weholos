@@ -4,11 +4,15 @@ Un estreno por semana, los martes. Un artículo del blog se usa una sola vez, sa
 
 | Estreno | Artículo (slug) | Guion | Pilar | Estado | Métricas (7 días) |
 |---|---|---|---|---|---|
-| 2026-12-29 | procrastinacion-que-es | [Dejarlo para mañana no es pereza](2026-12-29-procrastinacion-que-es.md) | Salud | Aprobado (versión definitiva) | — |
-| 2027-01-05 | el-desarrollo-del-amor-propio-la-base-del-crecimiento-personal-y-emocional | [Quererte no es ser egoísta](2027-01-05-amor-propio.md) | Amor | Aprobado (versión definitiva) | — |
-| 2027-01-12 | gestion-del-estres-estrategias-efectivas | [Te va a desbordar una tontería](2027-01-12-gestion-del-estres.md) | Salud | Pendiente de aprobación | — |
+| 2026-12-29 | procrastinacion-que-es | [Dejarlo para mañana no es pereza](2026-12-29-procrastinacion-que-es.md) | Salud | Publicado | — |
+| 2027-01-05 | el-desarrollo-del-amor-propio-la-base-del-crecimiento-personal-y-emocional | [Quererte no es ser egoísta](2027-01-05-amor-propio.md) | Amor | Publicado | — |
+| 2027-01-12 | gestion-del-estres-estrategias-efectivas | [Te va a desbordar una tontería](2027-01-12-gestion-del-estres.md) | Salud | Publicado | — |
 | 2027-01-19 | — | — | Dinero (sugerido) | Libre | — |
 | 2027-01-26 | ikigai | [¿Para qué suena tu despertador?](2027-01-26-ikigai.md) | Salud | Publicado | — |
+| 2027-02-02 | soltar-la-llave-para-liberar-tu-potencial-interior | [Si todavía duele, te toca soltar](2027-02-02-soltar-la-llave-para-liberar-tu-potencial-interior.md) | Amor | Para revisión final | — |
+| 2027-02-09 | estoicismo-que-es-2 | [No controlas la lluvia, sí tu paraguas](2027-02-09-estoicismo-que-es-2.md) | Salud | Para revisión final | — |
+| 2027-02-16 | transformando-el-apego-para-el-crecimiento-personal | [Cuanto más aprietas, más se te escapa](2027-02-16-transformando-el-apego-para-el-crecimiento-personal.md) | Amor | Para revisión final | — |
+| 2027-02-23 | gestion-del-estres-estrategias-efectivas (segundo uso) | [Cargas el celular y te olvidas de ti](2027-02-23-gestion-del-estres-estrategias-efectivas.md) | Salud | Para revisión final | — |
 
 ## Decisiones de la serie
 
@@ -41,4 +45,5 @@ Un estreno por semana, los martes. Un artículo del blog se usa una sola vez, sa
 | 2026-12-30 | Estructura del relato en 3 actos: crazy hook, sad turn y ending that hits. La acción de cada reel no repite el ejercicio de los anteriores |
 | 2026-12-30 | Cada reel invita, después del remate, a compartirlo con alguien querido: breve, concreto y amoroso |
 | 2026-12-30 | ID de la voz oficial "El Faraon": `8mBRP99B2Ng2QwsJMFQl` (reemplaza a `W1hAcdh0RNsPYUA7fkJh`) |
+| 2026-12-30 | Etapa de prueba: cada Dosis se publica apenas está listo, para medir resultados. La fecha de "Estreno" ordena la serie y puede no ser la de publicación |
 | Pendiente | Revisar las condiciones de uso comercial en redes de la música de ElevenLabs con el plan Starter |

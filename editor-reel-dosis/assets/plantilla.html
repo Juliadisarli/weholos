@@ -20,29 +20,32 @@
   #texto .clave { font-weight: 800; font-size: 1.55em; line-height: 1.05; position: relative; }
   #texto .clave.sub::after { content: ""; position: absolute; left: 4%; right: 4%; bottom: -0.02em; height: 0.12em;
            border-radius: 1em; background: var(--sub, #00FFC0); transform: rotate(-1.5deg); }
-  /* Gancho relámpago: solo texto, a pantalla completa */
-  #lienzo.gancho #ilus { display: none; }
-  #lienzo.gancho #texto { top: 0; left: 50px; width: 980px; height: 1920px; padding-bottom: 130px; box-sizing: border-box;
-           display: flex; flex-wrap: wrap; align-content: center; justify-content: center; font-size: 150px; line-height: 1.12; font-weight: 800; }
-  #lienzo.gancho #texto .p { margin: 0 0.13em; }
-  #lienzo.gancho #texto .clave { font-size: 1.5em; line-height: 1.15; margin-top: 0.1em; }
-  #lienzo.gancho #texto .clave.sub::after { bottom: 0.02em; transform: rotate(-1.5deg) scaleX(var(--trazo, 0)); transform-origin: left; }
-  #tarjeta { position: absolute; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center;
-             background: #00FFC0; color: #1D2C5C; }
-  #tarjeta .serie { font-weight: 800; font-size: 210px; line-height: 1; letter-spacing: -4px; }
-  #tarjeta .lema { font-weight: 700; font-size: 64px; margin-top: 18px; color: #3421FF; }
-  #tarjeta .cuenta { position: absolute; bottom: 330px; font-weight: 700; font-size: 54px; color: #1D2C5C; }
-  /* Cierre: ficha del artículo del blog con su URL */
-  #cierre { position: absolute; inset: 0; display: none; background: #00FFC0; color: #1D2C5C; text-align: center; }
-  #cierre .invita { position: absolute; top: 270px; left: 90px; width: 900px; font-weight: 800; font-size: 88px; line-height: 1.1; }
-  #cierre .ficha { position: absolute; top: 540px; left: 110px; width: 860px; box-sizing: border-box; padding: 56px 56px 64px;
-             background: #FFFFFF; border: 7px solid #1D2C5C; border-radius: 36px; text-align: left; }
-  #cierre .ficha .rot { font-weight: 700; font-size: 38px; color: #3421FF; }
-  #cierre .ficha .tit { font-weight: 800; font-size: 66px; line-height: 1.15; margin-top: 14px; }
-  #cierre .url { position: absolute; top: 1010px; left: 60px; width: 960px; box-sizing: border-box; padding: 38px 30px 42px;
-             background: #3421FF; color: #FFFFFF; border-radius: 40px; font-weight: 800; line-height: 1.15; }
-  #cierre .url .dom { font-size: 96px; }
-  #cierre .url .ruta { font-size: 68px; color: #00FFC0; white-space: nowrap; display: inline-block; }
+  /* Portada y pantalla final: textura de marca, logo blanco */
+  .hoja { position: absolute; inset: 0; display: none; text-align: center; color: #FFFFFF;
+           background: #001344 url("{{MARCA}}/textura.jpg") center / cover; }
+  .hoja > * { position: absolute; }
+  .serie { width: 1080px; text-transform: uppercase; font-weight: 400; letter-spacing: 44px; text-indent: 44px; line-height: 1; }
+  .lema { width: 1080px; font-weight: 400; letter-spacing: 9px; text-transform: uppercase; color: #00FFC0; }
+  .filete { left: 490px; width: 100px; height: 3px; background: #00FFC0; }
+  #portada .serie { top: 430px; font-size: 150px; }
+  #portada .lema { top: 625px; font-size: 40px; }
+  #portada .filete { top: 760px; }
+  #portada .tit { top: 850px; left: 110px; width: 860px; font-weight: 700; font-size: 90px; line-height: 1.18; }
+  #portada .late { display: block; width: max-content; margin: 14px auto 0; font-size: 1.6em; line-height: 1.15; color: #00FFC0; }
+  #portada .logo { top: 1390px; left: 330px; width: 420px; }
+  #portada .firma { top: 1560px; width: 1080px; font-weight: 400; font-size: 34px; letter-spacing: 3px; }
+  #cierre .serie { top: 200px; font-size: 130px; }
+  #cierre .lema { top: 365px; font-size: 34px; }
+  #cierre .filete { top: 448px; }
+  #cierre .invita { top: 515px; left: 90px; width: 900px; font-weight: 400; font-size: 62px; line-height: 1.25; }
+  #cierre .ficha { top: 730px; left: 100px; width: 880px; box-sizing: border-box; padding: 44px 40px 50px;
+           border-top: 2px solid rgba(255,255,255,0.55); border-bottom: 2px solid rgba(255,255,255,0.55); }
+  #cierre .rot { font-weight: 400; font-size: 34px; letter-spacing: 7px; text-transform: uppercase; color: #00FFC0; }
+  #cierre .tit { font-weight: 700; font-size: 56px; line-height: 1.22; margin-top: 22px; }
+  /* Texto, no botón: un video no puede tener enlaces que se toquen */
+  #cierre .llamado { top: 1160px; width: 1080px; font-weight: 700; font-size: 72px; color: #00FFC0; }
+  #cierre .sigue { top: 1300px; width: 1080px; font-weight: 400; font-size: 40px; letter-spacing: 2px; }
+  #cierre .logo { top: 1470px; left: 390px; width: 300px; }
 </style>
 </head>
 <body>
@@ -50,25 +53,27 @@
   <div id="ilus"></div>
   <div id="texto"></div>
   <div id="handle">@weholos</div>
-  <div id="cierre"><div class="invita"></div><div class="ficha"><div class="rot">Blog de Weholos</div><div class="tit"></div></div>
-    <div class="url"><div class="dom"></div><div class="ruta"></div></div></div>
-  <div id="tarjeta"><div class="serie">{{SERIE}}</div><div class="lema">{{LEMA}}</div><div class="cuenta">@weholos</div></div>
+  <div id="portada" class="hoja"><div class="serie">{{SERIE}}</div><div class="lema">{{LEMA}}</div><div class="filete"></div><div class="tit"></div>
+    <img class="logo" src="{{MARCA}}/logo-blanco.png"><div class="firma">@weholos · weholos.com</div></div>
+  <div id="cierre" class="hoja"><div class="serie">{{SERIE}}</div><div class="lema">{{LEMA}}</div><div class="filete"></div><div class="invita"></div>
+    <div class="ficha"><div class="rot">Blog de Weholos</div><div class="tit"></div></div>
+    <div class="llamado">Link en la bio</div><div class="sigue">Síguenos en @weholos</div><img class="logo" src="{{MARCA}}/logo-blanco.png"></div>
 </div>
 <script>
 const DATOS = {{DATOS}};   // escenas.json
 const TIEMPOS = {{TIEMPOS}}; // voz/tiempos.json
 const SVGS = {{SVGS}};     // {n: "<svg…>"}
-const TARJETA = {{TARJETA_SEG}};
-const PORTADA = {{PORTADA_SEG}}; // gancho relámpago antes de que empiece la voz
+const PORTADA_SEG = {{PORTADA_SEG}}; // la portada cierra el reel: aparece cuando termina la voz
 const ANTICIPO = 0.06; // la palabra empieza a aparecer 60 ms antes de oírse, para que se perciba simultánea
-const COLORES = {  // solo dos fondos (decisión del 26/12/2026)
-  blanco:     {fondo: "#FFFFFF", texto: "#1D2C5C", acento: "#3421FF", sub: "#00FFC0"},
-  aguamarina: {fondo: "#00FFC0", texto: "#1D2C5C", acento: "#3421FF", sub: "#FFFFFF"},
+const COLORES = {  // el contenido va siempre sobre blanco
+  blanco: {fondo: "#FFFFFF", texto: "#1D2C5C", acento: "#3421FF", sub: "#00FFC0"},
 };
+// Un tuc-tuc en la serie y después uno en la palabra clave. Van de a pares: [segundo, fuerza]
+const LATIDOS = [0.45, 1.55].flatMap(b => [[b, 0.24], [b + 0.26, 0.14]]);
 const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9ñ]/g, "");
 const lienzo = document.getElementById("lienzo"), ilus = document.getElementById("ilus"),
       texto = document.getElementById("texto"), handle = document.getElementById("handle"),
-      cierre = document.getElementById("cierre"), tarjeta = document.getElementById("tarjeta");
+      tapa = document.getElementById("portada"), cierre = document.getElementById("cierre");
 
 // palabras de la voz agrupadas por escena
 const ESC = TIEMPOS.escenas.map((t, i) => {
@@ -78,23 +83,26 @@ const ESC = TIEMPOS.escenas.map((t, i) => {
   const subs = (t.palabras || []).map(w => ({...w, clave: claves.has(norm(w.p))}));
   return {...e, ini: t.ini, fin: t.fin, voz, subs};
 });
-const FIN_VOZ = TIEMPOS.duracion;
-window.DURACION = PORTADA + FIN_VOZ + TARJETA;
+window.DURACION = TIEMPOS.duracion + PORTADA_SEG;
 const FINAL = ESC.find(e => e.tipo === "cierre");
-if (!FINAL) throw new Error("Falta la escena de cierre con la URL del artículo");
-{
-  const [dom, ...ruta] = FINAL.url.split("/");
-  cierre.querySelector(".invita").textContent = FINAL.invita;
-  cierre.querySelector(".tit").textContent = FINAL.articulo;
-  cierre.querySelector(".dom").textContent = dom + "/";
-  cierre.querySelector(".ruta").textContent = ruta.join("/");
-  document.fonts.ready.then(() => {  // slugs largos: achicar hasta que entren en una línea
-    cierre.style.display = "block";
-    const r = cierre.querySelector(".ruta");
-    for (let px = 68; r.offsetWidth > 890 && px > 30; px -= 2) r.style.fontSize = px + "px";
-    render(ultimo);
-  });
+if (!FINAL) throw new Error("Falta la escena de cierre con el artículo");
+cierre.querySelector(".invita").textContent = FINAL.invita;
+cierre.querySelector(".tit").textContent = FINAL.articulo;
+{ // portada: la última palabra del título va aparte, grande, y es la que late
+  const partes = DATOS.titulo.split(" "), ultima = partes.pop();
+  tapa.querySelector(".tit").innerHTML = partes.join(" ") + `<span class="late">${ultima}</span>`;
 }
+document.fonts.ready.then(() => {  // textos largos: achicar hasta que no tapen lo de abajo
+  const ajustar = (hoja, sel, alto, min) => {
+    const antes = hoja.style.display, el = hoja.querySelector(sel);
+    hoja.style.display = "block";
+    for (let px = parseFloat(getComputedStyle(el).fontSize); el.offsetHeight > alto && px > min; px -= 2) el.style.fontSize = px + "px";
+    hoja.style.display = antes;
+  };
+  ajustar(tapa, ".tit", 500, 56);
+  ajustar(cierre, ".ficha .tit", 210, 36);
+  render(ultimo);
+});
 
 let ultimo = 0, actual = -1, anims = [], spans = [];
 const sal = (x) => Math.max(0, Math.min(1, x));
@@ -126,45 +134,31 @@ function montar(i) {
   });
 }
 
-// Gancho relámpago en dos golpes: cuadro 0 = frase entera sobre blanco (sirve de miniatura);
-// a los GOLPE segundos corta a aguamarina, la palabra clave salta y se subraya. El editor suma el sonido.
-const GOLPE = 0.7;
 function portada(t) {
-  if (actual !== "portada") { montar(0); actual = "portada"; lienzo.className = "gancho"; }
-  tarjeta.style.display = cierre.style.display = "none";
-  const dos = t >= GOLPE, c = COLORES[dos ? "aguamarina" : "blanco"];
-  const z = 1 - sal((t - (dos ? GOLPE : 0)) / 0.18);
-  lienzo.style.background = c.fondo;
-  texto.style.setProperty("--sub", c.sub);
-  texto.style.setProperty("--trazo", sal((t - GOLPE - 0.1) / 0.25));
-  texto.style.transform = `scale(${(dos ? 1 : 0.94) + 0.03 * z * z}) rotate(${dos ? Math.sin(t * 90) * 1.2 * z : 0}deg)`;
-  spans.forEach(({s}) => {
-    s.style.opacity = 1;
-    s.style.transform = dos && s.classList.contains("clave") ? `scale(${1 + 0.12 * z})` : "none";
-  });
+  actual = "portada";
+  cierre.style.display = handle.style.display = "none";
+  tapa.style.display = "block";
+  texto.innerHTML = ""; ilus.innerHTML = "";
+  const pulso = (par) => par.reduce((acc, [b, amp]) => acc + (t >= b && t < b + 0.22 ? amp * Math.sin(Math.PI * (t - b) / 0.22) : 0), 0);
+  tapa.querySelector(".serie").style.transform = `scale(${1 + pulso(LATIDOS.slice(0, 2)) * 0.7})`;
+  tapa.querySelector(".late").style.transform = `scale(${1 + pulso(LATIDOS.slice(2))})`;
 }
 
 function render(t) {
-  if (t < PORTADA) { ultimo = t; portada(t); return; }
   ultimo = t;
-  t -= PORTADA;
-  texto.style.transform = "none";
-  if (t >= FIN_VOZ) {
-    tarjeta.style.display = "flex";
-    const a = sal((t - FIN_VOZ) / 0.35);
-    tarjeta.style.opacity = a;
-    tarjeta.querySelector(".serie").style.transform = `scale(${0.85 + 0.15 * rebote(a)})`;
-    return;
-  }
-  tarjeta.style.display = "none";
+  if (t >= TIEMPOS.duracion) { portada(t - TIEMPOS.duracion); return; }
+  tapa.style.display = "none";
+  handle.style.display = "block";
   if (t >= FINAL.ini) {
-    // La URL entra enseguida (no espera a la voz) para que haya tiempo de leerla.
     cierre.style.display = "block";
-    [[".invita", 0], [".ficha", 0.12], [".url", 0.35]].forEach(([q, d]) => {
+    [[".invita", 0], [".ficha", 0.12]].forEach(([q, d]) => {
       const x = sal((t - FINAL.ini - d) / 0.3), el = cierre.querySelector(q);
       el.style.opacity = sal(x * 2);
       el.style.transform = `scale(${0.8 + 0.2 * rebote(x)})`;
     });
+    const d = t - FINAL.ini - 0.8;
+    cierre.querySelector(".llamado").style.opacity = sal(d / 0.3);
+    cierre.querySelector(".sigue").style.opacity = sal((d - 0.2) / 0.3);
     return;
   }
   cierre.style.display = "none";
@@ -187,17 +181,16 @@ function render(t) {
 }
 window.render = render;
 
-// Momentos con sonido (los lee renderizar.py): cada elemento que aparece, las claves subrayadas, la URL y la tarjeta.
+// Momentos con sonido (los lee renderizar.py): el latido, cada elemento que aparece, las claves subrayadas y el cierre.
 window.EVENTOS = () => {
-  const SON = {pop: "pop", sube: "soplo", fade: "roce"}, ev = [{t: 0, s: "golpe"}, {t: GOLPE, s: "golpe"}];
+  const SON = {pop: "pop", sube: "soplo", fade: "roce"}, ev = LATIDOS.map(([b, amp]) => ({t: TIEMPOS.duracion + b, s: amp > 0.2 ? "golpe" : "tuc"}));
   ESC.forEach((e, i) => {
-    if (e.tipo === "cierre") { ev.push({t: PORTADA + e.ini + 0.12, s: "pop"}, {t: PORTADA + e.ini + 0.4, s: "campanita"}); return; }
+    if (e.tipo === "cierre") { ev.push({t: e.ini + 0.12, s: "pop"}, {t: e.ini + 0.4, s: "campanita"}); return; }
     montar(i);
-    anims.forEach(a => ev.push({t: PORTADA + a.t0, s: SON[a.efecto]}));
+    anims.forEach(a => ev.push({t: a.t0, s: SON[a.efecto]}));
     const k = e.subrayado && e.subs.find(w => w.clave);
-    if (k) ev.push({t: PORTADA + k.ini, s: "campanita"});
+    if (k) ev.push({t: k.ini, s: "campanita"});
   });
-  ev.push({t: PORTADA + FIN_VOZ, s: "pop"});
   actual = -1;
   return ev;
 };

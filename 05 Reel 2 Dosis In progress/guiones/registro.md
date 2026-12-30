@@ -4,8 +4,8 @@ Un estreno por semana, los martes. Un artículo del blog se usa una sola vez, sa
 
 | Estreno | Artículo (slug) | Guion | Pilar | Estado | Métricas (7 días) |
 |---|---|---|---|---|---|
-| 2026-12-29 | procrastinacion-que-es | [Dejarlo para mañana no es pereza](2026-12-29-procrastinacion-que-es.md) | Salud | Pendiente de aprobación | — |
-| 2027-01-05 | — | — | Dinero (sugerido) | Libre | — |
+| 2026-12-29 | procrastinacion-que-es | [Dejarlo para mañana no es pereza](2026-12-29-procrastinacion-que-es.md) | Salud | Aprobado (versión definitiva) | — |
+| 2027-01-05 | el-desarrollo-del-amor-propio-la-base-del-crecimiento-personal-y-emocional | [Quererte no es ser egoísta](2027-01-05-amor-propio.md) | Amor | Aprobado (versión definitiva) | — |
 | 2027-01-12 | — | — | Amor (sugerido) | Libre | — |
 
 ## Decisiones de la serie
@@ -25,5 +25,15 @@ Un estreno por semana, los martes. Un artículo del blog se usa una sola vez, sa
 | 2026-12-25 | El reel abre con el gancho relámpago de 2 s, a pantalla completa y sin voz; después sigue la escena del gancho |
 | 2026-12-25 | Antes de la tarjeta final, pantalla con el título y la URL del artículo del blog |
 | 2026-12-25 | Sonidos muy sutiles cuando algo aparece, sintetizados (sin licencias) |
-| Pendiente | Licencia comercial de ElevenLabs (la cuenta está en el plan gratuito) |
-| Pendiente | Música de fondo con licencia |
+| 2026-12-26 | **Formato estándar** (reemplaza las decisiones anteriores de fondos, gancho relámpago, pantalla con URL y tarjeta final): portada oscura con latido, contenido sobre blanco con trazo negro y violeta, pantalla final única con botón. Ver `estetica-visual.md` |
+| 2026-12-26 | Contenido directo a la idea, sin expertos ni etimologías en pantalla; la voz termina en la pregunta final |
+| 2026-12-26 | "Weholos" se pronuncia "Wiolos" |
+| 2026-12-26 | Voz oficial nueva: "Dosis Voice" (ElevenLabs, Voice Design), velocidad 0.93. La anterior quedó en otra cuenta |
+| 2026-12-26 | El reel arranca directo con el contenido; la portada con latido va al final (reemplaza la portada al inicio) |
+| 2026-12-26 | **Estándar definitivo de la serie.** Los reels del 29/12 y del 05/01 quedan como versión final de sus artículos |
+| 2026-12-29 | Voz oficial nueva: "Dosis - Hombre Maduro 40s" (`W1hAcdh0RNsPYUA7fkJh`, "El Faraon" en la biblioteca de ElevenLabs), eleven_v4, estabilidad 0.6, velocidad 1.0, sin etiquetas de actuación. Reemplaza a "Dosis Voice" |
+| Pendiente | Revisar las condiciones de uso comercial de la voz "El Faraon" (la cuenta está en el plan Starter) |
+| 2026-12-29 | Música ambiente de la serie, tenue y siempre por debajo de la voz: `editor-reel-dosis/assets/musica/dosis-ambiente.mp3` (ElevenLabs Music) |
+| 2026-12-29 | "Weholos" tiene que sonar "Wiolos", no "Biolos": a la voz se le escribe "Ouiolos" |
+| 2026-12-29 | Tres voces disponibles en la skill: `hombre-40s` (oficial, El Faraon), `mujer-50s` y `mujer-30s` |
+| Pendiente | Revisar las condiciones de uso comercial en redes de la música de ElevenLabs con el plan Starter |

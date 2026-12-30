@@ -3,17 +3,17 @@
 Uso:
   python exportar_escenas.py <guion.md> <carpeta_produccion>
 
-Lee la tabla "Guion cuadro por cuadro", la "Tarjeta final" y el campo "Artículo fuente"
+Lee la tabla "Guion cuadro por cuadro", el campo "Artículo fuente" y el título
 (<título> · <link>), con el que agrega al final la escena de cierre con la URL del artículo. Solo exporta guiones
 con estado "Aprobado" (pasar --forzar para un borrador de prueba).
 
 escenas.json:
 {
-  "slug": "...", "titulo": "...", "tarjeta": "...",
+  "slug": "...", "titulo": "...",
   "escenas": [
     {"n": 1, "voz": "...", "texto": [{"p": "Dejarlo", "clave": false}, ...],
      "subrayado": true, "ilustracion": "...", "fondo": "blanco"},
-    {"n": 21, "tipo": "cierre", "voz": "Encuentra el artículo completo en weholos punto com.",
+    {"n": 21, "tipo": "cierre", "voz": "...", "texto": [...],
      "invita": "...", "articulo": "<título>", "url": "weholos.com/<slug>", ...}
   ]
 }
@@ -23,20 +23,21 @@ import os
 import re
 import sys
 
-FONDOS = {"blanco", "aguamarina"}  # solo dos fondos (decisión del 26/12/2026)
+FONDOS = {"blanco"}  # el contenido va siempre sobre blanco (formato aprobado el 26/12/2026)
 
 
-INVITA = "Encuentra el artículo completo"  # no usar "Lee": la voz lo dice como "Leé" (voseo)
+INVITA = "Encuentra el artículo completo"
+VOZ_CIERRE = ("Si esto te sirvió, síguenos en Weholos. "
+              "En nuestro blog te espera el artículo completo, con el link en la bio.")
 
 
 def _cierre(md, n):
-    """Pantalla del artículo: siempre igual, con el título y la URL del campo 'Artículo fuente'."""
+    """Pantalla final: invita a seguir y a leer el artículo del campo 'Artículo fuente'. La voz es siempre VOZ_CIERRE."""
     m = re.search(r"\|\s*Artículo fuente\s*\|\s*(.+?)\s*·\s*https?://(\S+?)/?\s*\|", md)
     if not m:
-        sys.exit("Falta el campo 'Artículo fuente' con el formato '<título> · <link>': el reel cierra con esa URL.")
-    voz = f"{INVITA} en weholos punto com."
-    return {"n": n, "tipo": "cierre", "voz": voz, "texto": [{"p": p, "clave": p == "weholos"} for p in voz.split()],
-            "subrayado": False, "ilustracion": "Ficha del artículo y su URL (la arma el editor)", "fondo": "aguamarina",
+        sys.exit("Falta el campo 'Artículo fuente' con el formato '<título> · <link>': el reel cierra con ese artículo.")
+    return {"n": n, "tipo": "cierre", "voz": VOZ_CIERRE, "texto": _tokens(VOZ_CIERRE), "subrayado": False,
+            "ilustracion": "Pantalla final (la arma el editor)", "fondo": "blanco",
             "articulo": m.group(1), "url": m.group(2), "invita": INVITA}
 
 
@@ -79,10 +80,8 @@ def exportar(md_path, carpeta, forzar=False):
                         "subrayado": subrayado, "ilustracion": ilus, "fondo": fondo})
 
     escenas.append(_cierre(md, max(e["n"] for e in escenas) + 1))
-    tarjeta = re.search(r"## Tarjeta final\s+\"([^\"]+)\"", md)
     slug = os.path.splitext(os.path.basename(md_path))[0]
-    datos = {"slug": slug, "titulo": titulo, "estado": estado,
-             "tarjeta": tarjeta.group(1) if tarjeta else "Dosis, una idea a la vez", "escenas": escenas}
+    datos = {"slug": slug, "titulo": titulo, "estado": estado, "escenas": escenas}
     os.makedirs(carpeta, exist_ok=True)
     destino = os.path.join(carpeta, "escenas.json")
     json.dump(datos, open(destino, "w", encoding="utf-8"), ensure_ascii=False, indent=2)

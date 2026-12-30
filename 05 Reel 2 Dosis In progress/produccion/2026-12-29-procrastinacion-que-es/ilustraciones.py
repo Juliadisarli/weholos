@@ -14,7 +14,7 @@ sys.path.insert(0, os.path.join(RAIZ, "ilustrador-reel-dosis", "scripts"))
 from dibujo import *  # noqa: E402,F401,F403
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-FONDOS = {e["n"]: e["fondo"] for e in json.load(open(os.path.join(AQUI, "escenas.json"), encoding="utf-8"))["escenas"]}
+FONDOS = {e["n"]: e["fondo"] for e in json.load(open(os.path.join(AQUI, "escenas.json"), encoding="utf-8"))["escenas"] if e.get("tipo") != "cierre"}
 
 
 def e1(f):
@@ -22,33 +22,9 @@ def e1(f):
             aparece(caja(f, 720), 2)]
 
 
-def investigador(f, x=540):
-    return monigote(f, x, pose="parado", cara="feliz", anteojos=True, color_ropa="#1D2C5C")
-
-
-def e2(f):
-    return [piso(f), aparece(comillas(f, 470, 150, tam=1.3), 0, "fade"), aparece(investigador(f), 2),
-            aparece(f'<rect x="575" y="600" width="70" height="90" rx="6" fill="#FFFFFF" stroke="{tinta(f)}"/>', 2)]
-
-
-def e3(f):
-    return [piso(f), investigador(f, 330), aparece(papeles(f, 580, alto=6), 1, "sube"),
-            aparece(papeles(f, 800, pilas=2, alto=9), 3, "sube")]
-
-
-def e4(f):
-    return [aparece(palabra_escrita(f, 540, 560, "procrastinar", 170), 2, "fade")]
-
-
-def e5(f):
-    return [texto_mano(f, 270, 360, "pro", 130), texto_mano(f, 500, 360, "cras", 150, acento(f)),
-            texto_mano(f, 760, 360, "tinar", 130),
-            aparece(flecha(f, 500, 420, 520, 600, acento(f)), 3),
-            aparece(calendario(f, 400, 620, "MAÑANA", 280, 230, tam=50), 6)]
-
-
 def e6(f):
-    return [piso(f), aparece(caja(f, 540, w=420, h=320, etiqueta="eso que postergas", tam_etiqueta=62), 4)]
+    return [piso(f), aparece(caja(f, 540, w=420, h=320, etiqueta="eso que postergas", tam_etiqueta=62), 4),
+            aparece(enfasis(540, 560, 250, [-135, -112, -90, -68, -45], 44), 6, "fade")]
 
 
 def e7(f):
@@ -65,12 +41,14 @@ def e8(f):
 
 def e9(f):
     return [aparece(calendario(f, 120, 180, "MAÑANA", 230, 190, tam=40), 0, "fade"),
-            aparece(pregunta(f, 560, 560, 2.4), 1)]
+            aparece(pregunta(f, 560, 560, 2.4), 1),
+            aparece(enfasis(560, 540, 190, [-160, -135, -45, -20], 40, TINTA), 2, "fade")]
 
 
 def e10(f):
     return [piso(f), monigote(f, 280, pose="cabizbajo", cara="triste"), caja(f, 640, w=320, h=240),
-            aparece(caja(f, 640, y=PISO - 240, w=230, h=160, color="#1D2C5C", etiqueta="culpa", tam_etiqueta=56), 7, "sube")]
+            aparece(caja(f, 640, y=PISO - 240, w=230, h=160, color=TINTA, etiqueta="culpa", tam_etiqueta=56), 7, "sube"),
+            aparece(enfasis(640, 550, 165, [-200, -180, 0, 20], 30, TINTA), 8, "fade")]
 
 
 def e11(f):
@@ -87,24 +65,19 @@ def e13(f):
             caja(f, 680, w=200, h=150), monigote(f, 280, escala=0.6, pose="parado", cara="triste")]
 
 
-def e14(f):
-    return [piso(f), monigote(f, 330, pose="saca", cara="neutra", anteojos=True, color_ropa="#1D2C5C"),
-            lupa(f, 520, 600, 55), cuadro_torcido(f, 760, 470),
-            aparece(cruz(f, 620, 520, 230), 5)]
-
-
 def e15(f):
     return [piso(f), caja(f, 540, w=420, h=320),
             aparece(chispas(f, [(260, 420), (820, 380), (300, 700), (800, 690)], tam=1.3), 6)]
 
 
 def e16(f):
-    return [piso(f), aparece(caja(f, 540, w=420, h=320, abierta=True, luz=True), 0),
+    return [piso(f), aparece(caja(f, 540, w=420, h=320, abierta=True), 0),
+            aparece(enfasis(540, 535, 60, [-145, -118, -90, -62, -35], 130, ACENTO, 10), 1, "fade"),
             aparece(monigote(f, 880, escala=0.8, pose="celebrando", cara="feliz"), 1)]
 
 
 def e17(f):
-    return [aparece(reloj(f, 540, 500, 230, 5), 2)]
+    return [aparece(reloj(f, 540, 500, 230, 5), 2), aparece(enfasis(540, 500, 255, [-60, -40, -20], 46), 4, "fade")]
 
 
 def e18(f):
@@ -120,7 +93,13 @@ def e19(f):
 
 
 def e20(f):
-    return [piso(f), caja(f, 540, w=320, h=240), aparece(pregunta(f, 560, 420, 1.6), 1)]
+    return [piso(f), caja(f, 540, w=320, h=240), aparece(pregunta(f, 560, 420, 1.6), 1),
+            aparece(enfasis(560, 420, 120, [-165, -140, -40, -15], 32, TINTA), 2, "fade")]
+
+
+def e22(f):
+    return [piso(f), monigote(f, 280, pose="parado", cara="feliz"), aparece(globo(f, 560, 380), 2),
+            caja(f, 800, w=220, h=170)]
 
 
 if __name__ == "__main__":

@@ -42,22 +42,23 @@ def escuchar(audio):
     return [{"p": w.word.strip(), "ini": w.start, "fin": w.end} for s in segs for w in s.words]
 
 
-def inicio_por_sonido(audio, t0, t1):
+def inicio_por_sonido(audio, t0, t1, minimo=3):
     """Desempate: Whisper adelanta el comienzo de las palabras que siguen a un silencio.
-    Busca en [t0, t1] el momento en que el sonido vuelve después de al menos 60 ms de silencio."""
+    Devuelve los momentos de [t0, t1] en que el sonido vuelve después de al menos `minimo` tramos de 10 ms de silencio.
+    Puede haber varios: una consonante cerrada dentro de la palabra anterior también deja un hueco."""
     import numpy as np
     paso = 160  # 10 ms
-    silencio = 0
+    silencio, vueltas = 0, []
     for i in range(int(max(0, t0) * 16000), int(t1 * 16000), paso):
         s = audio[i:i + paso]
         db = 20 * np.log10(np.sqrt((s ** 2).mean()) + 1e-9)
         if db < -50:
             silencio += 1
-        elif db > -35 and silencio >= 6:
-            return i / 16000
         elif db > -35:
+            if silencio >= minimo:
+                vueltas.append(i / 16000)
             silencio = 0
-    return None
+    return vueltas
 
 
 def main():
@@ -86,7 +87,7 @@ def main():
                                f"({t['ini']:.2f}–{t['fin']:.2f}).")
             prev = w["ini"]
         claves = {norm(x["p"]) for x in e["texto"] if x["clave"]}
-        if not claves & {norm(w) for w in voz}:
+        if voz and e.get("tipo") != "cierre" and not claves & {norm(w) for w in voz}:
             avisos.append(f"Escena {e['n']}: la palabra clave no está en la voz, no se va a destacar.")
         subs += [{**w, "n": e["n"]} for w in pal]
 
@@ -113,7 +114,8 @@ def main():
     desempates, ds = [], []
     for d, s, o in difs:
         if d > a.tolerancia:
-            real = inicio_por_sonido(audio, min(s["ini"], o["ini"]) - 0.3, max(s["ini"], o["ini"]) + 0.3)
+            vueltas = inicio_por_sonido(audio, min(s["ini"], o["ini"]) - 0.3, max(s["ini"], o["ini"]) + 0.3)
+            real = min(vueltas, key=lambda t: abs(t - s["ini"]), default=None)
             if real is not None and abs(s["ini"] - real) <= a.tolerancia:
                 desempates.append(f"Escena {s['n']}: '{s['p']}' · subtítulo {s['ini']:.2f} s · Whisper "
                                   f"{o['ini']:.2f} s · el sonido empieza a {real:.2f} s → subtítulo correcto.")

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1000" width="1080" height="1000">
+<defs>
+  <filter id="mano" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="1" result="r"/>
+    <feDisplacementMap in="SourceGraphic" in2="r" scale="5"/>
+  </filter>
+</defs>
+<g filter="url(#mano)" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="7">
+<path d="M90,880 Q540.0,884 990,878" stroke="#000000"/>
+<g class="anim" data-palabra="0" data-efecto="fade"><path d="M250,330 C150,330 140,190 270,190 C270,90 440,70 500,140 C570,50 760,70 780,160 C900,130 990,230 910,300 C960,390 830,420 790,380" stroke="#000000" stroke-width="5"/><circle cx="280" cy="380" r="20" stroke="#000000" stroke-width="5"/><circle cx="335" cy="440" r="12" stroke="#000000" stroke-width="5"/></g>
+<g transform="translate(420,880) rotate(0) scale(1.0)"><path d="M0,-150 L-38,0" stroke="#000000"/><path d="M0,-150 L38,0" stroke="#000000"/><path d="M0,-275 L0,-150" stroke="#000000"/><path d="M0,-245 Q50.5,-205.0 85,-195" stroke="#000000"/><path d="M0,-245 Q-33.0,-180.0 -50,-145" stroke="#000000"/><circle cx="0" cy="-330" r="52" fill="#FFFFFF" stroke="#000000"/><circle cx="-6" cy="-336" r="6" fill="#000000" stroke="none"/><circle cx="26" cy="-336" r="6" fill="#000000" stroke="none"/><path d="M-8,-314 Q10,-296 28,-314" stroke="#000000" stroke-width="5"/></g><g transform="translate(420,880) rotate(0) scale(1.0)"><path d="M-17,-354 q10,-12 20,0" stroke="#000000" stroke-width="5"/><path d="M17,-354 q10,-12 20,0" stroke="#000000" stroke-width="5"/><line x1="-26" y1="-318" x2="-17" y2="-322" stroke="#3421FF" stroke-width="5"/><line x1="37" y1="-322" x2="46" y2="-318" stroke="#3421FF" stroke-width="5"/><line x1="77" y1="-211" x2="67" y2="-228" stroke="#000000" stroke-width="5"/><line x1="92" y1="-215" x2="92" y2="-235" stroke="#000000" stroke-width="5"/><line x1="107" y1="-211" x2="117" y2="-228" stroke="#000000" stroke-width="5"/></g>
+<g class="anim" data-palabra="2" data-efecto="pop"><rect x="640" y="330" width="240" height="220" fill="#FFFFFF" stroke="#000000"/><path d="M670,500 Q720,370 760,450 T850,380" stroke="#3421FF" stroke-width="16"/><path d="M660,550 L620,760 M860,550 L900,760" stroke="#000000"/></g>
+</g>
+</svg>

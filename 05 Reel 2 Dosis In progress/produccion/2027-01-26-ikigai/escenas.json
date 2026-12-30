@@ -1,0 +1,673 @@
+{
+  "slug": "2027-01-26-ikigai",
+  "titulo": "¿Para qué suena tu despertador?",
+  "estado": "Aprobado",
+  "escenas": [
+    {
+      "n": 1,
+      "voz": "El problema no es tu despertador.",
+      "texto": [
+        {
+          "p": "El",
+          "clave": false
+        },
+        {
+          "p": "problema",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "despertador.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Despertador grande sonando; monigote en la cama.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 2,
+      "voz": "Es que no sabes para qué suena.",
+      "texto": [
+        {
+          "p": "Es",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "sabes",
+          "clave": false
+        },
+        {
+          "p": "para",
+          "clave": false
+        },
+        {
+          "p": "qué",
+          "clave": false
+        },
+        {
+          "p": "suena.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "El despertador con un signo de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 3,
+      "voz": "Suena. Lo apagas. Cinco minutos más.",
+      "texto": [
+        {
+          "p": "Suena.",
+          "clave": false
+        },
+        {
+          "p": "Lo",
+          "clave": false
+        },
+        {
+          "p": "apagas.",
+          "clave": false
+        },
+        {
+          "p": "Cinco",
+          "clave": false
+        },
+        {
+          "p": "minutos",
+          "clave": false
+        },
+        {
+          "p": "más.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Mano que apaga el despertador; monigote se tapa.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 4,
+      "voz": "Te levantas igual.",
+      "texto": [
+        {
+          "p": "Te",
+          "clave": false
+        },
+        {
+          "p": "levantas",
+          "clave": false
+        },
+        {
+          "p": "igual.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote sentado en la cama, hombros caídos.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 5,
+      "voz": "Trabajas, respondes, cumples.",
+      "texto": [
+        {
+          "p": "Trabajas,",
+          "clave": false
+        },
+        {
+          "p": "respondes,",
+          "clave": false
+        },
+        {
+          "p": "cumples.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote repetido tres veces en fila: computadora, celular y papeles.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 6,
+      "voz": "Y en la noche alguien pregunta: ¿cómo estuvo tu día?",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "noche",
+          "clave": false
+        },
+        {
+          "p": "alguien",
+          "clave": false
+        },
+        {
+          "p": "pregunta:",
+          "clave": false
+        },
+        {
+          "p": "¿cómo",
+          "clave": false
+        },
+        {
+          "p": "estuvo",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "día?",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Segundo monigote con un globo; luna.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 7,
+      "voz": "Y no sabes qué contar.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "sabes",
+          "clave": false
+        },
+        {
+          "p": "qué",
+          "clave": false
+        },
+        {
+          "p": "contar.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote con un globo vacío.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 8,
+      "voz": "En Japón le llaman ikigai: eso por lo que te levantas.",
+      "texto": [
+        {
+          "p": "En",
+          "clave": false
+        },
+        {
+          "p": "Japón",
+          "clave": false
+        },
+        {
+          "p": "le",
+          "clave": false
+        },
+        {
+          "p": "llaman",
+          "clave": false
+        },
+        {
+          "p": "ikigai",
+          "clave": true
+        },
+        {
+          "p": ":",
+          "clave": false
+        },
+        {
+          "p": "eso",
+          "clave": false
+        },
+        {
+          "p": "por",
+          "clave": false
+        },
+        {
+          "p": "lo",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "levantas.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "El despertador con una chispa; monigote se incorpora.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 9,
+      "voz": "Y no tiene que ser enorme.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "tiene",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "ser",
+          "clave": false
+        },
+        {
+          "p": "enorme.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Una chispa pequeña en la palma de la mano.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 10,
+      "voz": "Prueba esto hoy: piensa en la última vez que se te pasó la hora.",
+      "texto": [
+        {
+          "p": "Prueba",
+          "clave": false
+        },
+        {
+          "p": "esto",
+          "clave": false
+        },
+        {
+          "p": "hoy:",
+          "clave": false
+        },
+        {
+          "p": "piensa",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "última",
+          "clave": false
+        },
+        {
+          "p": "vez",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "se",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "pasó",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "hora.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Calendario HOY y reloj con las agujas girando.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 11,
+      "voz": "¿Qué estabas haciendo?",
+      "texto": [
+        {
+          "p": "¿Qué",
+          "clave": false
+        },
+        {
+          "p": "estabas",
+          "clave": false
+        },
+        {
+          "p": "haciendo?",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Globo de recuerdo con un monigote pintando.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 12,
+      "voz": "Regálale quince minutos mañana.",
+      "texto": [
+        {
+          "p": "Regálale",
+          "clave": false
+        },
+        {
+          "p": "quince",
+          "clave": true
+        },
+        {
+          "p": "minutos",
+          "clave": false
+        },
+        {
+          "p": "mañana.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Reloj de quince minutos con un moño.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 13,
+      "voz": "No necesitas otra vida.",
+      "texto": [
+        {
+          "p": "No",
+          "clave": false
+        },
+        {
+          "p": "necesitas",
+          "clave": false
+        },
+        {
+          "p": "otra",
+          "clave": false
+        },
+        {
+          "p": "vida.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote de frente, tranquilo.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 14,
+      "voz": "Necesitas un motivo para mañana.",
+      "texto": [
+        {
+          "p": "Necesitas",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "motivo",
+          "clave": true
+        },
+        {
+          "p": "para",
+          "clave": false
+        },
+        {
+          "p": "mañana.",
+          "clave": false
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "El despertador suena y el monigote se levanta sonriendo.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 15,
+      "voz": "¿Te recordó a alguien que quieres? Compártelo.",
+      "texto": [
+        {
+          "p": "¿Te",
+          "clave": false
+        },
+        {
+          "p": "recordó",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "alguien",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "quieres?",
+          "clave": false
+        },
+        {
+          "p": "Compártelo.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote entrega un sobre con un corazón a otro monigote.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 16,
+      "voz": "Cuéntanos en los comentarios.",
+      "texto": [
+        {
+          "p": "Cuéntanos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "los",
+          "clave": false
+        },
+        {
+          "p": "comentarios.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote, globo de diálogo (`globo`) y el despertador.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 17,
+      "voz": "¿Para qué suena tu despertador?",
+      "texto": [
+        {
+          "p": "¿Para",
+          "clave": false
+        },
+        {
+          "p": "qué",
+          "clave": false
+        },
+        {
+          "p": "suena",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "despertador?",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "El despertador con un signo de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 18,
+      "tipo": "cierre",
+      "voz": "Si esto te sirvió, síguenos en Weholos. En nuestro blog te espera el artículo completo, con el link en la bio.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "esto",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "sirvió,",
+          "clave": false
+        },
+        {
+          "p": "síguenos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "Weholos.",
+          "clave": false
+        },
+        {
+          "p": "En",
+          "clave": false
+        },
+        {
+          "p": "nuestro",
+          "clave": false
+        },
+        {
+          "p": "blog",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "espera",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "artículo",
+          "clave": false
+        },
+        {
+          "p": "completo,",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "link",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "bio.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Pantalla final (la arma el editor)",
+      "fondo": "blanco",
+      "articulo": "Descubre Tu Propio Ikigai: Vida Plena y Significativa",
+      "url": "weholos.com/ikigai",
+      "invita": "Encuentra el artículo completo"
+    }
+  ]
+}

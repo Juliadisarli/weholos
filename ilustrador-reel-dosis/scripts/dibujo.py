@@ -379,3 +379,42 @@ def globo(fondo, x, y, escala=1.0):
     forma = f'<path d="M-150,-95 L150,-95 Q175,-95 175,-70 L175,55 Q175,80 150,80 L-30,80 L-95,140 L-85,80 L-150,80 Q-175,80 -175,55 L-175,-70 Q-175,-95 -150,-95 Z" fill="{c}" stroke="{t}"/>'
     puntos = "".join(f'<circle cx="{d}" cy="-8" r="18" fill="{relleno(fondo)}" stroke="none"/>' for d in (-70, 0, 70))
     return grupo(forma + puntos, x, y, escala)
+
+
+def vaso(fondo, x, y=PISO, escala=1.0, nivel=0.2):
+    """Vaso que se llena: metáfora de algo que se acumula. nivel: 0 a 1; mayor que 1 rebalsa."""
+    t, c = tinta(fondo), acento(fondo)
+    n = max(0.0, min(1.0, nivel))
+    borde = lambda h: 85 + 40 * h  # medio ancho del vaso a la altura h (0 a 1)
+    p = []
+    if n:
+        p.append(f'<path d="M{-borde(n):.0f},{-290 * n:.0f} L{borde(n):.0f},{-290 * n:.0f} L85,0 L-85,0 Z" fill="{c}" stroke="{t}" stroke-width="4"/>')
+    p.append(f'<path d="M-125,-290 L-85,0 L85,0 L125,-290" stroke="{t}"/>')
+    if nivel > 1:  # chorros por los costados y charco
+        for s in (-1, 1):
+            p.append(f'<path d="M{120 * s},-290 q{55 * s},10 {48 * s},120 q{-4 * s},80 {10 * s},160" stroke="{c}" stroke-width="14"/>')
+        p.append(f'<path d="M-215,-4 q40,-22 90,-4 M125,-6 q45,-20 95,0" stroke="{c}" stroke-width="12"/>')
+    return grupo("".join(p), x, y, escala)
+
+
+def despertador(fondo, x, y, escala=1.0, sonando=False):
+    """Despertador de dos campanas, en violeta. (x, y) = centro de la esfera (radio 130)."""
+    t, c, f = tinta(fondo), acento(fondo), relleno(fondo)
+    campana = lambda s: f'<path d="M{s*135},-75 Q{s*170},-170 {s*70},-165 Z" fill="{c}" stroke="{t}"/>'
+    p = [campana(-1), campana(1),
+         f'<path d="M0,-130 L0,-172 M-22,-174 L22,-174 M-82,105 L-112,160 M82,105 L112,160" stroke="{t}" stroke-width="10"/>',
+         f'<circle cx="0" cy="0" r="130" fill="{c}" stroke="{t}"/>',
+         f'<circle cx="0" cy="0" r="96" fill="{f}" stroke="{t}" stroke-width="5"/>',
+         f'<path d="M0,-58 L0,0 L46,26" stroke="{t}" stroke-width="10"/>']
+    if sonando:
+        p.append(enfasis(0, -60, 165, [-180, -155, -25, 0], 45, ACENTO, 9))
+    return grupo("".join(p), x, y, escala)
+
+
+def sobre(fondo, x, y, escala=1.0):
+    """Sobre con un corazón: algo que se comparte con cariño. (x, y) = centro."""
+    t, c, f = tinta(fondo), acento(fondo), relleno(fondo)
+    return grupo(f'<rect x="-95" y="-62" width="190" height="124" rx="10" fill="{f}" stroke="{t}"/>'
+                 f'<path d="M-95,-55 L0,15 L95,-55" stroke="{t}"/>'
+                 f'<path d="M0,52 C-60,14 -34,-30 0,0 C34,-30 60,14 0,52 Z" fill="{c}" stroke="{t}" stroke-width="5"/>',
+                 x, y, escala)

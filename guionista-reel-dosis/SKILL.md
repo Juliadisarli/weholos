@@ -24,7 +24,7 @@ Si el guion vuelve "Con cambios", esta skill lo corrige respetando los comentari
 
 ## Antes de escribir, leer
 
-1. `references/formula-dosis.md`: los 5 tiempos del guion y el ritmo.
+1. `references/formula-dosis.md`: los 3 actos del relato y el ritmo.
 2. `references/estetica-visual.md`: el formato aprobado y cómo describir cada cuadro.
 3. `claude/reglas-weholos.json`: voz, prohibiciones, series editoriales y método Weholos. Manda sobre cualquier otra indicación de estilo.
 
@@ -68,10 +68,14 @@ El público principal está en Hispanoamérica (Argentina, México, Colombia, Ch
    - si no aparece una fuente, **sacar el dato** del guion. Nunca inventar cifras, estudios ni citas.
    - Las frases célebres atribuidas (Séneca, Dalai Lama…) van con "se le atribuye" o se descartan si la atribución es dudosa.
 5. **Elegir la metáfora central:** un objeto cotidiano que se pueda dibujar con pocos trazos y cambiar de estado.
-6. **Escribir el guion** con los 5 tiempos de la fórmula, directo a la idea: sin presentar expertos ni explicar etimologías. Una frase por cuadro, una palabra clave por cuadro, tuteo neutro latinoamericano.
+6. **Escribir el guion** con los 3 actos de la fórmula (**crazy hook**, **sad turn**, **ending that hits**), directo a la idea: sin presentar expertos ni explicar etimologías. Una frase por cuadro, una palabra clave por cuadro, tuteo neutro latinoamericano.
 7. **Describir cada cuadro:** subtítulo, ilustración (qué hay, qué gesto hace el monigote y qué cambia respecto del cuadro anterior) y fondo (siempre blanco, ver `estetica-visual.md`).
    - El **subtítulo es exactamente la voz** de ese cuadro, con la palabra clave entre `**`. La palabra clave tiene que estar dicha en la voz (si la voz dice "cinco", la clave es "cinco", no "5"). Esta descripción es la que usa la skill de ilustraciones: tiene que ser concreta.
 8. **Validar:**
+   - están los **3 actos** en orden y anotados en la tabla "Los 3 actos" del guion, sin cuadros fuera de ellos;
+   - después del remate hay una **invitación a compartir** breve, concreta y amorosa (ver `formula-dosis.md`), en la voz y en el caption;
+   - el sad turn tiene un momento emocional concreto y el final tiene un remate antes de "Cuéntanos en los comentarios.";
+   - la **acción no repite** el tipo de ejercicio de ningún guion anterior (leer los de `guiones/`); si se parece, cambiarla;
    - duración total de 45 a 60 s y de 85 a 110 palabras en la tabla (la voz de cierre suma unas 19);
    - el título (`# Dosis · …`) tiene de 4 a 8 palabras y **termina en la palabra fuerte**: es la portada, que cierra el reel, y esa última palabra va gigante y late;
    - el cuadro 1 dice la misma idea que el título;

@@ -30,7 +30,7 @@ import unicodedata
 import urllib.request
 
 VOCES = {  # voces de la serie, con el nombre que tienen en ElevenLabs: --voz acepta el nombre o cualquier ID
-    "hombre-40s": "W1hAcdh0RNsPYUA7fkJh",  # "Dosis - Hombre Maduro 40s" (El Faraon), grave y serio. Oficial
+    "hombre-40s": "8mBRP99B2Ng2QwsJMFQl",  # "Dosis - Hombre Maduro 40s" (El Faraon), grave y serio. Oficial
     "mujer-50s": "kQ0Xixs8bMNEDJ39XaWl",  # "Dosis Mujer Madura 50s"
     "mujer-30s": "6GeY4S3FALEKQ17qEWby",  # "Dosis - Mujer 30s", cálida y cercana
 }

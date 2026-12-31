@@ -73,6 +73,6 @@ Si el usuario no dice qué voz quiere, usar la oficial. Un reel lleva una sola v
 | Palabra | Cómo escribirla en la voz |
 |---|---|
 | Lee (imperativo) | No usarla: suena "Leé". Cambiar por "Encuentra" |
-| Weholos | Tiene que sonar **Wiolos**, con W de "web". Se le manda a la voz como **Ouiolos** (13 de 13 tomas sin B, con las tres voces): escrito "Wiolos", el v4 dice "Biolos", y "Uíolos" falla a veces. El script lo cambia solo; en pantalla sigue "Weholos". Escucharlo siempre en el cierre |
+| Weholos | Tiene que sonar **Wiolos**, con W de "web". Se le manda a la voz como **Ouiólos**, con tilde: sin ella acentuaba la última sílaba ("wiolós", corregido el 31/12/2026). La escritura sin tilde dio 13 de 13 tomas sin B, con las tres voces: escrito "Wiolos", el v4 dice "Biolos", y "Uíolos" falla a veces. El script lo cambia solo; en pantalla sigue "Weholos". Escucharlo siempre en el cierre |
 
 **Corregir solo una parte:** `--desde-escena N` rehace la voz desde la escena N hasta el final y conserva el resto de la toma aprobada. Guardar antes una copia de `voz.mp3` y `tiempos.json`.

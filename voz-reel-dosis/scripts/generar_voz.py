@@ -40,7 +40,7 @@ FUERA_DE_VOZ = 3.0  # portada final con latido, la suma el editor
 CIERRE_SEG = 4.5  # mínimo que se ve la pantalla final
 AIRE_FINAL = 1.2  # tiempo que queda la pantalla después de la última palabra
 PAUSA_CIERRE = 0.15  # respiro entre la última palabra y la pantalla final
-PRONUNCIACION = {"weholos": "Ouiolos"}  # suena "Wiolos": con W, el v4 dice "Biolos"; "Uíolos" falla a veces (29/12/2026) · cómo se escribe para la voz; en pantalla va como en el guion
+PRONUNCIACION = {"weholos": "Ouiólos"}  # suena "Wiólos" (tilde: sin ella acentúa la última, 31/12/2026); con W, el v4 dice "Biolos"; "Uíolos" falla a veces (29/12/2026) · cómo se escribe para la voz; en pantalla va como en el guion
 VOZ_EDGE = "en-US-AvaMultilingualNeural"  # habla español nativo; la más natural de las gratuitas
 
 

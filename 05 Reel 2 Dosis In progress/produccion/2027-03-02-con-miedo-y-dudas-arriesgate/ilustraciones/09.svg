@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1000" width="1080" height="1000">
+<defs>
+  <filter id="mano" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="1" result="r"/>
+    <feDisplacementMap in="SourceGraphic" in2="r" scale="5"/>
+  </filter>
+</defs>
+<g filter="url(#mano)" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="7">
+<path d="M90,880 Q540.0,884 990,878" stroke="#000000"/>
+<path d="M424,880 q-4,-85 -16,-128 M440,880 q6,-102 -2,-170 M456,880 q4,-76 18,-116" stroke="#000000" stroke-width="5"/><path d="M470,880 q-4,-61 -16,-92 M486,880 q6,-73 -2,-122 M502,880 q4,-55 18,-83" stroke="#000000" stroke-width="5"/><path d="M516,880 q-4,-75 -16,-112 M532,880 q6,-90 -2,-150 M548,880 q4,-67 18,-102" stroke="#000000" stroke-width="5"/><path d="M562,880 q-4,-85 -16,-128 M578,880 q6,-102 -2,-170 M594,880 q4,-76 18,-116" stroke="#000000" stroke-width="5"/><path d="M608,880 q-4,-61 -16,-92 M624,880 q6,-73 -2,-122 M640,880 q4,-55 18,-83" stroke="#000000" stroke-width="5"/><path d="M654,880 q-4,-75 -16,-112 M670,880 q6,-90 -2,-150 M686,880 q4,-67 18,-102" stroke="#000000" stroke-width="5"/><path d="M700,880 q-4,-85 -16,-128 M716,880 q6,-102 -2,-170 M732,880 q4,-76 18,-116" stroke="#000000" stroke-width="5"/>
+<g transform="translate(260,880) rotate(0) scale(1.15)"><path d="M0,-150 L-38,0" stroke="#000000"/><path d="M0,-150 L38,0" stroke="#000000"/><path d="M0,-275 L0,-150" stroke="#000000"/><path d="M0,-245 Q-35.5,-175.0 -55,-135" stroke="#000000"/><path d="M0,-245 Q35.5,-175.0 55,-135" stroke="#000000"/><circle cx="0" cy="-330" r="52" fill="#FFFFFF" stroke="#000000"/><circle cx="-6" cy="-336" r="6" fill="#000000" stroke="none"/><circle cx="26" cy="-336" r="6" fill="#000000" stroke="none"/><path d="M-4,-308 L24,-308" stroke="#000000" stroke-width="5"/></g><g transform="translate(260,880) rotate(0) scale(1.15)"><path d="M-17,-354 q10,-8 20,0" stroke="#000000" stroke-width="5"/><path d="M17,-354 q10,-8 20,0" stroke="#000000" stroke-width="5"/></g>
+<g transform="translate(830,880) rotate(0) scale(1.1)"><path d="M0,0 L0,-300" stroke="#000000" stroke-width="9"/><path d="M0,-300 Q60,-325 110,-285 Q140,-262 165,-275 L165,-180 Q135,-162 100,-190 Q55,-225 0,-200 Z" fill="#3421FF" stroke="#000000"/></g>
+<g class="anim" data-palabra="4" data-efecto="fade"><path d="M370,540 Q565.0,485.0 760,480" stroke="#3421FF"/><path d="M736,498 L760,480 L732,470" stroke="#3421FF"/></g>
+</g>
+</svg>

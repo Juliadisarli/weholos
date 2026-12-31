@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1000" width="1080" height="1000">
+<defs>
+  <filter id="mano" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="1" result="r"/>
+    <feDisplacementMap in="SourceGraphic" in2="r" scale="5"/>
+  </filter>
+</defs>
+<g filter="url(#mano)" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="7">
+<path d="M90,880 Q540.0,884 990,878" stroke="#000000"/>
+<g class="anim" data-palabra="3" data-efecto="pop"><g transform="translate(640,875) rotate(0) scale(1.7)"><g transform="translate(-52,-262) rotate(0) scale(0.8)"><path d="M-65,20 L-48,-28 L-8,-45 L42,-34 L65,5 L38,42 L-30,45 Z" fill="#FFFFFF" stroke="#000000"/><path d="M-28,-10 L-6,-22 M20,14 L36,4" stroke="#000000" stroke-width="5"/></g><g transform="translate(50,-270) rotate(0) scale(0.75)"><path d="M-65,20 L-48,-28 L-8,-45 L42,-34 L65,5 L38,42 L-30,45 Z" fill="#FFFFFF" stroke="#000000"/><path d="M-28,-10 L-6,-22 M20,14 L36,4" stroke="#000000" stroke-width="5"/></g><g transform="translate(2,-305) rotate(0) scale(0.7)"><path d="M-65,20 L-48,-28 L-8,-45 L42,-34 L65,5 L38,42 L-30,45 Z" fill="#FFFFFF" stroke="#000000"/><path d="M-28,-10 L-6,-22 M20,14 L36,4" stroke="#000000" stroke-width="5"/></g><path d="M-105,0 Q-130,-130 -90,-235 Q0,-275 90,-235 Q130,-130 105,0 Z" fill="#3421FF" stroke="#000000"/><path d="M-62,-105 h124 v70 q0,18 -18,18 h-88 q-18,0 -18,-18 Z" fill="#FFFFFF" stroke="#000000" stroke-width="5"/></g></g>
+<g transform="translate(260,880) rotate(0) scale(1.0)"><path d="M0,-150 L-38,0" stroke="#000000"/><path d="M0,-150 L38,0" stroke="#000000"/><path d="M0,-275 L0,-150" stroke="#000000"/><path d="M0,-245 Q-35.5,-175.0 -55,-135" stroke="#000000"/><path d="M0,-245 Q35.5,-175.0 55,-135" stroke="#000000"/><circle cx="0" cy="-330" r="52" fill="#FFFFFF" stroke="#000000"/><circle cx="-6" cy="-336" r="6" fill="#000000" stroke="none"/><circle cx="26" cy="-336" r="6" fill="#000000" stroke="none"/><ellipse cx="10" cy="-306" rx="9" ry="12" stroke="#000000" stroke-width="5"/></g><g transform="translate(260,880) rotate(0) scale(1.0)"><path d="M-17,-354 q10,-8 20,0" stroke="#000000" stroke-width="5"/><path d="M17,-354 q10,-8 20,0" stroke="#000000" stroke-width="5"/></g>
+</g>
+</svg>

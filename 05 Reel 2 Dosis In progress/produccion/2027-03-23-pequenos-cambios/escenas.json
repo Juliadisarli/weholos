@@ -1,0 +1,637 @@
+{
+  "slug": "2027-03-23-pequenos-cambios",
+  "titulo": "No necesitas cambiar tu vida entera",
+  "estado": "Aprobado",
+  "escenas": [
+    {
+      "n": 1,
+      "voz": "No necesitas cambiar tu vida entera.",
+      "texto": [
+        {
+          "p": "No",
+          "clave": false
+        },
+        {
+          "p": "necesitas",
+          "clave": false
+        },
+        {
+          "p": "cambiar",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "vida",
+          "clave": false
+        },
+        {
+          "p": "entera.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote frente a una montaña de cosas, tachada.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 2,
+      "voz": "Te basta con subir un escalón.",
+      "texto": [
+        {
+          "p": "Te",
+          "clave": false
+        },
+        {
+          "p": "basta",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "subir",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "escalón.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote subido al primer escalón de una escalera violeta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 3,
+      "voz": "El lunes juras que ahora sí.",
+      "texto": [
+        {
+          "p": "El",
+          "clave": false
+        },
+        {
+          "p": "lunes",
+          "clave": false
+        },
+        {
+          "p": "juras",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "ahora",
+          "clave": false
+        },
+        {
+          "p": "sí.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Calendario LUNES; monigote celebrando.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 4,
+      "voz": "Gimnasio, dieta, libros: todo de golpe.",
+      "texto": [
+        {
+          "p": "Gimnasio,",
+          "clave": false
+        },
+        {
+          "p": "dieta,",
+          "clave": false
+        },
+        {
+          "p": "libros:",
+          "clave": false
+        },
+        {
+          "p": "todo",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "golpe.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Pesa, plato y libro que aparecen uno a uno sobre el monigote.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 5,
+      "voz": "Miras la cima y la escalera parece infinita.",
+      "texto": [
+        {
+          "p": "Miras",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "cima",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "escalera",
+          "clave": false
+        },
+        {
+          "p": "parece",
+          "clave": false
+        },
+        {
+          "p": "infinita.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Escalera larguísima con bandera arriba; monigote abajo.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 6,
+      "voz": "Al tercer día ya no puedes más.",
+      "texto": [
+        {
+          "p": "Al",
+          "clave": false
+        },
+        {
+          "p": "tercer",
+          "clave": false
+        },
+        {
+          "p": "día",
+          "clave": false
+        },
+        {
+          "p": "ya",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "puedes",
+          "clave": false
+        },
+        {
+          "p": "más.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Calendario DÍA 3; batería casi vacía; monigote sentado.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 7,
+      "voz": "Y te dices: no tengo fuerza de voluntad.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "dices:",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "tengo",
+          "clave": false
+        },
+        {
+          "p": "fuerza",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "voluntad.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote cabizbajo con nube.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 8,
+      "voz": "No te faltó voluntad. Te sobró escalera.",
+      "texto": [
+        {
+          "p": "No",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "faltó",
+          "clave": false
+        },
+        {
+          "p": "voluntad.",
+          "clave": false
+        },
+        {
+          "p": "Te",
+          "clave": false
+        },
+        {
+          "p": "sobró",
+          "clave": false
+        },
+        {
+          "p": "escalera.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "La escalera enorme, tachada.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 9,
+      "voz": "El secreto es mejorar un poco cada vez.",
+      "texto": [
+        {
+          "p": "El",
+          "clave": false
+        },
+        {
+          "p": "secreto",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "mejorar",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "poco",
+          "clave": true
+        },
+        {
+          "p": "cada",
+          "clave": false
+        },
+        {
+          "p": "vez.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Tres escalones con «+1» en cada uno.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 10,
+      "voz": "Hoy elige algo que tome un minuto.",
+      "texto": [
+        {
+          "p": "Hoy",
+          "clave": false
+        },
+        {
+          "p": "elige",
+          "clave": false
+        },
+        {
+          "p": "algo",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "tome",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "minuto.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Reloj y calendario HOY.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 11,
+      "voz": "Una página. Un vaso de agua.",
+      "texto": [
+        {
+          "p": "Una",
+          "clave": false
+        },
+        {
+          "p": "página.",
+          "clave": true
+        },
+        {
+          "p": "Un",
+          "clave": false
+        },
+        {
+          "p": "vaso",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "agua.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Libro y vaso que aparecen al nombrarse.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 12,
+      "voz": "Mañana, repítelo. Nada más.",
+      "texto": [
+        {
+          "p": "Mañana,",
+          "clave": false
+        },
+        {
+          "p": "repítelo.",
+          "clave": true
+        },
+        {
+          "p": "Nada",
+          "clave": false
+        },
+        {
+          "p": "más.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Calendario MAÑANA; dos huellas seguidas.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 13,
+      "voz": "Pequeño no es poco cuando no se detiene.",
+      "texto": [
+        {
+          "p": "Pequeño",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "poco",
+          "clave": false
+        },
+        {
+          "p": "cuando",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "se",
+          "clave": false
+        },
+        {
+          "p": "detiene.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote celebrando arriba de la escalera, junto a la bandera.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 14,
+      "voz": "¿Alguien quiere cambiarlo todo de golpe? Envíale esto.",
+      "texto": [
+        {
+          "p": "¿Alguien",
+          "clave": false
+        },
+        {
+          "p": "quiere",
+          "clave": false
+        },
+        {
+          "p": "cambiarlo",
+          "clave": false
+        },
+        {
+          "p": "todo",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "golpe?",
+          "clave": false
+        },
+        {
+          "p": "Envíale",
+          "clave": true
+        },
+        {
+          "p": "esto.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote entrega un sobre con un corazón (`sobre`) a otro.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 15,
+      "voz": "Cuéntanos en los comentarios.",
+      "texto": [
+        {
+          "p": "Cuéntanos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "los",
+          "clave": false
+        },
+        {
+          "p": "comentarios.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote y globo de diálogo (`globo`).",
+      "fondo": "blanco"
+    },
+    {
+      "n": 16,
+      "voz": "¿Cuál es tu primer escalón?",
+      "texto": [
+        {
+          "p": "¿Cuál",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "primer",
+          "clave": false
+        },
+        {
+          "p": "escalón?",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Primer escalón solo, con signo de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 17,
+      "tipo": "cierre",
+      "voz": "Si esto te sirvió, síguenos en Weholos y suscríbete a nuestro canal de YouTube.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "esto",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "sirvió,",
+          "clave": false
+        },
+        {
+          "p": "síguenos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "Weholos",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "suscríbete",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "nuestro",
+          "clave": false
+        },
+        {
+          "p": "canal",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "YouTube.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Pantalla final (la arma el editor)",
+      "fondo": "blanco",
+      "rotulo": "Canal de YouTube",
+      "articulo": "Weholos",
+      "invita": "Suscríbete a nuestro canal",
+      "llamado": "Suscríbete"
+    }
+  ]
+}

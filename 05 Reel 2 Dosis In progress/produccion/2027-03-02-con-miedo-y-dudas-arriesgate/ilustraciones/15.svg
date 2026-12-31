@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1000" width="1080" height="1000">
+<defs>
+  <filter id="mano" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="1" result="r"/>
+    <feDisplacementMap in="SourceGraphic" in2="r" scale="5"/>
+  </filter>
+</defs>
+<g filter="url(#mano)" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="7">
+<path d="M90,880 Q540.0,884 990,878" stroke="#000000"/>
+<g class="anim" data-palabra="0" data-efecto="fade"><circle cx="180" cy="850" r="22" fill="#3421FF" stroke="none"/><circle cx="290" cy="815" r="20" fill="#3421FF" stroke="none"/><circle cx="395" cy="775" r="18" fill="#3421FF" stroke="none"/><circle cx="490" cy="730" r="16" fill="#3421FF" stroke="none"/><circle cx="570" cy="685" r="14" fill="#3421FF" stroke="none"/><circle cx="635" cy="640" r="12" fill="#3421FF" stroke="none"/></g>
+<path d="M604,880 q-4,-95 -16,-142 M620,880 q6,-114 -2,-190 M636,880 q4,-86 18,-129" stroke="#000000" stroke-width="5"/><path d="M650,880 q-4,-68 -16,-103 M666,880 q6,-82 -2,-137 M682,880 q4,-62 18,-93" stroke="#000000" stroke-width="5"/><path d="M696,880 q-4,-84 -16,-125 M712,880 q6,-100 -2,-167 M728,880 q4,-75 18,-114" stroke="#000000" stroke-width="5"/><path d="M742,880 q-4,-95 -16,-142 M758,880 q6,-114 -2,-190 M774,880 q4,-86 18,-129" stroke="#000000" stroke-width="5"/><path d="M788,880 q-4,-68 -16,-103 M804,880 q6,-82 -2,-137 M820,880 q4,-62 18,-93" stroke="#000000" stroke-width="5"/><path d="M834,880 q-4,-84 -16,-125 M850,880 q6,-100 -2,-167 M866,880 q4,-75 18,-114" stroke="#000000" stroke-width="5"/><path d="M880,880 q-4,-95 -16,-142 M896,880 q6,-114 -2,-190 M912,880 q4,-86 18,-129" stroke="#000000" stroke-width="5"/><path d="M926,880 q-4,-68 -16,-103 M942,880 q6,-82 -2,-137 M958,880 q4,-62 18,-93" stroke="#000000" stroke-width="5"/>
+<g class="anim" data-palabra="3" data-efecto="pop"><g transform="translate(730,420) rotate(0) scale(2.0)"><path d="M-35,-40 Q-35,-90 5,-90 Q45,-90 45,-50 Q45,-20 5,0 L5,35" stroke="#3421FF" stroke-width="12"/><circle cx="5" cy="75" r="9" fill="#3421FF" stroke="none"/></g></g>
+</g>
+</svg>

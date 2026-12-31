@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1000" width="1080" height="1000">
+<defs>
+  <filter id="mano" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="1" result="r"/>
+    <feDisplacementMap in="SourceGraphic" in2="r" scale="5"/>
+  </filter>
+</defs>
+<g filter="url(#mano)" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="7">
+<g class="anim" data-palabra="5" data-efecto="pop"><path d="M336,880 L404,813 M744,880 L676,813" stroke="#000000" stroke-width="9"/><circle cx="540" cy="500" r="340" stroke="#3421FF" stroke-width="18"/><circle cx="540" cy="500" r="306" stroke="#3421FF" stroke-width="7"/><line x1="846" y1="500" x2="880" y2="500" stroke="#3421FF" stroke-width="7"/><line x1="805" y1="653" x2="834" y2="670" stroke="#3421FF" stroke-width="7"/><line x1="693" y1="765" x2="710" y2="794" stroke="#3421FF" stroke-width="7"/><line x1="540" y1="806" x2="540" y2="840" stroke="#3421FF" stroke-width="7"/><line x1="387" y1="765" x2="370" y2="794" stroke="#3421FF" stroke-width="7"/><line x1="275" y1="653" x2="246" y2="670" stroke="#3421FF" stroke-width="7"/><line x1="234" y1="500" x2="200" y2="500" stroke="#3421FF" stroke-width="7"/><line x1="275" y1="347" x2="246" y2="330" stroke="#3421FF" stroke-width="7"/><line x1="387" y1="235" x2="370" y2="206" stroke="#3421FF" stroke-width="7"/><line x1="540" y1="194" x2="540" y2="160" stroke="#3421FF" stroke-width="7"/><line x1="693" y1="235" x2="710" y2="206" stroke="#3421FF" stroke-width="7"/><line x1="805" y1="347" x2="834" y2="330" stroke="#3421FF" stroke-width="7"/></g>
+<g transform="translate(540,800) rotate(0) scale(0.9)"><path d="M0,-150 L-38,0" stroke="#000000"/><path d="M0,-150 L38,0" stroke="#000000"/><path d="M0,-275 L0,-150" stroke="#000000"/><path d="M0,-245 Q-35.5,-175.0 -55,-135" stroke="#000000"/><path d="M0,-245 Q35.5,-175.0 55,-135" stroke="#000000"/><circle cx="0" cy="-330" r="52" fill="#FFFFFF" stroke="#000000"/><circle cx="-6" cy="-336" r="6" fill="#000000" stroke="none"/><circle cx="26" cy="-336" r="6" fill="#000000" stroke="none"/><path d="M-4,-308 L24,-308" stroke="#000000" stroke-width="5"/></g><g transform="translate(540,800) rotate(0) scale(0.9)"><path d="M-17,-354 q10,-8 20,0" stroke="#000000" stroke-width="5"/><path d="M17,-354 q10,-8 20,0" stroke="#000000" stroke-width="5"/></g>
+</g>
+</svg>

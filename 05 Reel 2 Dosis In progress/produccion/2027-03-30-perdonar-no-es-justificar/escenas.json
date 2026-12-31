@@ -1,0 +1,661 @@
+{
+  "slug": "2027-03-30-perdonar-no-es-justificar",
+  "titulo": "Perdonar no es justificar",
+  "estado": "Aprobado",
+  "escenas": [
+    {
+      "n": 1,
+      "voz": "Perdonar no es justificar.",
+      "texto": [
+        {
+          "p": "Perdonar",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "justificar.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Sello de «OK» tachado; monigote serio.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 2,
+      "voz": "Es bajar una mochila llena de piedras.",
+      "texto": [
+        {
+          "p": "Es",
+          "clave": false
+        },
+        {
+          "p": "bajar",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "mochila",
+          "clave": true
+        },
+        {
+          "p": "llena",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "piedras.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote con una mochila violeta enorme, llena de piedras.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 3,
+      "voz": "Alguien te hizo daño y nunca pidió perdón.",
+      "texto": [
+        {
+          "p": "Alguien",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "hizo",
+          "clave": false
+        },
+        {
+          "p": "daño",
+          "clave": true
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "nunca",
+          "clave": false
+        },
+        {
+          "p": "pidió",
+          "clave": false
+        },
+        {
+          "p": "perdón.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Otro monigote se aleja; el primero queda triste.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 4,
+      "voz": "Y tú repites la escena cada noche.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "tú",
+          "clave": false
+        },
+        {
+          "p": "repites",
+          "clave": true
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "escena",
+          "clave": false
+        },
+        {
+          "p": "cada",
+          "clave": false
+        },
+        {
+          "p": "noche.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Luna y globo de pensamiento con flechas en círculo.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 5,
+      "voz": "Cargas el enojo al trabajo y a la cama.",
+      "texto": [
+        {
+          "p": "Cargas",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "enojo",
+          "clave": true
+        },
+        {
+          "p": "al",
+          "clave": false
+        },
+        {
+          "p": "trabajo",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "cama.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote encorvado con la mochila; papeles y luna.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 6,
+      "voz": "Crees que soltarlo es darle la razón.",
+      "texto": [
+        {
+          "p": "Crees",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "soltarlo",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "darle",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "razón.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote duda, con signo de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 7,
+      "voz": "Pero quien camina con ese peso eres tú.",
+      "texto": [
+        {
+          "p": "Pero",
+          "clave": false
+        },
+        {
+          "p": "quien",
+          "clave": false
+        },
+        {
+          "p": "camina",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "ese",
+          "clave": false
+        },
+        {
+          "p": "peso",
+          "clave": false
+        },
+        {
+          "p": "eres",
+          "clave": false
+        },
+        {
+          "p": "tú.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote empujando su cuerpo con la mochila encima.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 8,
+      "voz": "Perdonar no es olvidar ni volver.",
+      "texto": [
+        {
+          "p": "Perdonar",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "olvidar",
+          "clave": true
+        },
+        {
+          "p": "ni",
+          "clave": false
+        },
+        {
+          "p": "volver.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Calendario y puerta abierta, los dos tachados.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 9,
+      "voz": "Tampoco es decir que estuvo bien.",
+      "texto": [
+        {
+          "p": "Tampoco",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "decir",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "estuvo",
+          "clave": false
+        },
+        {
+          "p": "bien.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Globo «estuvo bien» tachado.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 10,
+      "voz": "Es dejar de cargar lo que ya pasó.",
+      "texto": [
+        {
+          "p": "Es",
+          "clave": false
+        },
+        {
+          "p": "dejar",
+          "clave": true
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "cargar",
+          "clave": false
+        },
+        {
+          "p": "lo",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "ya",
+          "clave": false
+        },
+        {
+          "p": "pasó.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "La mochila en el suelo; monigote de pie.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 11,
+      "voz": "Hoy aprieta un objeto y piensa en ese peso.",
+      "texto": [
+        {
+          "p": "Hoy",
+          "clave": false
+        },
+        {
+          "p": "aprieta",
+          "clave": true
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "objeto",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "piensa",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "ese",
+          "clave": false
+        },
+        {
+          "p": "peso.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Mano cerrada sobre una piedra; calendario HOY.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 12,
+      "voz": "Después, déjalo sobre la mesa.",
+      "texto": [
+        {
+          "p": "Después,",
+          "clave": false
+        },
+        {
+          "p": "déjalo",
+          "clave": true
+        },
+        {
+          "p": "sobre",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "mesa.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Mesa con la piedra; mano abierta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 13,
+      "voz": "Lo que hicieron no cambia. Lo que cargas, sí.",
+      "texto": [
+        {
+          "p": "Lo",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "hicieron",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "cambia.",
+          "clave": false
+        },
+        {
+          "p": "Lo",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "cargas,",
+          "clave": false
+        },
+        {
+          "p": "sí.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote celebrando; la mochila queda atrás.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 14,
+      "voz": "¿Alguien que quieres carga algo así? Envíale esto.",
+      "texto": [
+        {
+          "p": "¿Alguien",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "quieres",
+          "clave": false
+        },
+        {
+          "p": "carga",
+          "clave": false
+        },
+        {
+          "p": "algo",
+          "clave": false
+        },
+        {
+          "p": "así?",
+          "clave": false
+        },
+        {
+          "p": "Envíale",
+          "clave": true
+        },
+        {
+          "p": "esto.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote entrega un sobre con un corazón (`sobre`) a otro.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 15,
+      "voz": "Cuéntanos en los comentarios.",
+      "texto": [
+        {
+          "p": "Cuéntanos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "los",
+          "clave": false
+        },
+        {
+          "p": "comentarios.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote y globo de diálogo (`globo`).",
+      "fondo": "blanco"
+    },
+    {
+      "n": 16,
+      "voz": "¿Qué piedra quieres bajar hoy?",
+      "texto": [
+        {
+          "p": "¿Qué",
+          "clave": false
+        },
+        {
+          "p": "piedra",
+          "clave": true
+        },
+        {
+          "p": "quieres",
+          "clave": false
+        },
+        {
+          "p": "bajar",
+          "clave": false
+        },
+        {
+          "p": "hoy?",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Una piedra sola, con signo de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 17,
+      "tipo": "cierre",
+      "voz": "Si esto te sirvió, síguenos en Weholos y suscríbete a nuestro canal de YouTube.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "esto",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "sirvió,",
+          "clave": false
+        },
+        {
+          "p": "síguenos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "Weholos",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "suscríbete",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "nuestro",
+          "clave": false
+        },
+        {
+          "p": "canal",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "YouTube.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Pantalla final (la arma el editor)",
+      "fondo": "blanco",
+      "rotulo": "Canal de YouTube",
+      "articulo": "Weholos",
+      "invita": "Suscríbete a nuestro canal",
+      "llamado": "Suscríbete"
+    }
+  ]
+}

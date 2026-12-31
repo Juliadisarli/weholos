@@ -1,0 +1,628 @@
+{
+  "slug": "2027-03-09-un-limite-no-es-un-muro",
+  "titulo": "Un límite no es un muro",
+  "estado": "Aprobado",
+  "escenas": [
+    {
+      "n": 1,
+      "voz": "Un límite no es un muro.",
+      "texto": [
+        {
+          "p": "Un",
+          "clave": false
+        },
+        {
+          "p": "límite",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "muro.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote frente a un muro de ladrillos tachado.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 2,
+      "voz": "Es una puerta: tú decides cuándo abrir.",
+      "texto": [
+        {
+          "p": "Es",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "puerta:",
+          "clave": true
+        },
+        {
+          "p": "tú",
+          "clave": false
+        },
+        {
+          "p": "decides",
+          "clave": false
+        },
+        {
+          "p": "cuándo",
+          "clave": false
+        },
+        {
+          "p": "abrir.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Puerta violeta; el monigote con la mano en la perilla.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 3,
+      "voz": "Te piden un favor y dices que sí.",
+      "texto": [
+        {
+          "p": "Te",
+          "clave": false
+        },
+        {
+          "p": "piden",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "favor",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "dices",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "sí.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Otro monigote pide con un globo; el primero sonríe forzado.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 4,
+      "voz": "Aunque por dentro gritas que no.",
+      "texto": [
+        {
+          "p": "Aunque",
+          "clave": false
+        },
+        {
+          "p": "por",
+          "clave": false
+        },
+        {
+          "p": "dentro",
+          "clave": false
+        },
+        {
+          "p": "gritas",
+          "clave": true
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "no.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote con un «NO» grande dentro de un globo de pensamiento.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 5,
+      "voz": "Otro plan, otro encargo, otra vez tú.",
+      "texto": [
+        {
+          "p": "Otro",
+          "clave": false
+        },
+        {
+          "p": "plan,",
+          "clave": false
+        },
+        {
+          "p": "otro",
+          "clave": false
+        },
+        {
+          "p": "encargo,",
+          "clave": false
+        },
+        {
+          "p": "otra",
+          "clave": false
+        },
+        {
+          "p": "vez",
+          "clave": false
+        },
+        {
+          "p": "tú.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Calendario, papeles y celular se amontonan alrededor del monigote.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 6,
+      "voz": "Todos entran. Nadie toca antes.",
+      "texto": [
+        {
+          "p": "Todos",
+          "clave": false
+        },
+        {
+          "p": "entran.",
+          "clave": true
+        },
+        {
+          "p": "Nadie",
+          "clave": false
+        },
+        {
+          "p": "toca",
+          "clave": false
+        },
+        {
+          "p": "antes.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Puerta abierta de par en par; varios monigotes pasan.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 7,
+      "voz": "Llega la noche y no queda nada para ti.",
+      "texto": [
+        {
+          "p": "Llega",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "noche",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "queda",
+          "clave": false
+        },
+        {
+          "p": "nada",
+          "clave": true
+        },
+        {
+          "p": "para",
+          "clave": false
+        },
+        {
+          "p": "ti.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Luna y batería casi vacía; monigote sentado.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 8,
+      "voz": "Y el enojo crece con quienes más quieres.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "enojo",
+          "clave": true
+        },
+        {
+          "p": "crece",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "quienes",
+          "clave": false
+        },
+        {
+          "p": "más",
+          "clave": false
+        },
+        {
+          "p": "quieres.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote con nube, de espaldas a otro que está triste.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 9,
+      "voz": "Decir que no es aprender a cuidarte.",
+      "texto": [
+        {
+          "p": "Decir",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "aprender",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "cuidarte.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Puerta entornada; monigote tranquilo junto a una maceta con brote.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 10,
+      "voz": "No tienes que explicar ni pelear.",
+      "texto": [
+        {
+          "p": "No",
+          "clave": false
+        },
+        {
+          "p": "tienes",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "explicar",
+          "clave": false
+        },
+        {
+          "p": "ni",
+          "clave": false
+        },
+        {
+          "p": "pelear.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Dos monigotes serenos a cada lado de la puerta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 11,
+      "voz": "La próxima vez, responde: «Déjame pensarlo».",
+      "texto": [
+        {
+          "p": "La",
+          "clave": false
+        },
+        {
+          "p": "próxima",
+          "clave": false
+        },
+        {
+          "p": "vez,",
+          "clave": false
+        },
+        {
+          "p": "responde:",
+          "clave": false
+        },
+        {
+          "p": "«Déjame",
+          "clave": false
+        },
+        {
+          "p": "pensarlo».",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Globo grande con «Déjame pensarlo».",
+      "fondo": "blanco"
+    },
+    {
+      "n": 12,
+      "voz": "Cada no a tiempo guarda un sí para ti.",
+      "texto": [
+        {
+          "p": "Cada",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "tiempo",
+          "clave": false
+        },
+        {
+          "p": "guarda",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "sí",
+          "clave": true
+        },
+        {
+          "p": "para",
+          "clave": false
+        },
+        {
+          "p": "ti.",
+          "clave": false
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote celebrando; la maceta ahora con flor.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 13,
+      "voz": "¿Conoces a alguien que siempre dice sí? Envíale esto.",
+      "texto": [
+        {
+          "p": "¿Conoces",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "alguien",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "siempre",
+          "clave": false
+        },
+        {
+          "p": "dice",
+          "clave": false
+        },
+        {
+          "p": "sí?",
+          "clave": false
+        },
+        {
+          "p": "Envíale",
+          "clave": true
+        },
+        {
+          "p": "esto.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote entrega un sobre con un corazón (`sobre`) a otro.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 14,
+      "voz": "Cuéntanos en los comentarios.",
+      "texto": [
+        {
+          "p": "Cuéntanos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "los",
+          "clave": false
+        },
+        {
+          "p": "comentarios.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote y globo de diálogo (`globo`).",
+      "fondo": "blanco"
+    },
+    {
+      "n": 15,
+      "voz": "¿A qué te cuesta decir que no?",
+      "texto": [
+        {
+          "p": "¿A",
+          "clave": false
+        },
+        {
+          "p": "qué",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "cuesta",
+          "clave": false
+        },
+        {
+          "p": "decir",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "no?",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Puerta cerrada con signo de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 16,
+      "tipo": "cierre",
+      "voz": "Si esto te sirvió, síguenos en Weholos y suscríbete a nuestro canal de YouTube.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "esto",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "sirvió,",
+          "clave": false
+        },
+        {
+          "p": "síguenos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "Weholos",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "suscríbete",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "nuestro",
+          "clave": false
+        },
+        {
+          "p": "canal",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "YouTube.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Pantalla final (la arma el editor)",
+      "fondo": "blanco",
+      "rotulo": "Canal de YouTube",
+      "articulo": "Weholos",
+      "invita": "Suscríbete a nuestro canal",
+      "llamado": "Suscríbete"
+    }
+  ]
+}

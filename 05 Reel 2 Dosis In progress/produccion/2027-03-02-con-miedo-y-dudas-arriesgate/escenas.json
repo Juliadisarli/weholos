@@ -1,0 +1,584 @@
+{
+  "slug": "2027-03-02-con-miedo-y-dudas-arriesgate",
+  "titulo": "Con miedo y dudas, pero arriésgate",
+  "estado": "Aprobado",
+  "escenas": [
+    {
+      "n": 1,
+      "voz": "Con miedo, con dudas, pero arriésgate.",
+      "texto": [
+        {
+          "p": "Con",
+          "clave": false
+        },
+        {
+          "p": "miedo,",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "dudas,",
+          "clave": false
+        },
+        {
+          "p": "pero",
+          "clave": false
+        },
+        {
+          "p": "arriésgate.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote al borde de pasto alto, tembloroso, con un pie levantado; signos de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 2,
+      "voz": "Imagina un campo sin ningún camino.",
+      "texto": [
+        {
+          "p": "Imagina",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "campo",
+          "clave": false
+        },
+        {
+          "p": "sin",
+          "clave": false
+        },
+        {
+          "p": "ningún",
+          "clave": false
+        },
+        {
+          "p": "camino.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Campo de pasto alto, sin huellas; monigote pequeño en un borde.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 3,
+      "voz": "Tú esperas que alguien lo marque.",
+      "texto": [
+        {
+          "p": "Tú",
+          "clave": false
+        },
+        {
+          "p": "esperas",
+          "clave": true
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "alguien",
+          "clave": false
+        },
+        {
+          "p": "lo",
+          "clave": false
+        },
+        {
+          "p": "marque.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote sentado, mirando a los lados.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 4,
+      "voz": "Esperas no tener dudas.",
+      "texto": [
+        {
+          "p": "Esperas",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "tener",
+          "clave": false
+        },
+        {
+          "p": "dudas.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote sentado, rodeado de signos de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 5,
+      "voz": "Y mientras, pasan los meses.",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "mientras,",
+          "clave": false
+        },
+        {
+          "p": "pasan",
+          "clave": false
+        },
+        {
+          "p": "los",
+          "clave": false
+        },
+        {
+          "p": "meses.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Calendario con hojas volando; monigote en el mismo lugar.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 6,
+      "voz": "Ves a otros avanzar.",
+      "texto": [
+        {
+          "p": "Ves",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "otros",
+          "clave": false
+        },
+        {
+          "p": "avanzar.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Otro monigote camina a lo lejos y deja huellas; el primero mira.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 7,
+      "voz": "Y te preguntas: ¿y si no puedo?",
+      "texto": [
+        {
+          "p": "Y",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "preguntas:",
+          "clave": false
+        },
+        {
+          "p": "¿y",
+          "clave": false
+        },
+        {
+          "p": "si",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "puedo?",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote encorvado con nube encima.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 8,
+      "voz": "Duele ver ese sueño en el mismo lugar.",
+      "texto": [
+        {
+          "p": "Duele",
+          "clave": true
+        },
+        {
+          "p": "ver",
+          "clave": false
+        },
+        {
+          "p": "ese",
+          "clave": false
+        },
+        {
+          "p": "sueño",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "el",
+          "clave": false
+        },
+        {
+          "p": "mismo",
+          "clave": false
+        },
+        {
+          "p": "lugar.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Bandera violeta lejos, al otro lado del campo; monigote de espaldas, triste.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 9,
+      "voz": "Si no abres tu propio camino, nadie lo hará por ti.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "abres",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "propio",
+          "clave": false
+        },
+        {
+          "p": "camino,",
+          "clave": false
+        },
+        {
+          "p": "nadie",
+          "clave": true
+        },
+        {
+          "p": "lo",
+          "clave": false
+        },
+        {
+          "p": "hará",
+          "clave": false
+        },
+        {
+          "p": "por",
+          "clave": false
+        },
+        {
+          "p": "ti.",
+          "clave": false
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote de pie frente al pasto; la bandera al fondo.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 10,
+      "voz": "El miedo no se va antes. Camina contigo.",
+      "texto": [
+        {
+          "p": "El",
+          "clave": false
+        },
+        {
+          "p": "miedo",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "se",
+          "clave": false
+        },
+        {
+          "p": "va",
+          "clave": false
+        },
+        {
+          "p": "antes.",
+          "clave": false
+        },
+        {
+          "p": "Camina",
+          "clave": false
+        },
+        {
+          "p": "contigo.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote camina; a su lado, una sombra pequeña con cara de susto.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 11,
+      "voz": "Hoy ponle fecha a tu primer paso.",
+      "texto": [
+        {
+          "p": "Hoy",
+          "clave": false
+        },
+        {
+          "p": "ponle",
+          "clave": false
+        },
+        {
+          "p": "fecha",
+          "clave": true
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "primer",
+          "clave": false
+        },
+        {
+          "p": "paso.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Calendario HOY con un círculo; primera huella violeta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 12,
+      "voz": "El camino aparece cuando caminas.",
+      "texto": [
+        {
+          "p": "El",
+          "clave": false
+        },
+        {
+          "p": "camino",
+          "clave": false
+        },
+        {
+          "p": "aparece",
+          "clave": false
+        },
+        {
+          "p": "cuando",
+          "clave": false
+        },
+        {
+          "p": "caminas.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Huellas violetas forman un camino hasta la bandera; monigote celebra.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 13,
+      "voz": "¿Conoces a alguien con miedo? Envíale esto.",
+      "texto": [
+        {
+          "p": "¿Conoces",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "alguien",
+          "clave": false
+        },
+        {
+          "p": "con",
+          "clave": false
+        },
+        {
+          "p": "miedo?",
+          "clave": false
+        },
+        {
+          "p": "Envíale",
+          "clave": true
+        },
+        {
+          "p": "esto.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote entrega un sobre con un corazón (`sobre`) a otro.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 14,
+      "voz": "Cuéntanos en los comentarios.",
+      "texto": [
+        {
+          "p": "Cuéntanos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "los",
+          "clave": false
+        },
+        {
+          "p": "comentarios.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote y globo de diálogo (`globo`).",
+      "fondo": "blanco"
+    },
+    {
+      "n": 15,
+      "voz": "¿Qué camino te toca abrir?",
+      "texto": [
+        {
+          "p": "¿Qué",
+          "clave": false
+        },
+        {
+          "p": "camino",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "toca",
+          "clave": false
+        },
+        {
+          "p": "abrir?",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Camino de puntos que se pierde en el pasto, con signo de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 16,
+      "tipo": "cierre",
+      "voz": "Si esto te sirvió, síguenos en Weholos y suscríbete a nuestro canal de YouTube.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "esto",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "sirvió,",
+          "clave": false
+        },
+        {
+          "p": "síguenos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "Weholos",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "suscríbete",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "nuestro",
+          "clave": false
+        },
+        {
+          "p": "canal",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "YouTube.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Pantalla final (la arma el editor)",
+      "fondo": "blanco",
+      "rotulo": "Canal de YouTube",
+      "articulo": "Weholos",
+      "invita": "Suscríbete a nuestro canal",
+      "llamado": "Suscríbete"
+    }
+  ]
+}

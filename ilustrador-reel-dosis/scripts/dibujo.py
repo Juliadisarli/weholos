@@ -498,3 +498,102 @@ def bateria(fondo, x, y, escala=1.0, nivel=1.0):
     p += [f'<rect x="-90" y="{112 - i * 96}" width="180" height="70" rx="12" fill="{c}" stroke="{t}" stroke-width="4"/>'
           for i in range(franjas)]
     return grupo("".join(p), x, y, escala)
+
+
+def pasto(fondo, x1, x2, y=PISO, alto=110, paso=46):
+    """Franja de pasto alto entre x1 y x2: un campo sin camino."""
+    t = tinta(fondo)
+    p = []
+    for i, x in enumerate(range(int(x1), int(x2) + 1, paso)):
+        h = alto * (1.0, 0.72, 0.88)[i % 3]
+        p.append(f'<path d="M{x - 16},{y} q-4,{-h * 0.5:.0f} -16,{-h * 0.75:.0f} M{x},{y} q6,{-h * 0.6:.0f} -2,{-h:.0f} '
+                 f'M{x + 16},{y} q4,{-h * 0.45:.0f} 18,{-h * 0.68:.0f}" stroke="{t}" stroke-width="5"/>')
+    return "".join(p)
+
+
+def huella(fondo, x, y, escala=1.0, rot=0, color=None):
+    """Huella de un pie en violeta. (x, y) = centro; apunta hacia arriba (rot=90: hacia la derecha)."""
+    c = color or acento(fondo)
+    return grupo(f'<ellipse cx="0" cy="-8" rx="20" ry="30" fill="{c}" stroke="none"/>'
+                 f'<ellipse cx="0" cy="38" rx="14" ry="13" fill="{c}" stroke="none"/>', x, y, escala, rot)
+
+
+def bandera(fondo, x, y=PISO, escala=1.0):
+    """Bandera violeta en un mástil: la meta. (x, y) = pie del mástil; sube 300."""
+    t, c = tinta(fondo), acento(fondo)
+    return grupo(f'<path d="M0,0 L0,-300" stroke="{t}" stroke-width="9"/>'
+                 f'<path d="M0,-300 Q60,-325 110,-285 Q140,-262 165,-275 L165,-180 Q135,-162 100,-190 Q55,-225 0,-200 Z" '
+                 f'fill="{c}" stroke="{t}"/>', x, y, escala)
+
+
+def puerta(fondo, x, y=PISO, escala=1.0, estado="cerrada"):
+    """Puerta violeta: un límite que se abre cuando uno decide. (x, y) = centro de la base; mide 260 x 470.
+    estado: cerrada, entornada o abierta."""
+    t, c, f = tinta(fondo), acento(fondo), relleno(fondo)
+    marco = f'<path d="M-130,0 L-130,-470 L130,-470 L130,0" stroke="{t}" stroke-width="10"/>'
+    if estado == "cerrada":
+        hoja = (f'<rect x="-112" y="-452" width="224" height="452" fill="{c}" stroke="{t}"/>'
+                f'<circle cx="70" cy="-215" r="17" fill="{f}" stroke="{t}" stroke-width="5"/>')
+    else:
+        a = 130 if estado == "entornada" else 40  # ancho visible de la hoja al girar sobre la bisagra izquierda
+        hoja = (f'<path d="M-112,-452 L{-112 + a},-418 L{-112 + a},34 L-112,0 Z" fill="{c}" stroke="{t}"/>'
+                f'<circle cx="{-112 + a * 0.8:.0f}" cy="-205" r="{12 if a > 60 else 7}" fill="{f}" stroke="{t}" stroke-width="5"/>')
+    return grupo(marco + hoja, x, y, escala)
+
+
+def muro(fondo, x, y=PISO, filas=8, columnas=4):
+    """Muro de ladrillos. (x, y) = centro de la base; cada ladrillo mide 100 x 50."""
+    t, f = tinta(fondo), relleno(fondo)
+    p, x0, x1 = [], x - columnas * 50, x + columnas * 50
+    for i in range(filas):
+        a = x0 - (50 if i % 2 else 0)
+        while a < x1:
+            izq, der = max(a, x0), min(a + 100, x1)
+            p.append(f'<rect x="{izq}" y="{y - (i + 1) * 50}" width="{der - izq}" height="50" fill="{f}" stroke="{t}" stroke-width="6"/>')
+            a += 100
+    return "".join(p)
+
+
+def rueda(fondo, x, y, r=250, girando=False):
+    """Rueda de hámster violeta: dar vueltas sin avanzar. (x, y) = centro; el soporte baja hasta y+r+40."""
+    t, c = tinta(fondo), acento(fondo)
+    base = y + r + 40
+    # patas solo por debajo de la rueda: el interior queda libre para el monigote
+    p = [f'<path d="M{x - r * 0.6:.0f},{base} L{x - r * 0.4:.0f},{y + r * 0.92:.0f} M{x + r * 0.6:.0f},{base} L{x + r * 0.4:.0f},{y + r * 0.92:.0f}" stroke="{t}" stroke-width="9"/>',
+         f'<circle cx="{x}" cy="{y}" r="{r}" stroke="{c}" stroke-width="18"/>',
+         f'<circle cx="{x}" cy="{y}" r="{r - 34}" stroke="{c}" stroke-width="7"/>']
+    for a in range(0, 360, 30):
+        cs, sn = math.cos(math.radians(a)), math.sin(math.radians(a))
+        p.append(_raya(x + (r - 34) * cs, y + (r - 34) * sn, x + r * cs, y + r * sn, c, 7))
+    if girando:
+        p.append(enfasis(x, y, r + 30, [-160, -140, -40, -20], 55, t, 8))
+    return "".join(p)
+
+
+def enredo(fondo, x, y, escala=1.0):
+    """Ovillo de líneas: pensamientos enredados. (x, y) = centro; mide unos 220 x 150."""
+    return grupo(f'<path d="M-100,10 C-90,-80 60,-90 80,-20 C100,55 -40,80 -70,20 C-95,-35 10,-70 60,-40 C120,0 70,70 0,55 '
+                 f'C-60,42 -50,-30 10,-35 C70,-40 80,30 25,30 C-25,30 -20,-10 20,-8 C60,-6 75,45 110,35" '
+                 f'stroke="{acento(fondo)}" stroke-width="8"/>', x, y, escala)
+
+
+def escalera(fondo, x, y=PISO, escalones=4, ancho=120, alto=90, color=None):
+    """Escalera violeta que sube hacia la derecha: avanzar de a un paso. (x, y) = pie izquierdo.
+    El escalón k (desde 1) se pisa en y - k*alto, con centro en x + (k - 0.5)*ancho."""
+    d = f"M{x},{y}" + "".join(f" v{-alto} h{ancho}" for _ in range(escalones)) + f" v{escalones * alto} Z"
+    return f'<path d="{d}" fill="{color or acento(fondo)}" stroke="{tinta(fondo)}"/>'
+
+
+def piedra(fondo, x, y, escala=1.0):
+    """Piedra: algo que pesa. (x, y) = centro; mide unos 130 x 90."""
+    return grupo(f'<path d="M-65,20 L-48,-28 L-8,-45 L42,-34 L65,5 L38,42 L-30,45 Z" fill="{relleno(fondo)}" stroke="{tinta(fondo)}"/>'
+                 f'<path d="M-28,-10 L-6,-22 M20,14 L36,4" stroke="{tinta(fondo)}" stroke-width="5"/>', x, y, escala)
+
+
+def mochila(fondo, x, y, escala=1.0):
+    """Mochila violeta cargada de piedras. (x, y) = centro de la base; mide unos 240 x 320."""
+    t, c = tinta(fondo), acento(fondo)
+    piedras = piedra(fondo, -52, -262, 0.8) + piedra(fondo, 50, -270, 0.75) + piedra(fondo, 2, -305, 0.7)
+    cuerpo = (f'<path d="M-105,0 Q-130,-130 -90,-235 Q0,-275 90,-235 Q130,-130 105,0 Z" fill="{c}" stroke="{t}"/>'
+              f'<path d="M-62,-105 h124 v70 q0,18 -18,18 h-88 q-18,0 -18,-18 Z" fill="{relleno(fondo)}" stroke="{t}" stroke-width="5"/>')
+    return grupo(piedras + cuerpo, x, y, escala)

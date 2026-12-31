@@ -31,8 +31,18 @@ VOZ_CIERRE = ("Si esto te sirvió, síguenos en Weholos. "
               "En nuestro blog te espera el artículo completo, con el link en la bio.")
 
 
+VOZ_CIERRE_YOUTUBE = ("Si esto te sirvió, síguenos en Weholos "
+                      "y suscríbete a nuestro canal de YouTube.")
+
+
 def _cierre(md, n):
-    """Pantalla final: invita a seguir y a leer el artículo del campo 'Artículo fuente'. La voz es siempre VOZ_CIERRE."""
+    """Pantalla final. Con el campo 'Cierre | Canal de YouTube…' invita al canal; si no, a leer el artículo
+    del campo 'Artículo fuente'. La voz es fija en cada caso."""
+    if re.search(r"\|\s*Cierre\s*\|\s*Canal de YouTube", md):
+        return {"n": n, "tipo": "cierre", "voz": VOZ_CIERRE_YOUTUBE, "texto": _tokens(VOZ_CIERRE_YOUTUBE),
+                "subrayado": False, "ilustracion": "Pantalla final (la arma el editor)", "fondo": "blanco",
+                "rotulo": "Canal de YouTube", "articulo": "Weholos", "invita": "Suscríbete a nuestro canal",
+                "llamado": "Suscríbete"}
     m = re.search(r"\|\s*Artículo fuente\s*\|\s*(.+?)\s*·\s*https?://(\S+?)/?\s*\|", md)
     if not m:
         sys.exit("Falta el campo 'Artículo fuente' con el formato '<título> · <link>': el reel cierra con ese artículo.")

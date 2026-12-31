@@ -1,0 +1,633 @@
+{
+  "slug": "2027-03-16-pensar-no-es-resolver",
+  "titulo": "Pensar no es resolver",
+  "estado": "Aprobado",
+  "escenas": [
+    {
+      "n": 1,
+      "voz": "Pensar no es resolver.",
+      "texto": [
+        {
+          "p": "Pensar",
+          "clave": false
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "resolver.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote con un enredo de líneas sobre la cabeza.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 2,
+      "voz": "A veces tu mente es una rueda de hámster.",
+      "texto": [
+        {
+          "p": "A",
+          "clave": false
+        },
+        {
+          "p": "veces",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "mente",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "rueda",
+          "clave": true
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "hámster.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Rueda violeta grande; el monigote adentro.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 3,
+      "voz": "Repites esa conversación una y otra vez.",
+      "texto": [
+        {
+          "p": "Repites",
+          "clave": true
+        },
+        {
+          "p": "esa",
+          "clave": false
+        },
+        {
+          "p": "conversación",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "otra",
+          "clave": false
+        },
+        {
+          "p": "vez.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Dos globos de diálogo y flechas en círculo.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 4,
+      "voz": "¿Y si hubiera dicho otra cosa?",
+      "texto": [
+        {
+          "p": "¿Y",
+          "clave": false
+        },
+        {
+          "p": "si",
+          "clave": false
+        },
+        {
+          "p": "hubiera",
+          "clave": false
+        },
+        {
+          "p": "dicho",
+          "clave": false
+        },
+        {
+          "p": "otra",
+          "clave": true
+        },
+        {
+          "p": "cosa?",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote pensando, con signo de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 5,
+      "voz": "¿Y si sale mal?",
+      "texto": [
+        {
+          "p": "¿Y",
+          "clave": false
+        },
+        {
+          "p": "si",
+          "clave": false
+        },
+        {
+          "p": "sale",
+          "clave": false
+        },
+        {
+          "p": "mal?",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote triste rodeado de signos de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 6,
+      "voz": "Te acuestas y la rueda sigue girando.",
+      "texto": [
+        {
+          "p": "Te",
+          "clave": false
+        },
+        {
+          "p": "acuestas",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "rueda",
+          "clave": false
+        },
+        {
+          "p": "sigue",
+          "clave": false
+        },
+        {
+          "p": "girando.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Luna y rueda con líneas de movimiento.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 7,
+      "voz": "Amanece y ya estás sin fuerzas.",
+      "texto": [
+        {
+          "p": "Amanece",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "ya",
+          "clave": false
+        },
+        {
+          "p": "estás",
+          "clave": false
+        },
+        {
+          "p": "sin",
+          "clave": false
+        },
+        {
+          "p": "fuerzas.",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Despertador sonando; batería casi vacía.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 8,
+      "voz": "Corriste toda la noche sin moverte del lugar.",
+      "texto": [
+        {
+          "p": "Corriste",
+          "clave": false
+        },
+        {
+          "p": "toda",
+          "clave": false
+        },
+        {
+          "p": "la",
+          "clave": false
+        },
+        {
+          "p": "noche",
+          "clave": false
+        },
+        {
+          "p": "sin",
+          "clave": false
+        },
+        {
+          "p": "moverte",
+          "clave": false
+        },
+        {
+          "p": "del",
+          "clave": false
+        },
+        {
+          "p": "lugar.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote corriendo dentro de la rueda, sin avanzar.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 9,
+      "voz": "Darle vueltas no es hacerte cargo.",
+      "texto": [
+        {
+          "p": "Darle",
+          "clave": false
+        },
+        {
+          "p": "vueltas",
+          "clave": true
+        },
+        {
+          "p": "no",
+          "clave": false
+        },
+        {
+          "p": "es",
+          "clave": false
+        },
+        {
+          "p": "hacerte",
+          "clave": false
+        },
+        {
+          "p": "cargo.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Rueda tachada.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 10,
+      "voz": "Para un minuto. Mira a tu alrededor.",
+      "texto": [
+        {
+          "p": "Para",
+          "clave": true
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "minuto.",
+          "clave": false
+        },
+        {
+          "p": "Mira",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "tu",
+          "clave": false
+        },
+        {
+          "p": "alrededor.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote de pie fuera de la rueda, quieta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 11,
+      "voz": "Nombra en voz alta cinco cosas que ves.",
+      "texto": [
+        {
+          "p": "Nombra",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "voz",
+          "clave": false
+        },
+        {
+          "p": "alta",
+          "clave": false
+        },
+        {
+          "p": "cinco",
+          "clave": true
+        },
+        {
+          "p": "cosas",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "ves.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Planta, reloj, vaso, libro y sobre, que aparecen uno a uno.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 12,
+      "voz": "Después elige un paso pequeño, o suéltalo.",
+      "texto": [
+        {
+          "p": "Después",
+          "clave": false
+        },
+        {
+          "p": "elige",
+          "clave": false
+        },
+        {
+          "p": "un",
+          "clave": false
+        },
+        {
+          "p": "paso",
+          "clave": true
+        },
+        {
+          "p": "pequeño,",
+          "clave": false
+        },
+        {
+          "p": "o",
+          "clave": false
+        },
+        {
+          "p": "suéltalo.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Huella violeta; el monigote suelta un enredo que se aleja.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 13,
+      "voz": "No necesitas más vueltas. Necesitas una salida.",
+      "texto": [
+        {
+          "p": "No",
+          "clave": false
+        },
+        {
+          "p": "necesitas",
+          "clave": false
+        },
+        {
+          "p": "más",
+          "clave": false
+        },
+        {
+          "p": "vueltas.",
+          "clave": false
+        },
+        {
+          "p": "Necesitas",
+          "clave": false
+        },
+        {
+          "p": "una",
+          "clave": false
+        },
+        {
+          "p": "salida.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Puerta abierta (`puerta`); la rueda queda atrás y el monigote celebra.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 14,
+      "voz": "¿Alguien que quieres piensa demasiado? Envíale esto.",
+      "texto": [
+        {
+          "p": "¿Alguien",
+          "clave": false
+        },
+        {
+          "p": "que",
+          "clave": false
+        },
+        {
+          "p": "quieres",
+          "clave": false
+        },
+        {
+          "p": "piensa",
+          "clave": false
+        },
+        {
+          "p": "demasiado?",
+          "clave": false
+        },
+        {
+          "p": "Envíale",
+          "clave": true
+        },
+        {
+          "p": "esto.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Monigote entrega un sobre con un corazón (`sobre`) a otro.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 15,
+      "voz": "Cuéntanos en los comentarios.",
+      "texto": [
+        {
+          "p": "Cuéntanos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "los",
+          "clave": false
+        },
+        {
+          "p": "comentarios.",
+          "clave": true
+        }
+      ],
+      "subrayado": true,
+      "ilustracion": "Monigote y globo de diálogo (`globo`).",
+      "fondo": "blanco"
+    },
+    {
+      "n": 16,
+      "voz": "¿Qué pensamiento te tiene dando vueltas?",
+      "texto": [
+        {
+          "p": "¿Qué",
+          "clave": false
+        },
+        {
+          "p": "pensamiento",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "tiene",
+          "clave": false
+        },
+        {
+          "p": "dando",
+          "clave": false
+        },
+        {
+          "p": "vueltas?",
+          "clave": true
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Rueda vacía con signo de pregunta.",
+      "fondo": "blanco"
+    },
+    {
+      "n": 17,
+      "tipo": "cierre",
+      "voz": "Si esto te sirvió, síguenos en Weholos y suscríbete a nuestro canal de YouTube.",
+      "texto": [
+        {
+          "p": "Si",
+          "clave": false
+        },
+        {
+          "p": "esto",
+          "clave": false
+        },
+        {
+          "p": "te",
+          "clave": false
+        },
+        {
+          "p": "sirvió,",
+          "clave": false
+        },
+        {
+          "p": "síguenos",
+          "clave": false
+        },
+        {
+          "p": "en",
+          "clave": false
+        },
+        {
+          "p": "Weholos",
+          "clave": false
+        },
+        {
+          "p": "y",
+          "clave": false
+        },
+        {
+          "p": "suscríbete",
+          "clave": false
+        },
+        {
+          "p": "a",
+          "clave": false
+        },
+        {
+          "p": "nuestro",
+          "clave": false
+        },
+        {
+          "p": "canal",
+          "clave": false
+        },
+        {
+          "p": "de",
+          "clave": false
+        },
+        {
+          "p": "YouTube.",
+          "clave": false
+        }
+      ],
+      "subrayado": false,
+      "ilustracion": "Pantalla final (la arma el editor)",
+      "fondo": "blanco",
+      "rotulo": "Canal de YouTube",
+      "articulo": "Weholos",
+      "invita": "Suscríbete a nuestro canal",
+      "llamado": "Suscríbete"
+    }
+  ]
+}

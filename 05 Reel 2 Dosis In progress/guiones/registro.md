@@ -13,6 +13,11 @@ Un estreno por semana, los martes. Un artículo del blog se usa una sola vez, sa
 | 2027-02-09 | estoicismo-que-es-2 | [No controlas la lluvia, sí tu paraguas](2027-02-09-estoicismo-que-es-2.md) | Salud | Para revisión final | — |
 | 2027-02-16 | transformando-el-apego-para-el-crecimiento-personal | [Cuanto más aprietas, más se te escapa](2027-02-16-transformando-el-apego-para-el-crecimiento-personal.md) | Amor | Para revisión final | — |
 | 2027-02-23 | gestion-del-estres-estrategias-efectivas (segundo uso) | [Cargas el celular y te olvidas de ti](2027-02-23-gestion-del-estres-estrategias-efectivas.md) | Salud | Para revisión final | — |
+| 2027-03-02 | — (frase propia, sin artículo) | [Con miedo y dudas, pero arriésgate](2027-03-02-con-miedo-y-dudas-arriesgate.md) | Amor | Para revisión final | — |
+| 2027-03-09 | — (frase propia, sin artículo) | [Un límite no es un muro](2027-03-09-un-limite-no-es-un-muro.md) | Amor | Para revisión final | — |
+| 2027-03-16 | — (frase propia, sin artículo) | [Pensar no es resolver](2027-03-16-pensar-no-es-resolver.md) | Salud | Para revisión final | — |
+| 2027-03-23 | — (frase propia, sin artículo) | [No necesitas cambiar tu vida entera](2027-03-23-pequenos-cambios.md) | Salud | Para revisión final | — |
+| 2027-03-30 | — (frase propia, sin artículo) | [Perdonar no es justificar](2027-03-30-perdonar-no-es-justificar.md) | Amor | Para revisión final | — |
 
 ## Decisiones de la serie
 
@@ -46,4 +51,5 @@ Un estreno por semana, los martes. Un artículo del blog se usa una sola vez, sa
 | 2026-12-30 | Cada reel invita, después del remate, a compartirlo con alguien querido: breve, concreto y amoroso |
 | 2026-12-30 | ID de la voz oficial "El Faraon": `8mBRP99B2Ng2QwsJMFQl` (reemplaza a `W1hAcdh0RNsPYUA7fkJh`) |
 | 2026-12-30 | Etapa de prueba: cada Dosis se publica apenas está listo, para medir resultados. La fecha de "Estreno" ordena la serie y puede no ser la de publicación |
+| 2026-12-31 | "Weholos" se pronuncia "Wiólos", con la fuerza en la o del medio: a la voz se le escribe "Ouiólos" |
 | Pendiente | Revisar las condiciones de uso comercial en redes de la música de ElevenLabs con el plan Starter |

@@ -92,6 +92,7 @@ El público principal está en Hispanoamérica (Argentina, México, Colombia, Ch
 
 ## Reglas
 
+- **Reel desde una frase (31/12/2026, en prueba):** si la persona da una frase en vez de un artículo, no se menciona el blog. En la tabla de datos, en lugar de "Artículo fuente" va `| Cierre | Canal de YouTube de Weholos · <link> |` y la exportación arma la pantalla final del canal.
 - Weholos es la protagonista: los expertos citados enriquecen, pero la voz es "en Weholos".
 - El artículo es la base: el guion no agrega temas que el artículo no trata. Sí puede sumar un dato externo verificado que refuerce la idea central.
 - Temas sensibles del blog (tercer ojo, kundalini, carta astral): sin imponer creencias, contarlo como práctica o tradición ("según la tradición…"), sin prometer efectos.

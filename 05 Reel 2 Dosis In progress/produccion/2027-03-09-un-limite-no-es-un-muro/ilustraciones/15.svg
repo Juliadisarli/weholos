@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1000" width="1080" height="1000">
+<defs>
+  <filter id="mano" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="1" result="r"/>
+    <feDisplacementMap in="SourceGraphic" in2="r" scale="5"/>
+  </filter>
+</defs>
+<g filter="url(#mano)" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="7">
+<path d="M90,880 Q540.0,884 990,878" stroke="#000000"/>
+<g transform="translate(420,880) rotate(0) scale(1.15)"><path d="M-130,0 L-130,-470 L130,-470 L130,0" stroke="#000000" stroke-width="10"/><rect x="-112" y="-452" width="224" height="452" fill="#3421FF" stroke="#000000"/><circle cx="70" cy="-215" r="17" fill="#FFFFFF" stroke="#000000" stroke-width="5"/></g>
+<g class="anim" data-palabra="3" data-efecto="pop"><g transform="translate(800,450) rotate(0) scale(2.0)"><path d="M-35,-40 Q-35,-90 5,-90 Q45,-90 45,-50 Q45,-20 5,0 L5,35" stroke="#3421FF" stroke-width="12"/><circle cx="5" cy="75" r="9" fill="#3421FF" stroke="none"/></g></g>
+</g>
+</svg>

@@ -89,6 +89,8 @@ const FINAL = ESC.find(e => e.tipo === "cierre");
 if (!FINAL) throw new Error("Falta la escena de cierre con el artículo");
 cierre.querySelector(".invita").textContent = FINAL.invita;
 cierre.querySelector(".tit").textContent = FINAL.articulo;
+if (FINAL.rotulo) cierre.querySelector(".rot").textContent = FINAL.rotulo;  // cierre sin artículo (canal de YouTube)
+if (FINAL.llamado) cierre.querySelector(".llamado").textContent = FINAL.llamado;
 { // portada: la última palabra del título va aparte, grande, y es la que late
   const partes = DATOS.titulo.split(" "), ultima = partes.pop();
   tapa.querySelector(".tit").innerHTML = partes.join(" ") + `<span class="late">${ultima}</span>`;

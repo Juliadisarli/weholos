@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1000" width="1080" height="1000">
+<defs>
+  <filter id="mano" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="1" result="r"/>
+    <feDisplacementMap in="SourceGraphic" in2="r" scale="5"/>
+  </filter>
+</defs>
+<g filter="url(#mano)" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="7">
+<path d="M90,880 Q540.0,884 990,878" stroke="#000000"/>
+<g transform="translate(540,880) rotate(0) scale(1.2)"><path d="M0,-150 L-38,0" stroke="#000000"/><path d="M0,-150 L38,0" stroke="#000000"/><path d="M0,-275 L0,-150" stroke="#000000"/><path d="M0,-245 Q-25.5,-170.0 -35,-125" stroke="#000000"/><path d="M0,-245 Q25.5,-170.0 35,-125" stroke="#000000"/><circle cx="12" cy="-305" r="52" fill="#FFFFFF" stroke="#000000"/><circle cx="6" cy="-299" r="6" fill="#000000" stroke="none"/><circle cx="38" cy="-299" r="6" fill="#000000" stroke="none"/><path d="M6,-265 Q22,-279 38,-265" stroke="#000000" stroke-width="5"/></g><g transform="translate(540,880) rotate(0) scale(1.2)"><line x1="-6" y1="-313" x2="14" y2="-323" stroke="#000000" stroke-width="5"/><line x1="50" y1="-313" x2="30" y2="-323" stroke="#000000" stroke-width="5"/><path d="M-36,-397 q-24,-4 -12,-24 q8,-12 24,-8 q10,-26 38,-18 q22,-4 24,16 q26,0 22,20 q-4,16 -26,14 z" stroke="#000000" stroke-width="5"/><line x1="-18" y1="-383" x2="-25" y2="-367" stroke="#000000" stroke-width="5"/><line x1="10" y1="-383" x2="3" y2="-367" stroke="#000000" stroke-width="5"/><line x1="38" y1="-383" x2="31" y2="-367" stroke="#000000" stroke-width="5"/></g>
+<g class="anim" data-palabra="5" data-efecto="pop"><g transform="translate(830,420) rotate(0) scale(1.6)"><path d="M-35,-40 Q-35,-90 5,-90 Q45,-90 45,-50 Q45,-20 5,0 L5,35" stroke="#3421FF" stroke-width="12"/><circle cx="5" cy="75" r="9" fill="#3421FF" stroke="none"/></g></g>
+</g>
+</svg>
